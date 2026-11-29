@@ -17,7 +17,8 @@
     function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
     function buyUrl(b) { return b.buy || (AFF + b.isbn); }
     // The "read me." mug (3D render) is every map marker. Swap atlas/mug3d-pin.png to change them all.
-    function mugImg() { var im = el("img", "mug"); im.src = "atlas/mug3d-pin.png"; im.alt = ""; im.width = 44; im.height = 44; im.draggable = false; return im; }
+    // A place with mug: "blue-plaque" uses atlas/mug3d-pin-blue-plaque.png instead (The Palm House only).
+    function mugImg(src) { var im = el("img", "mug"); im.src = src || "atlas/mug3d-pin.png"; im.alt = ""; im.width = 44; im.height = 44; im.draggable = false; return im; }
     function newTab(a) { a.target = "_blank"; a.rel = "noopener sponsored"; return a; }
 
     /* ---------- Pin list (static-friendly, also the keyboard/no-map path) ---------- */
@@ -75,6 +76,13 @@
             col.appendChild(el("div", "pp-author", b.author + (b.year ? " · " + b.year : "")));
             var set = el("div", "pp-set"); set.appendChild(el("b", null, "Set in: ")); set.appendChild(document.createTextNode(b.setting)); col.appendChild(set);
             if (b.note) col.appendChild(el("div", "pp-note", b.note));
+            if (b.bluePlaque) {
+                var plaque = el("div", "pp-plaque");
+                plaque.appendChild(document.createTextNode(b.author + "'s "));
+                plaque.appendChild(el("em", null, b.title));
+                plaque.appendChild(document.createTextNode(" was read here."));
+                col.appendChild(plaque);
+            }
             if (b.partner) col.appendChild(el("div", "partner-tag", "Partner pin · " + b.partner));
             var act = el("div", "pp-actions");
             var buy = newTab(el("a", "buy", "Buy the book")); buy.href = buyUrl(b);
@@ -138,6 +146,9 @@
 
     /* ---------- Seasonal route (Gothic October) ---------- */
     function place(id) { return PLACES.filter(function (x) { return x.id === id; })[0]; }
+    function placeFromHash(h) {
+        return place(h) || PLACES.filter(function (x) { return (x.aliases || []).indexOf(h) !== -1; })[0];
+    }
     // Curved "airmail" arc between two stops so the path reads as a route, not a ruler line.
     function arc(a, b) {
         var pts = [], n = 28, dx = b[0] - a[0], dy = b[1] - a[1], k = 0.16;
@@ -321,7 +332,7 @@
             var r = routeById(location.hash.slice(1));
             var h = location.hash.slice(1);
             if (r) { if (!routeOn || r !== ROUTE) { setRoute(true, true, false, r); } }
-            else if (h && place(h)) { if (routeOn) { setRoute(false, true); } if (mapReady) { showPlace(h, true); } }
+            else if (h && placeFromHash(h)) { if (routeOn) { setRoute(false, true); } if (mapReady) { showPlace(placeFromHash(h).id, true); } }
             else if (routeOn) { setRoute(false, true); }
         });
     }
@@ -372,10 +383,11 @@
         function sizeVars() { mapEl.style.setProperty("--map-h", mapEl.clientHeight + "px"); mapEl.style.setProperty("--map-w", mapEl.clientWidth + "px"); }
         sizeVars(); window.addEventListener("resize", sizeVars);
         PLACES.forEach(function (p) {
-            var b = el("button", "pin" + (p.area ? " area" : ""));
+            var isBluePlaque = p.mug === "blue-plaque";
+            var b = el("button", "pin" + (p.area ? " area" : "") + (isBluePlaque ? " blue-plaque" : ""));
             b.type = "button";
-            b.setAttribute("aria-label", p.name + ": " + p.books.map(function (x) { return x.title; }).join(", ") + (p.area ? " (area pin)" : ""));
-            b.appendChild(mugImg());
+            b.setAttribute("aria-label", p.name + ": " + p.books.map(function (x) { return x.title; }).join(", ") + (p.area ? " (area pin)" : "") + (isBluePlaque ? " (blue plaque)" : ""));
+            b.appendChild(mugImg(isBluePlaque ? "atlas/mug3d-pin-blue-plaque.png" : "atlas/mug3d-pin.png"));
             b.appendChild(el("span", "rnum"));
             if (p.books.length > 1) { b.appendChild(el("span", "n", String(p.books.length))); }
             b.addEventListener("click", function (e) { e.stopPropagation(); showPlace(p.id, false); });
@@ -388,8 +400,8 @@
             if (hashRoute && !routeOn) {
                 setRoute(true, true, true, hashRoute);
                 var rb = document.getElementById("regions"); if (rb) { rb.scrollIntoView({ block: "start" }); }
-            } else if (!hashRoute && location.hash.length > 1 && place(location.hash.slice(1))) {
-                showPlace(location.hash.slice(1), true); // deep link from a place page, e.g. atlas.html#savannah
+            } else if (!hashRoute && location.hash.length > 1 && placeFromHash(location.hash.slice(1))) {
+                showPlace(placeFromHash(location.hash.slice(1)).id, true); // deep link from a place page, e.g. atlas.html#savannah or #palm-house-blue-plaque
             }
         });
         map.on("error", function (e) { if (e && e.error && /Failed to fetch|NetworkError|ERR_/.test(String(e.error.message || e.error))) { /* tiles offline: pins still work */ } });
