@@ -17,7 +17,7 @@
     function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
     function buyUrl(b) { return b.buy || (AFF + b.isbn); }
     // The "read me." mug (3D render) is every map marker. Swap atlas/mug3d-pin.png to change them all.
-    // A place with mug: "blue-plaque" uses atlas/mug3d-pin-blue-plaque.png instead (The Palm House only).
+    // The Palm House still gets a blue plaque in the popup (book.bluePlaque); the mug itself is the standard cream pin.
     function mugImg(src) { var im = el("img", "mug"); im.src = src || "atlas/mug3d-pin.png"; im.alt = ""; im.width = 44; im.height = 44; im.draggable = false; return im; }
     function newTab(a) { a.target = "_blank"; a.rel = "noopener sponsored"; return a; }
 
@@ -383,11 +383,11 @@
         function sizeVars() { mapEl.style.setProperty("--map-h", mapEl.clientHeight + "px"); mapEl.style.setProperty("--map-w", mapEl.clientWidth + "px"); }
         sizeVars(); window.addEventListener("resize", sizeVars);
         PLACES.forEach(function (p) {
-            var isBluePlaque = p.mug === "blue-plaque";
-            var b = el("button", "pin" + (p.area ? " area" : "") + (isBluePlaque ? " blue-plaque" : ""));
+            var hasBluePlaque = p.books.some(function (x) { return x.bluePlaque; });
+            var b = el("button", "pin" + (p.area ? " area" : "") + (hasBluePlaque ? " blue-plaque" : ""));
             b.type = "button";
-            b.setAttribute("aria-label", p.name + ": " + p.books.map(function (x) { return x.title; }).join(", ") + (p.area ? " (area pin)" : "") + (isBluePlaque ? " (blue plaque)" : ""));
-            b.appendChild(mugImg(isBluePlaque ? "atlas/mug3d-pin-blue-plaque.png" : "atlas/mug3d-pin.png"));
+            b.setAttribute("aria-label", p.name + ": " + p.books.map(function (x) { return x.title; }).join(", ") + (p.area ? " (area pin)" : "") + (hasBluePlaque ? " (blue plaque)" : ""));
+            b.appendChild(mugImg("atlas/mug3d-pin.png"));
             b.appendChild(el("span", "rnum"));
             if (p.books.length > 1) { b.appendChild(el("span", "n", String(p.books.length))); }
             b.addEventListener("click", function (e) { e.stopPropagation(); showPlace(p.id, false); });
