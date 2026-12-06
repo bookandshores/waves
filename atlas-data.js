@@ -5,7 +5,6 @@
 // "area": true = the book names a region, not an exact address, so the pin sits inside the region (shown as a dashed ring).
 // "page": our own page for the book. "bookstore.html" means the book only has a card in our bookstore (no dedicated page yet).
 // "partner": optional, name of the press, author or organization that paid for a Launch Pin. Shows a "Partner pin" label on the card and the place page.
-// "mug": "blue-plaque" paints that place's pin as a heritage-blue "read me." mug with a white rim (The Palm House only).
 // "aliases": extra atlas.html# hashes that open this place (e.g. palm-house-blue-plaque -> london-thames).
 // "bluePlaque": on a book, adds a London-blue-plaque line to that book's popup: "[Author]'s [Title] was read here."
 // Buy link is https://bookshop.org/a/125864/<ISBN13> (affiliate ID 125864), unless "buy" gives the bookstore listing URL (e.g. a press).
@@ -304,7 +303,7 @@ window.bsAtlas = [
       page: "bookstore.html",
       src: "The Booker Prizes (book page: December 1962, the West Country; shortlisted for the Booker Prize 2025); Booker reading guide (Bill and Rita Simmons moved to Somerset from London); Hachette UK (Somerset, Bristol)" }
   ]},
-  { id: "london-thames", name: "London, along the Thames", lng: -0.1, lat: 51.505, area: true, cc: "GB", cont: "Europe", reg: ["london", "greater london", "thames", "england"], mug: "blue-plaque", aliases: ["palm-house-blue-plaque"], books: [
+  { id: "london-thames", name: "London, along the Thames", lng: -0.1, lat: 51.505, area: true, cc: "GB", cont: "Europe", reg: ["london", "greater london", "thames", "england"], aliases: ["palm-house-blue-plaque"], books: [
     { title: "The Palm House", author: "Gwendoline Riley", year: 2026, isbn: "9798896230526", cover: "atlas/cover-palm-house.jpg",
       setting: "London: a pub by the Thames and the literary magazine offices around it", note: "Longlisted for the 2026 Booker Prize. Friends, grief and a hostile takeover of a magazine.",
       bluePlaque: true,
