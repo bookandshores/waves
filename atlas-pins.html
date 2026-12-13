@@ -74,7 +74,7 @@
         <section class="pins-hero" aria-labelledby="pins-title">
             <p class="eyebrow">Book &amp; Shores Atlas</p>
             <h1 id="pins-title">All the Pins</h1>
-            <p>114 pins, 171 books. Pins mark a book's stated setting, or the press when the book names no place. Search by place, book or author, or narrow it down by region or reading route.</p>
+            <p><span id="pins-count">114 pins, 171 books.</span> Pins mark a book's stated setting, or the press when the book names no place. Search by place, book or author, or narrow it down by region or reading route.</p>
             <a class="btn" href="atlas.html">Open the map →</a>
         </section>
 
@@ -233,6 +233,16 @@
             <p class="fine">Each pin on the Book &amp; Shores Atlas marks a book's stated setting, or the press when the book names no place, with the source cited on its place page. Book &amp; Shores is an independent bookstore. When you buy through our links, we earn a small commission, and that supports the Atlas.</p>
         </div>
     </footer>
+    <script src="atlas-data.js?v=20261213c"></script>
+    <script>
+    /* Live pin/book count from atlas-data.js (same counting as atlas.js); the static text stays as a fallback. */
+    (function () {
+        var P = window.bsAtlas, c = document.getElementById("pins-count"); if (!P || !c) return;
+        var seen = {}; P.forEach(function (p) { p.books.forEach(function (k) { seen[k.isbn || (k.title + "|" + k.author)] = 1; }); });
+        function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
+        c.textContent = plural(P.length, "pin") + ", " + plural(Object.keys(seen).length, "book") + ".";
+    })();
+    </script>
     <script>
 (function () {
     var list = document.getElementById("pins-ul"); if (!list) return;
