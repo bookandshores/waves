@@ -289,3 +289,6 @@ footer a { color:var(--black); }
 .rs-cov img { display:block; height:170px; width:auto; max-width:130px; object-fit:contain; box-shadow:7px 7px 0 var(--black); transition:transform .15s; }
 .rs-cov:hover img, .rs-cov:focus-visible img { transform:translateY(-4px); }
 @media (max-width:600px) { .rs-ol { gap:1.5rem 1rem; } .rs-cov img { height:130px; max-width:100px; box-shadow:5px 5px 0 var(--black); } }
+/* B&S Dec 13 (AE): mobile only. The search placeholder "TYPE ANY PLACE OR BOOK TITLE" was cut off on phones; stack the Go there button under the box so the full hint shows. Desktop unchanged. */
+@media (max-width: 540px) { .ps-row { flex-direction: column; } .ps-go { width: 100%; } }
+@media (max-width: 359px) { .ps-box input::placeholder { font-size: .8rem; } }
