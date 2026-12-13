@@ -1106,8 +1106,8 @@ window.bsRoutes = [
       { title: "Strange Maps", author: "Uketsu, tr. Jim Rion", cover: "9780063577268.jpg", url: "book-strange-maps.html", page: "book-strange-maps.html", why: "A coastal village the publisher doesn't name. Pinned at HarperVia in New York." },
       { title: "The Museum of Silence", author: "Yoko Ogawa, tr. Stephen Snyder", cover: "9780593702062.jpg", url: "book-the-museum-of-silence.html", page: "book-the-museum-of-silence.html", why: "A small town the publisher doesn't name. Pinned at Pantheon in New York." }
     ] },
-  /* B&S: Tokyo by Ear: A Kissa Crawl, Weekly Reads Dec 13. A night walk, dusk to dawn. Reuses the existing Tokyo city pin for After Dark; Jazz Kissa is already pinned on the Seoul to Tokyo route. */
-  { id: "tokyo-by-ear", name: "Tokyo by Ear: A Kissa Crawl", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
+  /* B&S: Tokyo by Ear: Kissa Kissa Route, Weekly Reads Dec 13. A night walk, dusk to dawn. Reuses the existing Tokyo city pin for After Dark; Jazz Kissa is already pinned on the Seoul to Tokyo route. */
+  { id: "tokyo-by-ear", name: "Tokyo by Ear: Kissa Kissa Route", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
     note: "Dashed rings mark a ward or neighborhood, not an address. Tokyo Jazz Joints shows up at three stops, one for each ward it names. The last stop is Tokyo's city pin, which also holds A Quiet Place. Each popup cites its source.",
     blurb: "Five stops. A night walk through Tokyo's listening rooms, from Shinjuku to dawn.",
     stops: ["tokyo-shinjuku", "tokyo-aoyama", "tokyo-setagaya", "tokyo-ota", "tokyo"],
