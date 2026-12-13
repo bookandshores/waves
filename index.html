@@ -421,8 +421,9 @@
             .wrp-art { margin: 0; }
             .wrp-art img { display: block; width: 100%; height: auto; box-shadow: 10px 10px 0 var(--black); }
             /* B&S: Tokyo by Ear (Dec 13) issue only: design title under the illustration */
-            .wrp-ear-title { display: flex; justify-content: center; align-items: baseline; gap: .28em; margin: 1.9rem 10px 0 0; color: var(--black); text-decoration: none; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(3rem, 7.2vw, 5.2rem); line-height: 1; letter-spacing: .03em; white-space: nowrap; transition: opacity .15s; }
-            .wrp-ear-title .wrp-ear-by { font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-style: italic; font-size: .42em; letter-spacing: 0; }
+            .wrp-ear-title { display: flex; flex-direction: column; align-items: flex-start; width: fit-content; margin: 1.7rem 10px 0 0; color: var(--black); text-decoration: none; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(3.2rem, 7.6vw, 5.6rem); line-height: .84; letter-spacing: .02em; transition: opacity .15s; }
+            .wrp-ear-title > span { display: block; }
+            .wrp-ear-title .wrp-ear-by { font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-style: italic; font-size: .4em; line-height: 1.15; letter-spacing: 0; padding-left: .12em; }
             .wrp-ear-title:hover, .wrp-ear-title:focus-visible { opacity: .72; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .1em; }
             .wrp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 1.4rem; }
             .wrp-book { min-width: 0; }
@@ -454,7 +455,7 @@
                 <div class="wrp-layout">
                     <figure class="wrp-art">
                         <img src="weekly-reads-tokyo-by-ear-illustration.jpg?v=2" width="886" height="1161" loading="lazy" alt="Book &amp; Shores illustration: a pin-up woman in a pink floral robe holds a read me. mug beside a record turntable, with Tokyo Tower and a Tokyo street behind her, signed AE">
-                        <a class="wrp-ear-title" href="atlas.html#tokyo-by-ear" aria-label="Take the Tokyo by Ear route on the B&amp;S Literary Atlas"><span>TOKYO</span> <span class="wrp-ear-by">by</span> <span>EAR</span></a>
+                        <a class="wrp-ear-title" href="atlas.html#tokyo-by-ear" aria-label="Take the Tokyo by Ear route on the B&amp;S Literary Atlas"><span>TOKYO</span><span class="wrp-ear-by">by</span><span>EAR</span></a>
                     </figure>
                     <div class="wrp-grid" id="weekly-grid">
                     <div class="wrp-book">
