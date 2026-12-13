@@ -141,6 +141,11 @@ window.bsAtlas = [
       setting: "Tokyo, in a hillside neighborhood called Yoyogi (it opens on a business trip in the Kansai region)", note: "A postwar mystery about a wife's secret life.",
       page: "bookstore.html",
       src: "Bitter Lemon Press, Penguin Random House, East Asian Literature in Translation (Yoyogi, Tokyo)" }
+,
+    { title: "After Dark", author: "Haruki Murakami, tr. Jay Rubin", year: 2008, isbn: "9780307278739", cover: "9780307278739.jpg", page: "book-after-dark.html",
+      setting: "Tokyo, one night from midnight to dawn, through \"the sleeping city\"", note: "Weekly Reads, Dec 13. Vintage, paperback. The publisher names only Tokyo, so the dashed ring marks the city.",
+      srcUrl: "https://www.penguinrandomhouse.com/books/118712/",
+      src: "Penguin Random House book page (\"a thrilling account of the magical hours separating midnight from dawn\"; \"an odyssey through the sleeping city\"; \"a diverse cast of Tokyo residents\")" }
   ]},
   { id: "hiroshima", name: "Hiroshima, Japan", lng: 132.4553, lat: 34.3853, area: false, cc: "JP", cont: "Asia", reg: ["hiroshima"], books: [
     { title: "Hiroshima, 8:15: The Lost Memoir", author: "Kiyoshi Tanimoto", isbn: "9798217197972", cover: "atlas/cover-hiroshima-8-15.jpg",
@@ -634,6 +639,38 @@ window.bsAtlas = [
       srcUrl: "https://erg.media/pages/jazz-kissa",
       src: "ERG Media book page (\"From the heart of Tokyo to the most remote corners of the country, listening bars popularly known as Jazz Kissa have shaped Japanese musical culture since the 1940s\")" }
   ]}
+  ,{ id: "tokyo-shinjuku", name: "Shinjuku, Tokyo, Japan", lng: 139.7097, lat: 35.7014, area: true, cc: "JP", cont: "Asia", reg: ["tokyo", "shinjuku", "kanto", "japan", "kissa", "jazz"], books: [
+    { title: "Tokyo Jazz Joints", author: "Philip Arneill with James Catchpole", year: 2023, isbn: "9783969001202", cover: "9783969001202.jpg", page: "book-tokyo-jazz-joints.html",
+      setting: "Photographs of Tokyo's jazz bars, including Narcissus and Samurai in Shinjuku-ku", note: "Weekly Reads, Dec 13. Kehrer Verlag, 2023, hardcover. The dashed ring marks the ward, not a bar's address.",
+      srcUrl: "https://facesmag.com/culture-en/tokyo-jazz-joints-by-philip-arneill/",
+      src: "FACES magazine on the book, photo captions \"Narcissus, Shinjuku-ku, Tokyo\" and \"Samurai, Shinjuku-ku, Tokyo\"" },
+    { title: "Free Jazz in Japan: A Personal History", author: "Teruto Soejima, tr. Kato David Hopkins", isbn: "9784990863654", cover: "9784990863654.jpg", page: "book-free-jazz-in-japan.html",
+      setting: "Pit Inn and the New Jazz Hall in Shinjuku, where in 1969 Soejima helped found Tokyo's first venue devoted to free jazz", note: "Weekly Reads, Dec 13. Public Bath Press. The New Jazz Hall opened in November 1969 in a room on Pit Inn's second floor. The dashed ring marks the neighborhood.",
+      srcUrl: "https://www.soundohm.com/product/free-jazz-in-japan-book",
+      src: "Soundohm book page (\"In 1969 Soejima helped found the New Jazz Hall in Tokyo, the city's first venue devoted to free jazz\"); Point of Departure, \"Omnidirectional Projection: Teruto Soejima and Japanese Free Jazz\" (the hall opened in November 1969 in a storage room on Pit Inn's second floor); Wikipedia, Pit Inn (\"a jazz club in Shinjuku, Tokyo\"); All About Jazz review (Pit Inn, Ginparis)" },
+    { title: "World Film Locations: Tokyo", author: "Chris MaGee (ed.)", year: 2011, isbn: "9781841504834", cover: "9781841504834.jpg", page: "book-world-film-locations-tokyo.html",
+      setting: "Fifty film scenes shot in Tokyo, with a spotlight essay on Shinjuku, \"Shinjuku: Dawn is Wet\"", note: "Weekly Reads, Dec 13. Intellect Books, 2011. The dashed ring marks the neighborhood the essay covers.",
+      srcUrl: "https://www.intellectbooks.com/world-film-locations-tokyo",
+      src: "Intellect Books book page (\"50 scenes from classic and contemporary films\"; contents list \"Shinjuku: Dawn is Wet\" by Stephen Sarrazin)" }
+  ]}
+  ,{ id: "tokyo-aoyama", name: "Aoyama, Tokyo, Japan", lng: 139.715, lat: 35.6653, area: true, cc: "JP", cont: "Asia", reg: ["tokyo", "aoyama", "minato", "kanto", "japan"], books: [
+    { title: "South of the Border, West of the Sun", author: "Haruki Murakami, tr. Philip Gabriel", year: 2000, isbn: "9780679767398", cover: "9780679767398.jpg", page: "book-south-of-the-border-west-of-the-sun.html",
+      setting: "Hajime's jazz bars, including Robin's Nest: \"an upscale jazz bar in the basement of a brand-new building in Aoyama\"", note: "Weekly Reads, Dec 13. Vintage International, paperback. The bars are fictional, so the dashed ring marks the neighborhood, not a bar.",
+      srcUrl: "https://www.penguinrandomhouse.com/books/118724/",
+      src: "Murakami, South of the Border, West of the Sun, tr. Philip Gabriel (Vintage), Hajime's jazz bar in Aoyama (quoted from the novel); Penguin Random House book page for the edition (Hajime, jazz bars)" }
+  ]}
+  ,{ id: "tokyo-setagaya", name: "Setagaya, Tokyo, Japan", lng: 139.6532, lat: 35.6466, area: true, cc: "JP", cont: "Asia", reg: ["tokyo", "setagaya", "kanto", "japan", "kissa", "jazz"], books: [
+    { title: "Tokyo Jazz Joints", author: "Philip Arneill with James Catchpole", year: 2023, isbn: "9783969001202", cover: "9783969001202.jpg", page: "book-tokyo-jazz-joints.html",
+      setting: "Photographs of Miles, a jazz bar in Setagaya-ku, one of the bars in the book", note: "Weekly Reads, Dec 13. Kehrer Verlag, 2023, hardcover. The dashed ring marks the ward, not the bar's address.",
+      srcUrl: "https://facesmag.com/culture-en/tokyo-jazz-joints-by-philip-arneill/",
+      src: "FACES magazine on the book, photo caption \"Miles, Setagaya-ku, Tokyo\"" }
+  ]}
+  ,{ id: "tokyo-ota", name: "Ota, Tokyo, Japan", lng: 139.7161, lat: 35.5614, area: true, cc: "JP", cont: "Asia", reg: ["tokyo", "ota", "kanto", "japan", "kissa", "jazz"], books: [
+    { title: "Tokyo Jazz Joints", author: "Philip Arneill with James Catchpole", year: 2023, isbn: "9783969001202", cover: "9783969001202.jpg", page: "book-tokyo-jazz-joints.html",
+      setting: "Photographs of Pithecanthropus Erectus, a jazz bar in Ota-ku, one of the bars in the book", note: "Weekly Reads, Dec 13. Kehrer Verlag, 2023, hardcover. The dashed ring marks the ward, not the bar's address.",
+      srcUrl: "https://facesmag.com/culture-en/tokyo-jazz-joints-by-philip-arneill/",
+      src: "FACES magazine on the book, photo caption \"Pithecanthropus Erectus, Ota-ku, Tokyo\"" }
+  ]}
   ,{ id: "japan-caring-for-a-corpse", name: "The Japanese mountains, Japan", heading: "Caring for a Corpse", sub: "The Japanese mountains, Japan", lng: 138.2529, lat: 36.2048, area: true, cc: "JP", cont: "Asia", reg: ["japan", "japanese mountains", "japanese alps", "honshu", "japanese literature"], books: [
     { title: "Caring for a Corpse", author: "Harumi Miura, tr. Tristan Hill", isbn: "9798855427875", cover: "9798855427875.jpg", page: "book-caring-for-a-corpse.html",
       setting: "A sprawling, ominous mansion \"deep in the Japanese mountains\"", note: "Weekly Reads No. 6, Nov 21. Avocado House (Yen Press). The publisher doesn't name the mountains, so the dashed ring marks Japan, not one place.",
@@ -1058,7 +1095,7 @@ window.bsRoutes = [
       signup: "https://tally.so/r/Z9Ed5o", finish: "https://tally.so/r/gbd5DO", routeLabel: "Weekly Reads" } },
   /* B&S: Six Strange Ones, Weekly Reads No. 6 (Nov 21): Japanese Literature. AE's go, Nov 23. Only this week's six books.
      Only Caring for a Corpse has a publisher-stated setting (the Japanese mountains); the other five name no real place and are listed, not pinned. */
-  { id: "six-strange-ones", name: "Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: true, order: "plus five more listed below the map", color: "#0b5d6b",
+  { id: "six-strange-ones", name: "Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: false, order: "plus five more listed below the map", color: "#0b5d6b",
     note: "Pins sit only where a publisher names the place. Five of this week's six books name no real place, so they're listed below the map and pinned at their presses. Each popup cites its source.",
     blurb: "The Nov 21 Weekly Reads picks: Japanese Literature. Only Caring for a Corpse names a real place, the Japanese mountains. The other five are pinned at their presses.",
     stops: ["japan-caring-for-a-corpse"],
@@ -1068,6 +1105,15 @@ window.bsRoutes = [
       { title: "Cursed Thing", author: "Nashi, tr. Jim Rion", cover: "9781846019180.jpg", url: "book-cursed-thing.html", page: "book-cursed-thing.html", why: "A city the publisher doesn't name. Pinned at Octopus in London." },
       { title: "Strange Maps", author: "Uketsu, tr. Jim Rion", cover: "9780063577268.jpg", url: "book-strange-maps.html", page: "book-strange-maps.html", why: "A coastal village the publisher doesn't name. Pinned at HarperVia in New York." },
       { title: "The Museum of Silence", author: "Yoko Ogawa, tr. Stephen Snyder", cover: "9780593702062.jpg", url: "book-the-museum-of-silence.html", page: "book-the-museum-of-silence.html", why: "A small town the publisher doesn't name. Pinned at Pantheon in New York." }
+    ] },
+  /* B&S: Tokyo by Ear: A Kissa Crawl, Weekly Reads Dec 13. A night walk, dusk to dawn. Reuses the existing Tokyo city pin for After Dark; Jazz Kissa is already pinned on the Seoul to Tokyo route. */
+  { id: "tokyo-by-ear", name: "Tokyo by Ear: A Kissa Crawl", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
+    note: "Dashed rings mark a ward or neighborhood, not an address. Tokyo Jazz Joints shows up at three stops, one for each ward it names. The last stop is Tokyo's city pin, which also holds A Quiet Place. Each popup cites its source.",
+    blurb: "Five stops. A night walk through Tokyo's listening rooms, from Shinjuku to dawn.",
+    stops: ["tokyo-shinjuku", "tokyo-aoyama", "tokyo-setagaya", "tokyo-ota", "tokyo"],
+    alsoSub: "Already on the map. Pinned in Tokyo on the Seoul to Tokyo route.",
+    alsoOn: [
+      { title: "Jazz Kissa: Japan's Greatest Listening Cafes", author: "Katsumasa Kusunose", cover: "weekly-jazz-kissa.jpg", url: "book-jazz-kissa.html", page: "book-jazz-kissa.html", why: "Listening cafes, starting in Tokyo. Read it first." }
     ] },
   /* Gothic October is retired for now (hidden: true): no chip, no route; its pins stay on the map. Remove "hidden" to bring it back. */
   { id: "gothic-october", hidden: true, name: "Gothic October", eyebrow: "A reading route · Halloween 2026", moody: true, color: "#4a0f22",

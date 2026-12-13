@@ -252,7 +252,7 @@
         if (ROUTE.alsoOn && ROUTE.alsoOn.length) {
             var sec = el("div", "rl-extra rl-also");
             sec.appendChild(el("h4", null, "Also on this route"));
-            sec.appendChild(el("p", "rl-also-sub", "Weekly Reads picks with no single named place. On the list, off the map."));
+            sec.appendChild(el("p", "rl-also-sub", ROUTE.alsoSub || "Weekly Reads picks with no single named place. On the list, off the map."));
             var ul = el("ul", "rl-also-ul");
             ROUTE.alsoOn.forEach(function (b) {
                 var li = el("li"), a = el("a"); a.href = b.url; a.target = "_blank"; a.rel = "noopener";
@@ -298,7 +298,7 @@
             box.appendChild(btn);
             li.appendChild(box); ol.appendChild(li);
         });
-        var books = 0; routeStops.forEach(function (id) { books += place(id).books.length; });
+        var seen = {}, books = 0; routeStops.forEach(function (id) { place(id).books.forEach(function (b) { if (!seen[b.title]) { seen[b.title] = 1; books += 1; } }); });
         document.getElementById("route-blurb").textContent = plural(routeStops.length, "stop") + ", " + plural(books, "book") + ", " + (ROUTE.order || "oldest to newest") + ". " + (ROUTE.blurb.split(". ").slice(1).join(". ") || "");
         var bt = document.getElementById("route-title"); if (bt) { bt.textContent = ROUTE.name; }
         var be = document.getElementById("route-eyebrow"); if (be) { be.textContent = ROUTE.eyebrow || "A reading route"; }

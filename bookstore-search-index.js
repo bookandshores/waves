@@ -28,6 +28,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "After Dark",
+"author": "Haruki Murakami",
+"isbn": "9780307278739",
+"cover": "9780307278739.jpg",
+"buy": "https://bookshop.org/a/125864/9780307278739",
+"page": "book-after-dark.html",
+"aff": true
+},
+{
 "title": "Air",
 "author": "Christian Kracht (translated by Daniel Bowles)",
 "isbn": "9781324094586",
@@ -475,6 +484,15 @@ window.bsSearchIndex = [
 "cover": "weekly-fracture.jpg",
 "buy": "https://bookshop.org/a/125864/9789083449845",
 "page": "book-fracture.html",
+"aff": true
+},
+{
+"title": "Free Jazz in Japan: A Personal History",
+"author": "Teruto Soejima",
+"isbn": "9784990863654",
+"cover": "9784990863654.jpg",
+"buy": "https://bookshop.org/a/125864/9784990863654",
+"page": "book-free-jazz-in-japan.html",
 "aff": true
 },
 {
@@ -1216,6 +1234,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "South of the Border, West of the Sun",
+"author": "Haruki Murakami",
+"isbn": "9780679767398",
+"cover": "9780679767398.jpg",
+"buy": "https://bookshop.org/a/125864/9780679767398",
+"page": "book-south-of-the-border-west-of-the-sun.html",
+"aff": true
+},
+{
 "title": "The Space Behind the Face: Life Stories (pre-order)",
 "author": "Robert Wilson with Keith McDermott",
 "isbn": "9798217061273",
@@ -1342,6 +1369,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Tokyo Jazz Joints",
+"author": "Philip Arneill, James Catchpole",
+"isbn": "9783969001202",
+"cover": "9783969001202.jpg",
+"buy": "https://bookshop.org/a/125864/9783969001202",
+"page": "book-tokyo-jazz-joints.html",
+"aff": true
+},
+{
 "title": "Touch of Grey, or How the Grateful Dead Became Pop Stars",
 "author": "John Brackett",
 "isbn": "9781478038894",
@@ -1438,6 +1474,15 @@ window.bsSearchIndex = [
 "cover": "Wild.png",
 "buy": "https://bookshop.org/a/125864/9780375706431",
 "page": "bookstore.html",
+"aff": true
+},
+{
+"title": "World Film Locations: Tokyo",
+"isbn": "9781841504834",
+"cover": "9781841504834.jpg",
+"buy": "https://bookshop.org/a/125864/9781841504834",
+"page": "book-world-film-locations-tokyo.html",
+"author": "",
 "aff": true
 },
 {
