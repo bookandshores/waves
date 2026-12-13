@@ -181,7 +181,7 @@
         document.getElementById("map").classList.toggle("moody", moody);
         document.querySelector(".airmail").classList.toggle("moody", moody);
         Array.prototype.forEach.call(document.querySelectorAll(".route-chip[data-route]"), function (c) { c.setAttribute("aria-pressed", String(on && c.getAttribute("data-route") === ROUTE.id)); });
-        var banner = document.getElementById("route-banner"); if (banner) { banner.hidden = !on; banner.classList.toggle("award", !ROUTE.moody); }
+        var banner = document.getElementById("route-banner"); if (banner) { banner.hidden = true; /* AE Dec 13: route header box removed */ banner.classList.toggle("award", !ROUTE.moody); }
         var rl = document.getElementById("route-list"); if (rl) { rl.hidden = !on; rl.classList.toggle("award", !ROUTE.moody); }
         Object.keys(markers).forEach(function (id) {
             var i = routeStops.indexOf(id), m = markers[id].el;
@@ -208,6 +208,7 @@
                     { padding: 46, duration: dur, maxZoom: 3 });
             }
         }
+        var mn = document.getElementById("map-note"); if (mn) { mn.hidden = on; } // AE Dec 13: no footnote under the route
         paintRoute();
         if (!silent) {
             try { history.replaceState(null, "", on ? "#" + ROUTE.id : location.pathname + location.search); } catch (e) { /* file:// etc. */ }
@@ -219,66 +220,37 @@
         var small = mapEl.clientWidth < 600;
         map.fitBounds(routeBounds(), { padding: small ? { top: 40, bottom: 40, left: 30, right: 30 } : 90, duration: reduce ? 0 : 1100, maxZoom: 5 });
     }
-    // Books on the route with no single named place, and the route ticket stub block.
-    function fillExtras() {
-        var list = document.getElementById("route-list"); if (!list) { return; }
-        var old = list.querySelectorAll(".rl-extra"); Array.prototype.forEach.call(old, function (n) { n.parentNode.removeChild(n); });
-        var note = document.getElementById("route-note");
-        if (ROUTE.alsoOn && ROUTE.alsoOn.length) {
-            var sec = el("div", "rl-extra rl-also");
-            sec.appendChild(el("h4", null, "Also on this route"));
-            sec.appendChild(el("p", "rl-also-sub", ROUTE.alsoSub || "Weekly Reads picks with no single named place. On the list, off the map."));
-            var ul = el("ul", "rl-also-ul");
-            ROUTE.alsoOn.forEach(function (b) {
-                var li = el("li"), a = el("a"); a.href = b.url; a.target = "_blank"; a.rel = "noopener";
-                var img = el("img"); img.src = b.cover; img.alt = b.title + " by " + b.author; img.loading = "lazy"; a.appendChild(img);
-                var t = el("span", "rl-also-t", b.title); a.appendChild(t);
-                a.appendChild(el("span", "rl-also-a", b.author));
-                if (b.why) { a.appendChild(el("span", "rl-also-w", b.why)); }
-                li.appendChild(a); ul.appendChild(li);
-            });
-            sec.appendChild(ul); list.insertBefore(sec, note);
-        }
-        if (ROUTE.stub) {
-            var s = ROUTE.stub, box = el("div", "rl-extra rl-stub");
-            var fig = el("img", "rl-stub-img"); fig.src = s.img; fig.alt = s.alt || ""; fig.loading = "lazy"; box.appendChild(fig);
-            var tx = el("div", "rl-stub-tx");
-            tx.appendChild(el("h4", null, "How to get your route stub"));
-            var ol = el("ol", "rl-stub-ol");
-            [["Sign up for the route. ", "Pick \u201c" + s.routeLabel + "\u201d.", s.signup, "Start the route"],
-             ["Read the route's books. ", "Any order, your pace.", null, null],
-             ["Tell us each one you finish. ", "We email you a signed, numbered stub.", s.finish, "I finished a book"]].forEach(function (st) {
-                var li = el("li"); li.appendChild(el("strong", null, st[0])); li.appendChild(document.createTextNode(st[1]));
-                if (st[2]) { var a = el("a", "rl-stub-btn", st[3] + " \u2192"); a.href = st[2]; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a); }
-                ol.appendChild(li);
-            });
-            tx.appendChild(ol);
-            tx.appendChild(el("p", "rl-stub-go", "Go There. Read It."));
-            box.appendChild(tx); list.insertBefore(box, note);
-        }
-    }
-    // Fill the banner and stop list for the current route.
+    // AE Dec 13: simplified route view. Below the map, the stops in order: numbered circle, short place label, cover(s).
+    function shortPlace(name) { return String(name || "").split(",")[0].replace(/\s*\(.*\)\s*$/, "").trim(); }
     function fillRoute() {
         var ol = document.getElementById("route-ol");
         ol.textContent = "";
         routeStops.forEach(function (id, i) {
-            var p = place(id), li = el("li");
-            li.appendChild(el("span", "rn", String(i + 1)));
-            var box = el("div", "rb");
-            box.appendChild(el("div", "rp", p.name));
-            p.books.forEach(function (b) { box.appendChild(el("div", "rt", b.title + " · " + b.author + (b.year ? ", " + b.year : ""))); });
-            var btn = el("button", "pl-show", "Show stop " + (i + 1)); btn.type = "button";
-            btn.setAttribute("aria-label", "Show stop " + (i + 1) + ", " + p.name + ", on the map");
-            btn.addEventListener("click", function () { if (!routeOn) { setRoute(true); } showPlace(id, true); });
-            box.appendChild(btn);
-            li.appendChild(box); ol.appendChild(li);
+            var p = place(id), li = el("li", "rs-stop");
+            var go = el("button", "rs-go"); go.type = "button";
+            go.setAttribute("aria-label", "Show stop " + (i + 1) + ", " + p.name + ", on the map");
+            go.appendChild(el("span", "rn", String(i + 1)));
+            go.appendChild(el("span", "rs-place", shortPlace(p.name)));
+            go.addEventListener("click", function () { if (!routeOn) { setRoute(true); } showPlace(id, true); });
+            li.appendChild(go);
+            var covs = el("div", "rs-covers");
+            p.books.forEach(function (b) {
+                var img = el("img"); img.src = b.cover; img.alt = "Cover of " + b.title + " by " + b.author; img.loading = "lazy";
+                var a = el("a", "rs-cov");
+                if (b.page) {
+                    a.href = b.page; a.setAttribute("aria-label", b.title + " by " + b.author);
+                } else {
+                    a.href = "#"; a.setAttribute("aria-label", "Show stop " + (i + 1) + ", " + p.name + ", on the map");
+                    a.addEventListener("click", function (e) { e.preventDefault(); if (!routeOn) { setRoute(true); } showPlace(id, true); });
+                }
+                a.appendChild(img); covs.appendChild(a);
+            });
+            li.appendChild(covs); ol.appendChild(li);
         });
         var seen = {}, books = 0; routeStops.forEach(function (id) { place(id).books.forEach(function (b) { if (!seen[b.title]) { seen[b.title] = 1; books += 1; } }); });
         document.getElementById("route-blurb").textContent = plural(routeStops.length, "stop") + ", " + plural(books, "book") + ", " + (ROUTE.order || "oldest to newest") + ". " + (ROUTE.blurb.split(". ").slice(1).join(". ") || "");
         var bt = document.getElementById("route-title"); if (bt) { bt.textContent = ROUTE.name; }
         var be = document.getElementById("route-eyebrow"); if (be) { be.textContent = ROUTE.eyebrow || "A reading route"; }
-        var rn = document.getElementById("route-note"); if (rn) { rn.textContent = ROUTE.note || "Each popup cites its source."; }
-        fillExtras();
     }
     function renderRoute() {
         if (!ROUTE) { return; }

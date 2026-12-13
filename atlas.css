@@ -274,3 +274,18 @@ footer a { color:var(--black); }
 @media (max-width:600px) { .rl-stub { flex-direction:column; } .rl-stub-img { width:170px; } .rl-stub-tx h4 { text-align:center; } .rl-also-ul { grid-template-columns:repeat(2,1fr); } .rl-also-ul img { height:130px; } .rl-stub-btn { margin:.3rem 0 0; } }
 .route-list .pl-show { margin-top:.45rem; font:inherit; font-size:.7rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:.35rem .7rem; background:var(--yellow); color:var(--black); border:0; border-radius:5px; cursor:pointer; }
 .route-list .pl-show:hover { background:var(--red); color:#fff; }
+
+/* B&S Dec 13 (AE): simplified route view. Stops in order below the map, with covers. */
+.route-list.route-stops { background:none; border:0; box-shadow:none; padding:0; margin:1.8rem auto 0; max-width:1000px; }
+.route-list.route-stops.award { background:none; box-shadow:none; }
+.rs-ol { list-style:none; display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.8rem 1.6rem; margin:0; padding:0 8px 8px 0; }
+.rs-stop { display:flex; flex-direction:column; align-items:center; text-align:center; max-width:100%; }
+.rs-go { display:flex; flex-direction:column; align-items:center; gap:.4rem; background:none; border:0; padding:0; margin:0 0 .9rem; cursor:pointer; color:var(--black); font:inherit; }
+.rs-go .rn { width:38px; height:38px; border-radius:50%; background:var(--black); border:3px solid var(--black); display:flex; align-items:center; justify-content:center; font:700 1.1rem/1 'Oswald',sans-serif; color:var(--yellow); }
+.rs-go .rs-place { font-family:'Oswald',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.04em; font-size:1.05rem; line-height:1.1; }
+.rs-go:hover .rs-place, .rs-go:focus-visible .rs-place { text-decoration:underline; }
+.rs-covers { display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-end; gap:.9rem; padding:0 7px 7px 0; }
+.rs-cov { display:block; }
+.rs-cov img { display:block; height:170px; width:auto; max-width:130px; object-fit:contain; box-shadow:7px 7px 0 var(--black); transition:transform .15s; }
+.rs-cov:hover img, .rs-cov:focus-visible img { transform:translateY(-4px); }
+@media (max-width:600px) { .rs-ol { gap:1.5rem 1rem; } .rs-cov img { height:130px; max-width:100px; box-shadow:5px 5px 0 var(--black); } }
