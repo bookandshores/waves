@@ -658,6 +658,11 @@ window.bsAtlas = [
       setting: "Hajime's jazz bars, including Robin's Nest: \"an upscale jazz bar in the basement of a brand-new building in Aoyama\"", note: "Weekly Reads, Dec 13. Vintage International, paperback. The bars are fictional, so the dashed ring marks the neighborhood, not a bar.",
       srcUrl: "https://www.penguinrandomhouse.com/books/118724/",
       src: "Murakami, South of the Border, West of the Sun, tr. Philip Gabriel (Vintage), Hajime's jazz bar in Aoyama (quoted from the novel); Penguin Random House book page for the edition (Hajime, jazz bars)" }
+    ,
+    { title: "Hard-Boiled Wonderland and the End of the World", author: "Haruki Murakami, tr. Alfred Birnbaum", year: 1993, isbn: "9780679743460", cover: "9780679743460.jpg",
+      setting: "Aoyama, Tokyo: the narrator escapes the underground maze of the INKlings and comes up at Aoyama-itchōme Station on the Ginza Line", note: "Vintage International, paperback. The novel names Aoyama and the Gaien district around it, so the dashed ring marks the neighborhood.",
+      srcUrl: "https://murakamipilgrimage.com/hard-boiled-wonderland-end-world/",
+      src: "The Murakami Pilgrimage, Hard-Boiled Wonderland guide (much of the underground action runs between Sendagaya and Aoyama-itchōme); Urazumi, In Search of Naoko's Well, ch. 3, quoting the novel (the Professor's route from near Meiji Shrine through the Gaien to the Ginza Line beneath Aoyama-dōri) and Murakami, Underground (he emerges at Aoyama-itchōme Station)" }
   ]}
   ,{ id: "tokyo-setagaya", name: "Setagaya, Tokyo, Japan", lng: 139.6532, lat: 35.6466, area: true, cc: "JP", cont: "Asia", reg: ["tokyo", "setagaya", "kanto", "japan", "kissa", "jazz"], books: [
     { title: "Tokyo Jazz Joints", author: "Philip Arneill with James Catchpole", year: 2023, isbn: "9783969001202", cover: "9783969001202.jpg", page: "book-tokyo-jazz-joints.html",
