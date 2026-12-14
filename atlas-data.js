@@ -1068,6 +1068,13 @@ window.bsAtlas = [
       src: "Blake Morrison, The Guardian, May 27, 2025 (\"growing up, as he was, in Cheltenham\"), https://www.theguardian.com/books/2025/may/27/homework-by-geoff-dyer-review-coming-of-age-in-70s-england; Canongate book page (Cheltenham Grammar School; \"This Gloucestershire lad\"), https://canongate.co.uk/books/5228-homework-a-memoir/" }
   ]}
 
+  ,{ id: "new-england", name: "New England, USA", lng: -72.05, lat: 41.75, area: true, cc: "US", cont: "North America", reg: ["new england", "connecticut", "rhode island", "southern new england", "hartford", "providence"], books: [
+    { title: "The Yellow Wallpaper and Other Stories of Liberation", author: "Charlotte Perkins Gilman, selected and introduced by Ulrich Baer", year: 2021, isbn: "9781954525832", cover: "9781954525832.jpg", page: "bookstore.html",
+      setting: "New England: a rented colonial mansion, a hereditary estate, with the yellow-papered nursery at the top of the house",
+      note: "The story names no town, so the dashed ring marks the region, not one house. With it are nine more stories of liberation by Djuna Barnes, Kate Chopin, Sui Sin Far, Zora Neale Hurston, Nella Larsen, Gertrude Stein, Elizabeth Stoddard, Frances Ellen Watkins Harper and Edith Wharton. Warbler Press, paperback, 2021.",
+      srcUrl: "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/yellow-wallpaper",
+      src: "Encyclopedia.com (Gale), \u201cThe Yellow Wallpaper\u201d: the story takes place in New England in the 1880s; the story itself, Project Gutenberg (\"A colonial mansion, a hereditary estate\" ... \"So we took the nursery, at the top of the house\"), https://www.gutenberg.org/ebooks/1952; Warbler Press book page for this edition, https://warblerpress.com/the-yellow-wallpaper/" }
+  ]}
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
