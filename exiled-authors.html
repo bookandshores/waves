@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="robots" content="max-image-preview:large">
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+    <link rel="manifest" href="site.webmanifest">
+    <title>Exiled Authors: No Return Address | Why Writers Were Exiled | Book &amp; Shores Atlas</title>
+    <meta name="description" content="Why writers were exiled, from Ovid and Dante to Salman Rushdie, Juan Gelman and Edward Snowden, and the 47 stops of the Exiled Authors: No Return Address route on the Book &amp; Shores Atlas.">
+    <link rel="canonical" href="https://bookandshores.com/exiled-authors.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Exiled Authors: No Return Address | Why Writers Were Exiled | Book &amp; Shores Atlas">
+    <meta property="og:description" content="Why writers were exiled, from Ovid and Dante to Salman Rushdie, Juan Gelman and Edward Snowden, and the 47 stops of the Exiled Authors: No Return Address route on the Book &amp; Shores Atlas.">
+    <meta property="og:url" content="https://bookandshores.com/exiled-authors.html">
+    <meta property="og:image" content="https://bookandshores.com/og-image-ffb000.png?v=1">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@bookandshores">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --yellow: #FFB000;
+            --black: #000;
+            --dark-black: #111;
+            --gray: #444;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            font-size: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        body {
+            background: var(--yellow);
+            color: var(--black);
+            font-family: 'IBM Plex Mono', monospace;
+            line-height: 1.6;
+            min-height: 100vh;
+            font-size: clamp(1rem, 3.5vw, 1.125rem);
+        }
+        header {
+            padding: 3rem 1rem 2rem;
+            text-align: center;
+            border-bottom: 4px solid var(--black);
+        }
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(3rem, 9vw, 6.5rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 0.92;
+        }
+        nav {
+            margin: 2rem 0 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: var(--black);
+            text-decoration: none;
+            font-size: clamp(1rem, 4vw, 1.2rem);
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+        }
+        .section {
+            margin: 0 auto 5rem;
+            max-width: 1000px;
+            padding: 2.5rem 1.8rem;
+            border: 3px solid var(--black);
+            background: rgba(255,255,255,0.07);
+            border-radius: 12px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+        }
+        h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .intro-text {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-size: clamp(1rem, 3.8vw, 1.15rem);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.5;
+        }
+        .social-links {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .social-links a {
+            color: var(--black);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .social-links a:hover {
+            color: var(--dark-black);
+        }
+        .social-links svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2.5rem 2rem;
+            justify-items: center;
+        }
+        .book-card {
+            width: 180px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .book-card:hover {
+            transform: translateY(-6px);
+        }
+        .book-cover-frame {
+            width: 160px;
+            height: 240px;
+            margin: 0 auto 1rem;
+            background: white;
+            border: 4px solid var(--black);
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .book-cover-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .book-title {
+            font-size: clamp(1rem, 3.5vw, 1.15rem);
+            font-weight: 500;
+            line-height: 1.35;
+        }
+        .payment-buttons {
+            margin-top: 0.8rem;
+        }
+        .btn, .payment-btn {
+            display: inline-block;
+            padding: 0.65rem 1.2rem;
+            background: var(--black);
+            color: var(--yellow);
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            width: 100%;
+            font-size: 0.95rem;
+        }
+        .btn:hover, .payment-btn:hover {
+            background: var(--dark-black);
+        }
+        footer {
+            text-align: center;
+            padding: 4rem 2rem 3rem;
+            background: rgba(0,0,0,0.03);
+            border-top: 4px solid var(--black);
+        }
+    
+        /* B&S: book page additions */
+        .book-detail { display:grid; grid-template-columns: minmax(180px,280px) 1fr; gap:2rem; align-items:start; }
+        .book-detail img { width:100%; border:3px solid var(--black); border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,0.25); }
+        .book-detail h2 { text-align:left; margin-bottom:0.4rem; }
+        .book-meta { color:var(--gray); margin-bottom:1.2rem; }
+        .curator-note { border-left:4px solid var(--black); padding-left:1rem; margin:1.4rem 0; font-style:italic; }
+        .buy-btn { display:inline-block; background:var(--black); color:var(--yellow); padding:0.9rem 2.2rem; border-radius:8px; text-decoration:none; font-family:'Oswald',sans-serif; font-size:1.3rem; letter-spacing:0.05em; }
+        .more-reads { display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; }
+        .more-reads a { color:var(--black); }
+        @media (max-width:640px){ .book-detail{ grid-template-columns:1fr; } .book-detail h2{ text-align:center; } }
+        /* B&S: shortlist page */
+        .books-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+        .book-card { width: 220px; }
+        .blurb { font-size: 0.9rem; line-height: 1.45; margin-top: 0.5rem; text-align: left; }
+        .updated { text-align:center; font-size:0.85rem; color:var(--gray); margin-bottom:2rem; }
+        .faq { max-width: 700px; margin: 0 auto; }
+        .faq h3 { font-family:'Oswald',sans-serif; font-size:1.35rem; margin:1.4rem 0 0.3rem; }
+        .faq a { color: var(--black); }
+        /* B&S: booker-winner styling */
+        .winner-banner { display:grid; grid-template-columns: 200px 1fr; gap:2rem; align-items:center; margin: 0 auto 3rem; max-width: 820px; padding: 1.8rem; background:#f5ecd4; border:4px solid var(--black); border-radius:12px; box-shadow: 8px 8px 0 #dd4522; }
+        .winner-banner img { width:100%; aspect-ratio:2/3; object-fit:cover; border:3px solid var(--black); border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,0.25); }
+        .winner-stamp { display:inline-block; background:var(--black); color:var(--yellow); font-family:'Oswald',sans-serif; font-weight:700; font-size:clamp(1.6rem,5vw,2.2rem); letter-spacing:0.08em; padding:0.1rem 0.9rem 0.2rem; transform:rotate(-2.5deg); box-shadow:5px 5px 0 #dd4522; margin-bottom:0.9rem; }
+        .winner-banner h3 { font-family:'Oswald',sans-serif; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.05; margin-bottom:0.3rem; }
+        .winner-banner .winner-meta { color:var(--gray); margin-bottom:0.9rem; font-size:0.95rem; }
+        .winner-banner p { margin-bottom:1.1rem; }
+        .book-card.is-winner .book-cover-frame { border-color:#dd4522; box-shadow:6px 6px 0 #dd4522; }
+        .winner-tag { display:inline-block; background:#dd4522; color:#fff; font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; padding:0.1rem 0.5rem; border-radius:4px; margin-bottom:0.3rem; }
+        @media (max-width:640px){ .winner-banner{ grid-template-columns:1fr; text-align:center; } .winner-banner img{ max-width:200px; margin:0 auto; } }
+    
+        /* B&S: Exiled Authors companion page */
+        .essay { max-width: 720px; margin: 0 auto; }
+        .essay p { margin-bottom: 1.1rem; }
+        .essay h2 { margin-bottom: 0.6rem; }
+        .ex-cta { text-align:center; margin: 1.8rem 0 0.5rem; }
+        .ex-cta .btn { width:auto; padding: 0.9rem 2rem; font-family:'Oswald',sans-serif; font-size:1.2rem; letter-spacing:0.05em; }
+        .ex-h { font-family:'Oswald',sans-serif; font-size:1.5rem; margin: 2.2rem 0 0.8rem; border-bottom: 3px solid var(--black); padding-bottom: 0.3rem; }
+        .ex-list { list-style:none; display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.4rem 1.6rem; }
+        .ex-stop { display:grid; grid-template-columns: 80px 1fr; gap: 0.9rem; align-items:start; }
+        .ex-cov img { width:80px; height:auto; display:block; border: 3px solid var(--black); border-radius: 4px; box-shadow: 4px 4px 0 var(--black); }
+        .ex-n { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .ex-t { font-size: 0.98rem; line-height: 1.35; }
+        .ex-w { font-size: 0.85rem; line-height: 1.4; color: var(--gray); margin-top: 0.25rem; }
+        .ex-l { font-size: 0.85rem; margin-top: 0.35rem; }
+        .ex-l a, .essay a { color: var(--black); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BOOK &amp; SHORES</h1>
+        <nav>
+            <a href="index.html">← Home</a>
+            <a href="bookstore.html">Bookstore</a>
+            <a href="atlas.html">Atlas</a>
+        </nav>
+    </header>
+    <main>
+        <section class="section">
+            <div class="essay">
+                <h2>Exiled Authors: No Return Address</h2>
+                <p class="intro-text">Why writers were exiled, and the 47 stops of our newest Atlas route.</p>
+                <h3 class="ex-h">Why they were exiled</h3>
+                <p>Exile is as old as writing about home. In 8 AD the emperor Augustus banished Ovid from Rome to Tomis on the Black Sea, and his verse letters from there became the first great literature of exile. Dante was driven out of Florence in 1302 and finished the <em>Comedy</em> in Ravenna. Victor Hugo spent fifteen years on Guernsey rather than live under Napoleon III. Power has always sent away the writers it feared.</p>
+                <p>The twentieth century made exile a shared condition. Fascism, Nazism and Stalinism scattered Jewish writers and dissidents across Europe and the Americas: Stefan Zweig finished his memoir of a lost Europe in Brazil, Joseph Roth lived out of Paris hotels, and Nelly Sachs escaped Berlin for Stockholm. Later, revolutions, coups and military dictatorships pushed writers out of Prague, Budapest, Buenos Aires, Santiago, Montevideo, Havana and beyond. Censorship and the reach of the state sent others abroad, from Salman Rushdie's years in hiding after the 1989 fatwa to Edward Snowden, stranded in Moscow since 2013.</p>
+                <p>Not every exile was ordered. Some writers left by choice, as James Baldwin did for Paris, and some were stranded when war closed the way home, as Aleksandar Hemon was in Chicago in 1992.</p>
+                <h3 class="ex-h">Why exile makes a literature of place</h3>
+                <p>A writer in exile carries a map. The streets left behind grow sharper in memory, and the new city, its hotels, cafés and borrowed rooms, becomes part of the work. That is why these books belong on a map: each stop marks the place where a writer lived and wrote in exile, from Constanța to Mexico City, Beirut to Buru Island.</p>
+                <p class="ex-cta"><a class="btn" href="atlas.html#exiled-authors">Open the route on the Atlas →</a></p>
+            </div>
+            <h3 class="ex-h" style="text-align:center;border:none;">The 47 stops</h3>
+            <h3 class="ex-h">Ancient and medieval exile</h3>
+            <ol class="ex-list">
+                <li class="ex-stop" id="stop-24">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780674991675" target="_blank" rel="noopener sponsored"><img src="atlas/cover-tristia-ex-ponto.jpg" alt="Cover of Tristia; Ex Ponto" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 24 · Constanța (ancient Tomis), Romania</p>
+                    <p class="ex-t"><em>Tristia; Ex Ponto</em>, Ovid</p>
+                    <p class="ex-w">Banished from Rome by Augustus in 8 AD; his Black Sea verse letters founded exile literature.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780674991675" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-24-constanta">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-25">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780553213393" target="_blank" rel="noopener sponsored"><img src="atlas/cover-inferno.jpg" alt="Cover of Inferno" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 25 · Ravenna, Italy</p>
+                    <p class="ex-t"><em>Inferno</em>, Dante Alighieri</p>
+                    <p class="ex-w">Exiled from Florence in 1302; finished the Comedy in Ravenna.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780553213393" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-25-ravenna">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-26">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780375761324" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-toilers-of-the-sea.jpg" alt="Cover of The Toilers of the Sea" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 26 · St Peter Port, Guernsey</p>
+                    <p class="ex-t"><em>The Toilers of the Sea</em>, Victor Hugo</p>
+                    <p class="ex-w">Spent 15 years of exile from Napoleon III on Guernsey.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780375761324" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-26-st-peter-port">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-27">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780827600584" target="_blank" rel="noopener sponsored"><img src="atlas/cover-selected-poems-of-jehudah-halevi.jpg" alt="Cover of Selected Poems of Jehudah Halevi" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 27 · Alexandria, Egypt</p>
+                    <p class="ex-t"><em>Selected Poems of Jehudah Halevi</em>, Judah Halevi</p>
+                    <p class="ex-w">Medieval Jewish poet who left Spain in 1140 and wrote songs of longing for Zion in Alexandria.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780827600584" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-27-alexandria">Show on the map</a></p></div>
+                </li>
+            </ol>
+            <h3 class="ex-h">Fleeing fascism, Nazism and Stalinism</h3>
+            <ol class="ex-list">
+                <li class="ex-stop" id="stop-4">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780803226616" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-world-of-yesterday.jpg" alt="Cover of The World of Yesterday" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 4 · Petrópolis, Brazil</p>
+                    <p class="ex-t"><em>The World of Yesterday</em>, Stefan Zweig</p>
+                    <p class="ex-w">Viennese Jewish writer who finished this memoir of lost Europe in Brazilian exile.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780803226616" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-04-petropolis">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-5">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780811224871" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-hotel-years.jpg" alt="Cover of The Hotel Years" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 5 · Paris, France</p>
+                    <p class="ex-t"><em>The Hotel Years</em>, Joseph Roth</p>
+                    <p class="ex-w">Galician Jewish writer who fled the Nazis and lived out of Paris hotels.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780811224871" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-05-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-6">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780374515225" target="_blank" rel="noopener sponsored"><img src="atlas/cover-enemies-a-love-story.jpg" alt="Cover of Enemies, A Love Story" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 6 · New York, USA</p>
+                    <p class="ex-t"><em>Enemies, A Love Story</em>, Isaac Bashevis Singer</p>
+                    <p class="ex-w">Left Warsaw in 1935; Holocaust survivors rebuilding in New York.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780374515225" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-06-new-york">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-7">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780393322248" target="_blank" rel="noopener sponsored"><img src="atlas/cover-selected-poems-and-prose-of-paul-celan.jpg" alt="Cover of Selected Poems and Prose of Paul Celan" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 7 · Paris, France</p>
+                    <p class="ex-t"><em>Selected Poems and Prose of Paul Celan</em>, Paul Celan</p>
+                    <p class="ex-w">Jewish poet from Czernowitz who settled in Paris in 1948.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780393322248" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-07-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-8">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780674022225" target="_blank" rel="noopener sponsored"><img src="atlas/cover-berlin-childhood-around-1900.jpg" alt="Cover of Berlin Childhood around 1900" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 8 · Portbou, Spain</p>
+                    <p class="ex-t"><em>Berlin Childhood around 1900</em>, Walter Benjamin</p>
+                    <p class="ex-w">German Jewish critic who fled Paris and died at Portbou in 1940.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780674022225" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-08-portbou">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-11">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780878300723" target="_blank" rel="noopener sponsored"><img src="atlas/cover-poems-19131956.jpg" alt="Cover of Poems 1913–1956" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 11 · Santa Monica, California</p>
+                    <p class="ex-t"><em>Poems 1913–1956</em>, Bertolt Brecht</p>
+                    <p class="ex-w">Fled Nazi Germany and spent the war years in Santa Monica.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780878300723" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-11-santa-monica">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-12">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780679723394" target="_blank" rel="noopener sponsored"><img src="atlas/cover-speak-memory.jpg" alt="Cover of Speak, Memory" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 12 · Berlin, Germany</p>
+                    <p class="ex-t"><em>Speak, Memory</em>, Vladimir Nabokov</p>
+                    <p class="ex-w">Fled Russia and lived as an émigré writer in Berlin from 1922 to 1937.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780679723394" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-12-berlin">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-14">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781590170649" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-case-of-comrade-tulayev.jpg" alt="Cover of The Case of Comrade Tulayev" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 14 · Mexico City, Mexico</p>
+                    <p class="ex-t"><em>The Case of Comrade Tulayev</em>, Victor Serge</p>
+                    <p class="ex-w">Escaped Stalin&#x27;s reach and died in exile in Mexico City in 1947.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781590170649" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-14-mexico-city">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-31">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780679600428" target="_blank" rel="noopener sponsored"><img src="atlas/cover-doctor-faustus.jpg" alt="Cover of Doctor Faustus" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 31 · Pacific Palisades, California</p>
+                    <p class="ex-t"><em>Doctor Faustus</em>, Thomas Mann</p>
+                    <p class="ex-w">Fled Nazi Germany and wrote this novel on San Remo Drive.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780679600428" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-31-pacific-palisades">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-32">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780140187595" target="_blank" rel="noopener sponsored"><img src="atlas/cover-selected-poems-tsvetaeva.jpg" alt="Cover of Selected Poems" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 32 · Prague, Czechia</p>
+                    <p class="ex-t"><em>Selected Poems</em>, Marina Tsvetaeva</p>
+                    <p class="ex-w">Left Russia in 1922 and wrote through poverty in Prague exile.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780140187595" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-32-prague">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-33">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780374223809" target="_blank" rel="noopener sponsored"><img src="atlas/cover-o-the-chimneys.jpg" alt="Cover of O the Chimneys" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 33 · Stockholm, Sweden</p>
+                    <p class="ex-t"><em>O the Chimneys</em>, Nelly Sachs</p>
+                    <p class="ex-w">Jewish poet who escaped Berlin in 1940 and wrote these poems in Stockholm.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780374223809" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-33-stockholm">Show on the map</a></p></div>
+                </li>
+            </ol>
+            <h3 class="ex-h">Revolution, coups and dictatorship</h3>
+            <ol class="ex-list">
+                <li class="ex-stop" id="stop-1">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780520205871" target="_blank" rel="noopener sponsored"><img src="atlas/cover-unthinkable-tenderness-selected-poems.jpg" alt="Cover of Unthinkable Tenderness: Selected Poems" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 1 · Mexico City, Mexico</p>
+                    <p class="ex-t"><em>Unthinkable Tenderness: Selected Poems</em>, Juan Gelman</p>
+                    <p class="ex-w">Jewish-Argentine poet; left Buenos Aires in 1975, settled and died in Mexico City&#x27;s Condesa.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780520205871" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-01-mexico-city">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-10">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780679728566" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-captive-mind.jpg" alt="Cover of The Captive Mind" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 10 · Berkeley, California</p>
+                    <p class="ex-t"><em>The Captive Mind</em>, Czesław Miłosz</p>
+                    <p class="ex-w">Broke with Warsaw&#x27;s regime in 1951 and later taught for decades at Berkeley.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780679728566" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-10-berkeley">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-15">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780312427481" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-savage-detectives.jpg" alt="Cover of The Savage Detectives" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 15 · Mexico City, Mexico</p>
+                    <p class="ex-t"><em>The Savage Detectives</em>, Roberto Bolaño</p>
+                    <p class="ex-w">Left Chile after the 1973 coup for Mexico City.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780312427481" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-15-mexico-city">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-16">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780394752846" target="_blank" rel="noopener sponsored"><img src="atlas/cover-hopscotch.jpg" alt="Cover of Hopscotch" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 16 · Paris, France</p>
+                    <p class="ex-t"><em>Hopscotch</em>, Julio Cortázar</p>
+                    <p class="ex-w">Argentine writer who moved to Paris in 1951.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780394752846" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-16-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-17">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780140157659" target="_blank" rel="noopener sponsored"><img src="atlas/cover-before-night-falls.jpg" alt="Cover of Before Night Falls" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 17 · New York, USA</p>
+                    <p class="ex-t"><em>Before Night Falls</em>, Reinaldo Arenas</p>
+                    <p class="ex-w">Escaped Cuba in the 1980 Mariel boatlift and wrote this memoir in New York.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780140157659" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-17-new-york">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-18">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780872864634" target="_blank" rel="noopener sponsored"><img src="atlas/cover-state-of-exile.jpg" alt="Cover of State of Exile" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 18 · Barcelona, Spain</p>
+                    <p class="ex-t"><em>State of Exile</em>, Cristina Peri Rossi</p>
+                    <p class="ex-w">Uruguayan poet who fled the dictatorship in 1972 for Barcelona.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780872864634" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-18-barcelona">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-29">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780810107144" target="_blank" rel="noopener sponsored"><img src="atlas/cover-diary.jpg" alt="Cover of Diary" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 29 · Buenos Aires, Argentina</p>
+                    <p class="ex-t"><em>Diary</em>, Witold Gombrowicz</p>
+                    <p class="ex-w">War stranded the Polish writer in Buenos Aires in 1939; he stayed 24 years.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780810107144" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-29-buenos-aires">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-30">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780375707421" target="_blank" rel="noopener sponsored"><img src="atlas/cover-embers.jpg" alt="Cover of Embers" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 30 · San Diego, California</p>
+                    <p class="ex-t"><em>Embers</em>, Sándor Márai</p>
+                    <p class="ex-w">Hungarian novelist who chose exile in 1948 and spent his last decades in San Diego.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780375707421" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-30-san-diego">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-36">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780809086788" target="_blank" rel="noopener sponsored"><img src="atlas/cover-a-simple-lust.jpg" alt="Cover of A Simple Lust" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 36 · Pittsburgh, Pennsylvania</p>
+                    <p class="ex-t"><em>A Simple Lust</em>, Dennis Brutus</p>
+                    <p class="ex-w">South African poet in exile who fought deportation and taught at Pittsburgh.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780809086788" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-36-pittsburgh">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-45">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780802110244" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-notebook.jpg" alt="Cover of The Notebook" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 45 · Neuchâtel, Switzerland</p>
+                    <p class="ex-t"><em>The Notebook</em>, Ágota Kristóf</p>
+                    <p class="ex-w">Escaped Hungary in 1956 and wrote this in French from Neuchâtel.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780802110244" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-45-neuchatel">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-46">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781564783790" target="_blank" rel="noopener sponsored"><img src="atlas/cover-three-trapped-tigers.jpg" alt="Cover of Three Trapped Tigers" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 46 · London, England</p>
+                    <p class="ex-t"><em>Three Trapped Tigers</em>, Guillermo Cabrera Infante</p>
+                    <p class="ex-w">Cuban novelist exiled to Madrid, then London.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781564783790" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-46-london">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-47">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780142437049" target="_blank" rel="noopener sponsored"><img src="atlas/cover-selected-writings-marti.jpg" alt="Cover of Selected Writings" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 47 · New York, USA</p>
+                    <p class="ex-t"><em>Selected Writings</em>, José Martí</p>
+                    <p class="ex-w">Cuban poet and independence leader during his long New York exile.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780142437049" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-47-new-york">Show on the map</a></p></div>
+                </li>
+            </ol>
+            <h3 class="ex-h">Censorship, fatwas and the state</h3>
+            <ol class="ex-list">
+                <li class="ex-stop" id="stop-2">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780812982602" target="_blank" rel="noopener sponsored"><img src="atlas/cover-joseph-anton.jpg" alt="Cover of Joseph Anton" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 2 · London, England</p>
+                    <p class="ex-t"><em>Joseph Anton</em>, Salman Rushdie</p>
+                    <p class="ex-w">Memoir of his years in hiding in Britain after the 1989 fatwa.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780812982602" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-02-london">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-3">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781250756541" target="_blank" rel="noopener sponsored"><img src="atlas/cover-permanent-record.jpg" alt="Cover of Permanent Record" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 3 · Moscow, Russia</p>
+                    <p class="ex-t"><em>Permanent Record</em>, Edward Snowden</p>
+                    <p class="ex-w">Stranded in Moscow in 2013, living there in exile since.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781250756541" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-03-moscow">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-9">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780060932145" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-book-of-laughter-and-forgetting.jpg" alt="Cover of The Book of Laughter and Forgetting" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 9 · Paris, France</p>
+                    <p class="ex-t"><em>The Book of Laughter and Forgetting</em>, Milan Kundera</p>
+                    <p class="ex-w">Left Prague in 1975 and wrote from France.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780060932145" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-09-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-13">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780374520557" target="_blank" rel="noopener sponsored"><img src="atlas/cover-less-than-one.jpg" alt="Cover of Less Than One" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 13 · New York, USA</p>
+                    <p class="ex-t"><em>Less Than One</em>, Joseph Brodsky</p>
+                    <p class="ex-w">Expelled from the Soviet Union in 1972; made New York home.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780374520557" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-13-new-york">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-19">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780520237544" target="_blank" rel="noopener sponsored"><img src="atlas/cover-unfortunately-it-was-paradise.jpg" alt="Cover of Unfortunately, It Was Paradise" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 19 · Beirut, Lebanon</p>
+                    <p class="ex-t"><em>Unfortunately, It Was Paradise</em>, Mahmoud Darwish</p>
+                    <p class="ex-w">Palestinian poet living in Beirut from 1973 to 1982.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780520237544" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-19-beirut">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-20">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781400033843" target="_blank" rel="noopener sponsored"><img src="atlas/cover-wizard-of-the-crow.jpg" alt="Cover of Wizard of the Crow" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 20 · Irvine, California</p>
+                    <p class="ex-t"><em>Wizard of the Crow</em>, Ngũgĩ wa Thiong&#x27;o</p>
+                    <p class="ex-w">After detention in Kenya, wrote this novel in exile while teaching at UC Irvine.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781400033843" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-20-irvine">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-21">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780060936235" target="_blank" rel="noopener sponsored"><img src="atlas/cover-soul-mountain.jpg" alt="Cover of Soul Mountain" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 21 · Paris, France</p>
+                    <p class="ex-t"><em>Soul Mountain</em>, Gao Xingjian</p>
+                    <p class="ex-w">Left China in 1987 and settled in Paris.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780060936235" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-21-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-22">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780345806567" target="_blank" rel="noopener sponsored"><img src="atlas/cover-giovannis-room.jpg" alt="Cover of Giovanni&#x27;s Room" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 22 · Paris, France</p>
+                    <p class="ex-t"><em>Giovanni&#x27;s Room</em>, James Baldwin</p>
+                    <p class="ex-w">Self-exile in Paris, where he wrote this novel.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780345806567" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-22-paris">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-34">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781478607595" target="_blank" rel="noopener sponsored"><img src="atlas/cover-when-rain-clouds-gather.jpg" alt="Cover of When Rain Clouds Gather" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 34 · Serowe, Botswana</p>
+                    <p class="ex-t"><em>When Rain Clouds Gather</em>, Bessie Head</p>
+                    <p class="ex-w">Left apartheid South Africa in 1964 and wrote most of her work in Serowe.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781478607595" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-34-serowe">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-35">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780140296433" target="_blank" rel="noopener sponsored"><img src="atlas/cover-maps.jpg" alt="Cover of Maps" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 35 · Cape Town, South Africa</p>
+                    <p class="ex-t"><em>Maps</em>, Nuruddin Farah</p>
+                    <p class="ex-w">Spent 22 years in exile from Somalia.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780140296433" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-35-cape-town">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-37">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781558614529" target="_blank" rel="noopener sponsored"><img src="atlas/cover-women-without-men.jpg" alt="Cover of Women Without Men" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 37 · Richmond, California</p>
+                    <p class="ex-t"><em>Women Without Men</em>, Shahrnush Parsipur</p>
+                    <p class="ex-w">Iranian novelist who emigrated to the US in 1994 and lived in exile in Richmond.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781558614529" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-37-richmond">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-38">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780870239755" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-rebels-silhouette.jpg" alt="Cover of The Rebel&#x27;s Silhouette" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 38 · Beirut, Lebanon</p>
+                    <p class="ex-t"><em>The Rebel&#x27;s Silhouette</em>, Faiz Ahmed Faiz</p>
+                    <p class="ex-w">Pakistani poet who exiled himself to Beirut and edited Lotus there.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780870239755" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-38-beirut">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-39">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780300153064" target="_blank" rel="noopener sponsored"><img src="atlas/cover-selected-poems-adonis.jpg" alt="Cover of Selected Poems" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 39 · Beirut, Lebanon</p>
+                    <p class="ex-t"><em>Selected Poems</em>, Adonis</p>
+                    <p class="ex-w">Fled Syria for Beirut in 1956 and shaped Arabic modernism there.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780300153064" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-39-beirut">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-40">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780140256352" target="_blank" rel="noopener sponsored"><img src="atlas/cover-this-earth-of-mankind.jpg" alt="Cover of This Earth of Mankind" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 40 · Buru Island, Indonesia</p>
+                    <p class="ex-t"><em>This Earth of Mankind</em>, Pramoedya Ananta Toer</p>
+                    <p class="ex-w">Held as a political prisoner on Buru from 1969 to 1979; told this novel aloud to fellow prisoners.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780140256352" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-40-buru-island">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-41">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780385720236" target="_blank" rel="noopener sponsored"><img src="atlas/cover-red-dust.jpg" alt="Cover of Red Dust" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 41 · London, England</p>
+                    <p class="ex-t"><em>Red Dust</em>, Ma Jian</p>
+                    <p class="ex-w">Chinese writer who moved to London in 1999.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780385720236" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-41-london">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-42">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780811211314" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-august-sleepwalker.jpg" alt="Cover of The August Sleepwalker" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 42 · Davis, California</p>
+                    <p class="ex-t"><em>The August Sleepwalker</em>, Bei Dao</p>
+                    <p class="ex-w">Barred from China after 1989; taught for years at UC Davis.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780811211314" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-42-davis">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-43">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780802112460" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-suitcase.jpg" alt="Cover of The Suitcase" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 43 · New York, USA</p>
+                    <p class="ex-t"><em>The Suitcase</em>, Sergei Dovlatov</p>
+                    <p class="ex-w">Emigrated from the Soviet Union in 1979 into New York&#x27;s Russian émigré circle.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780802112460" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-43-new-york">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-44">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780060825850" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-ministry-of-pain.jpg" alt="Cover of The Ministry of Pain" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 44 · Amsterdam, Netherlands</p>
+                    <p class="ex-t"><em>The Ministry of Pain</em>, Dubravka Ugrešić</p>
+                    <p class="ex-w">Left Zagreb during the Yugoslav wars and settled in Amsterdam.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780060825850" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-44-amsterdam">Show on the map</a></p></div>
+                </li>
+            </ol>
+            <h3 class="ex-h">Self-exile and being stranded by war</h3>
+            <ol class="ex-list">
+                <li class="ex-stop" id="stop-23">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9781594483752" target="_blank" rel="noopener sponsored"><img src="atlas/cover-the-lazarus-project.jpg" alt="Cover of The Lazarus Project" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 23 · Chicago, USA</p>
+                    <p class="ex-t"><em>The Lazarus Project</em>, Aleksandar Hemon</p>
+                    <p class="ex-w">Bosnian writer stranded in Chicago when the 1992 war began.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9781594483752" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-23-chicago">Show on the map</a></p></div>
+                </li>
+                <li class="ex-stop" id="stop-28">
+                    <a class="ex-cov" href="https://bookshop.org/a/125864/9780520041912" target="_blank" rel="noopener sponsored"><img src="atlas/cover-my-past-and-thoughts.jpg" alt="Cover of My Past and Thoughts" width="80" loading="lazy"></a>
+                    <div class="ex-tx"><p class="ex-n">Stop 28 · London, England</p>
+                    <p class="ex-t"><em>My Past and Thoughts</em>, Alexander Herzen</p>
+                    <p class="ex-w">Settled in London in the 1850s and ran his Free Russian Press there.</p>
+                    <p class="ex-l"><a href="https://bookshop.org/a/125864/9780520041912" target="_blank" rel="noopener sponsored">Buy the book</a> · <a href="atlas.html#exile-28-london">Show on the map</a></p></div>
+                </li>
+            </ol>
+            <p class="ex-cta"><a class="btn" href="atlas.html#exiled-authors">Open the route on the Atlas →</a></p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p style="margin-top: 2rem;">© 2026 Book &amp; Shores • Contact: <a href="mailto:readme@bookandshores.com" style="color: var(--black);">readme@bookandshores.com</a></p>
+            <p style="font-size:0.85rem; color:var(--gray); margin-top:0.6rem;">Book &amp; Shores is an independent bookstore. When you buy through our links, we earn a small commission, and that supports the Atlas.</p>
+        </div>
+    </footer>
+    <script data-goatcounter="https://bookandshores.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"><\/script>
+</body>
+</html>

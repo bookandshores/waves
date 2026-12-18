@@ -1075,6 +1075,386 @@ window.bsAtlas = [
       srcUrl: "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/yellow-wallpaper",
       src: "Encyclopedia.com (Gale), \u201cThe Yellow Wallpaper\u201d: the story takes place in New England in the 1880s; the story itself, Project Gutenberg (\"A colonial mansion, a hereditary estate\" ... \"So we took the nursery, at the top of the house\"), https://www.gutenberg.org/ebooks/1952; Warbler Press book page for this edition, https://warblerpress.com/the-yellow-wallpaper/" }
   ]}
+
+  /* ---- Exiled Authors: No Return Address route (see window.bsRoutes below) ----
+     Each pin marks the place where the writer lived in exile, not a story setting. */
+  ,{ id: "exile-01-mexico-city", name: "Mexico City, Mexico", heading: "Exiled in Mexico City", sub: "Juan Gelman, Unthinkable Tenderness: Selected Poems", pageName: "Exiled in Mexico City: Juan Gelman", lng: -99.1481, lat: 19.4245, area: false, cc: "MX", cont: "North America", reg: ["mexico city", "mexico", "exile", "exiled authors"],
+    desc: "Unthinkable Tenderness: Selected Poems by Juan Gelman, stop 1 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Mexico City, Mexico, where Juan Gelman lived in exile.",
+    hero: "Stop 1 of 47 on the Exiled Authors: No Return Address route. The pin marks Mexico City, Mexico, where Juan Gelman lived in exile.", books: [
+    { title: "Unthinkable Tenderness: Selected Poems", author: "Juan Gelman", isbn: "9780520205871", cover: "atlas/cover-unthinkable-tenderness-selected-poems.jpg",
+      setting: "Mexico City, Mexico, where Juan Gelman lived in exile", note: "Jewish-Argentine poet; left Buenos Aires in 1975, settled and died in Mexico City's Condesa.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 1): Jewish-Argentine poet; left Buenos Aires in 1975, settled and died in Mexico City's Condesa." }
+  ]}
+  ,{ id: "exile-02-london", name: "London, England", heading: "Exiled in London", sub: "Salman Rushdie, Joseph Anton", pageName: "Exiled in London: Salman Rushdie", lng: -0.1609, lat: 51.4898, area: false, cc: "GB", cont: "Europe", reg: ["london", "england", "exile", "exiled authors"],
+    desc: "Joseph Anton by Salman Rushdie, stop 2 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in London, England, where Salman Rushdie lived in exile.",
+    hero: "Stop 2 of 47 on the Exiled Authors: No Return Address route. The pin marks London, England, where Salman Rushdie lived in exile.", books: [
+    { title: "Joseph Anton", author: "Salman Rushdie", isbn: "9780812982602", cover: "atlas/cover-joseph-anton.jpg",
+      setting: "London, England, where Salman Rushdie lived in exile", note: "Memoir of his years in hiding in Britain after the 1989 fatwa.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 2): Memoir of his years in hiding in Britain after the 1989 fatwa." }
+  ]}
+  ,{ id: "exile-03-moscow", name: "Moscow, Russia", heading: "Exiled in Moscow", sub: "Edward Snowden, Permanent Record", pageName: "Exiled in Moscow: Edward Snowden", lng: 37.6173, lat: 55.7558, area: false, cc: "RU", cont: "Europe", reg: ["moscow", "russia", "exile", "exiled authors"],
+    desc: "Permanent Record by Edward Snowden, stop 3 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Moscow, Russia, where Edward Snowden lived in exile.",
+    hero: "Stop 3 of 47 on the Exiled Authors: No Return Address route. The pin marks Moscow, Russia, where Edward Snowden lived in exile.", books: [
+    { title: "Permanent Record", author: "Edward Snowden", isbn: "9781250756541", cover: "atlas/cover-permanent-record.jpg",
+      setting: "Moscow, Russia, where Edward Snowden lived in exile", note: "Stranded in Moscow in 2013, living there in exile since.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 3): Stranded in Moscow in 2013, living there in exile since." }
+  ]}
+  ,{ id: "exile-04-petropolis", name: "Petrópolis, Brazil", heading: "Exiled in Petrópolis", sub: "Stefan Zweig, The World of Yesterday", pageName: "Exiled in Petrópolis: Stefan Zweig", lng: -43.1786, lat: -22.505, area: false, cc: "BR", cont: "South America", reg: ["petrópolis", "brazil", "exile", "exiled authors"],
+    desc: "The World of Yesterday by Stefan Zweig, stop 4 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Petrópolis, Brazil, where Stefan Zweig lived in exile.",
+    hero: "Stop 4 of 47 on the Exiled Authors: No Return Address route. The pin marks Petrópolis, Brazil, where Stefan Zweig lived in exile.", books: [
+    { title: "The World of Yesterday", author: "Stefan Zweig", isbn: "9780803226616", cover: "atlas/cover-the-world-of-yesterday.jpg",
+      setting: "Petrópolis, Brazil, where Stefan Zweig lived in exile", note: "Viennese Jewish writer who finished this memoir of lost Europe in Brazilian exile.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 4): Viennese Jewish writer who finished this memoir of lost Europe in Brazilian exile." }
+  ]}
+  ,{ id: "exile-05-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "Joseph Roth, The Hotel Years", pageName: "Exiled in Paris: Joseph Roth", lng: 2.368, lat: 48.869, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "The Hotel Years by Joseph Roth, stop 5 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where Joseph Roth lived in exile.",
+    hero: "Stop 5 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where Joseph Roth lived in exile.", books: [
+    { title: "The Hotel Years", author: "Joseph Roth", isbn: "9780811224871", cover: "atlas/cover-the-hotel-years.jpg",
+      setting: "Paris, France, where Joseph Roth lived in exile", note: "Galician Jewish writer who fled the Nazis and lived out of Paris hotels.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 5): Galician Jewish writer who fled the Nazis and lived out of Paris hotels." }
+  ]}
+  ,{ id: "exile-06-new-york", name: "New York, USA", heading: "Exiled in New York", sub: "Isaac Bashevis Singer, Enemies, A Love Story", pageName: "Exiled in New York: Isaac Bashevis Singer", lng: -73.9711, lat: 40.7789, area: false, cc: "US", cont: "North America", reg: ["new york", "usa", "exile", "exiled authors"],
+    desc: "Enemies, A Love Story by Isaac Bashevis Singer, stop 6 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in New York, USA, where Isaac Bashevis Singer lived in exile.",
+    hero: "Stop 6 of 47 on the Exiled Authors: No Return Address route. The pin marks New York, USA, where Isaac Bashevis Singer lived in exile.", books: [
+    { title: "Enemies, A Love Story", author: "Isaac Bashevis Singer", isbn: "9780374515225", cover: "atlas/cover-enemies-a-love-story.jpg",
+      setting: "New York, USA, where Isaac Bashevis Singer lived in exile", note: "Left Warsaw in 1935; Holocaust survivors rebuilding in New York.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 6): Left Warsaw in 1935; Holocaust survivors rebuilding in New York." }
+  ]}
+  ,{ id: "exile-07-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "Paul Celan, Selected Poems and Prose of Paul Celan", pageName: "Exiled in Paris: Paul Celan", lng: 2.3438, lat: 48.8718, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "Selected Poems and Prose of Paul Celan by Paul Celan, stop 7 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where Paul Celan lived in exile.",
+    hero: "Stop 7 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where Paul Celan lived in exile.", books: [
+    { title: "Selected Poems and Prose of Paul Celan", author: "Paul Celan", isbn: "9780393322248", cover: "atlas/cover-selected-poems-and-prose-of-paul-celan.jpg",
+      setting: "Paris, France, where Paul Celan lived in exile", note: "Jewish poet from Czernowitz who settled in Paris in 1948.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 7): Jewish poet from Czernowitz who settled in Paris in 1948." }
+  ]}
+  ,{ id: "exile-08-portbou", name: "Portbou, Spain", heading: "Exiled in Portbou", sub: "Walter Benjamin, Berlin Childhood around 1900", pageName: "Exiled in Portbou: Walter Benjamin", lng: 3.1631, lat: 42.4267, area: false, cc: "ES", cont: "Europe", reg: ["portbou", "spain", "exile", "exiled authors"],
+    desc: "Berlin Childhood around 1900 by Walter Benjamin, stop 8 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Portbou, Spain, where Walter Benjamin lived in exile.",
+    hero: "Stop 8 of 47 on the Exiled Authors: No Return Address route. The pin marks Portbou, Spain, where Walter Benjamin lived in exile.", books: [
+    { title: "Berlin Childhood around 1900", author: "Walter Benjamin", isbn: "9780674022225", cover: "atlas/cover-berlin-childhood-around-1900.jpg",
+      setting: "Portbou, Spain, where Walter Benjamin lived in exile", note: "German Jewish critic who fled Paris and died at Portbou in 1940.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 8): German Jewish critic who fled Paris and died at Portbou in 1940." }
+  ]}
+  ,{ id: "exile-09-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "Milan Kundera, The Book of Laughter and Forgetting", pageName: "Exiled in Paris: Milan Kundera", lng: 2.3279, lat: 48.8594, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "The Book of Laughter and Forgetting by Milan Kundera, stop 9 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where Milan Kundera lived in exile.",
+    hero: "Stop 9 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where Milan Kundera lived in exile.", books: [
+    { title: "The Book of Laughter and Forgetting", author: "Milan Kundera", isbn: "9780060932145", cover: "atlas/cover-the-book-of-laughter-and-forgetting.jpg",
+      setting: "Paris, France, where Milan Kundera lived in exile", note: "Left Prague in 1975 and wrote from France.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 9): Left Prague in 1975 and wrote from France." }
+  ]}
+  ,{ id: "exile-10-berkeley", name: "Berkeley, California", heading: "Exiled in Berkeley", sub: "Czesław Miłosz, The Captive Mind", pageName: "Exiled in Berkeley: Czesław Miłosz", lng: -122.2727, lat: 37.8715, area: false, cc: "US", cont: "North America", reg: ["berkeley", "california", "exile", "exiled authors", "california"],
+    desc: "The Captive Mind by Czesław Miłosz, stop 10 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Berkeley, California, where Czesław Miłosz lived in exile.",
+    hero: "Stop 10 of 47 on the Exiled Authors: No Return Address route. The pin marks Berkeley, California, where Czesław Miłosz lived in exile.", books: [
+    { title: "The Captive Mind", author: "Czesław Miłosz", isbn: "9780679728566", cover: "atlas/cover-the-captive-mind.jpg",
+      setting: "Berkeley, California, where Czesław Miłosz lived in exile", note: "Broke with Warsaw's regime in 1951 and later taught for decades at Berkeley.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 10): Broke with Warsaw's regime in 1951 and later taught for decades at Berkeley." }
+  ]}
+  ,{ id: "exile-11-santa-monica", name: "Santa Monica, California", heading: "Exiled in Santa Monica", sub: "Bertolt Brecht, Poems 1913–1956", pageName: "Exiled in Santa Monica: Bertolt Brecht", lng: -118.4912, lat: 34.0195, area: false, cc: "US", cont: "North America", reg: ["santa monica", "california", "exile", "exiled authors", "california"],
+    desc: "Poems 1913–1956 by Bertolt Brecht, stop 11 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Santa Monica, California, where Bertolt Brecht lived in exile.",
+    hero: "Stop 11 of 47 on the Exiled Authors: No Return Address route. The pin marks Santa Monica, California, where Bertolt Brecht lived in exile.", books: [
+    { title: "Poems 1913–1956", author: "Bertolt Brecht", isbn: "9780878300723", cover: "atlas/cover-poems-19131956.jpg",
+      setting: "Santa Monica, California, where Bertolt Brecht lived in exile", note: "Fled Nazi Germany and spent the war years in Santa Monica.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 11): Fled Nazi Germany and spent the war years in Santa Monica." }
+  ]}
+  ,{ id: "exile-12-berlin", name: "Berlin, Germany", heading: "Exiled in Berlin", sub: "Vladimir Nabokov, Speak, Memory", pageName: "Exiled in Berlin: Vladimir Nabokov", lng: 13.3832, lat: 52.5107, area: false, cc: "DE", cont: "Europe", reg: ["berlin", "germany", "exile", "exiled authors"],
+    desc: "Speak, Memory by Vladimir Nabokov, stop 12 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Berlin, Germany, where Vladimir Nabokov lived in exile.",
+    hero: "Stop 12 of 47 on the Exiled Authors: No Return Address route. The pin marks Berlin, Germany, where Vladimir Nabokov lived in exile.", books: [
+    { title: "Speak, Memory", author: "Vladimir Nabokov", isbn: "9780679723394", cover: "atlas/cover-speak-memory.jpg",
+      setting: "Berlin, Germany, where Vladimir Nabokov lived in exile", note: "Fled Russia and lived as an émigré writer in Berlin from 1922 to 1937.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 12): Fled Russia and lived as an émigré writer in Berlin from 1922 to 1937." }
+  ]}
+  ,{ id: "exile-13-new-york", name: "New York, USA", heading: "Exiled in New York", sub: "Joseph Brodsky, Less Than One", pageName: "Exiled in New York: Joseph Brodsky", lng: -74.0194, lat: 40.7684, area: false, cc: "US", cont: "North America", reg: ["new york", "usa", "exile", "exiled authors"],
+    desc: "Less Than One by Joseph Brodsky, stop 13 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in New York, USA, where Joseph Brodsky lived in exile.",
+    hero: "Stop 13 of 47 on the Exiled Authors: No Return Address route. The pin marks New York, USA, where Joseph Brodsky lived in exile.", books: [
+    { title: "Less Than One", author: "Joseph Brodsky", isbn: "9780374520557", cover: "atlas/cover-less-than-one.jpg",
+      setting: "New York, USA, where Joseph Brodsky lived in exile", note: "Expelled from the Soviet Union in 1972; made New York home.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 13): Expelled from the Soviet Union in 1972; made New York home." }
+  ]}
+  ,{ id: "exile-14-mexico-city", name: "Mexico City, Mexico", heading: "Exiled in Mexico City", sub: "Victor Serge, The Case of Comrade Tulayev", pageName: "Exiled in Mexico City: Victor Serge", lng: -99.1183, lat: 19.4245, area: false, cc: "MX", cont: "North America", reg: ["mexico city", "mexico", "exile", "exiled authors"],
+    desc: "The Case of Comrade Tulayev by Victor Serge, stop 14 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Mexico City, Mexico, where Victor Serge lived in exile.",
+    hero: "Stop 14 of 47 on the Exiled Authors: No Return Address route. The pin marks Mexico City, Mexico, where Victor Serge lived in exile.", books: [
+    { title: "The Case of Comrade Tulayev", author: "Victor Serge", isbn: "9781590170649", cover: "atlas/cover-the-case-of-comrade-tulayev.jpg",
+      setting: "Mexico City, Mexico, where Victor Serge lived in exile", note: "Escaped Stalin's reach and died in exile in Mexico City in 1947.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 14): Escaped Stalin's reach and died in exile in Mexico City in 1947." }
+  ]}
+  ,{ id: "exile-15-mexico-city", name: "Mexico City, Mexico", heading: "Exiled in Mexico City", sub: "Roberto Bolaño, The Savage Detectives", pageName: "Exiled in Mexico City: Roberto Bolaño", lng: -99.1332, lat: 19.4488, area: false, cc: "MX", cont: "North America", reg: ["mexico city", "mexico", "exile", "exiled authors"],
+    desc: "The Savage Detectives by Roberto Bolaño, stop 15 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Mexico City, Mexico, where Roberto Bolaño lived in exile.",
+    hero: "Stop 15 of 47 on the Exiled Authors: No Return Address route. The pin marks Mexico City, Mexico, where Roberto Bolaño lived in exile.", books: [
+    { title: "The Savage Detectives", author: "Roberto Bolaño", isbn: "9780312427481", cover: "atlas/cover-the-savage-detectives.jpg",
+      setting: "Mexico City, Mexico, where Roberto Bolaño lived in exile", note: "Left Chile after the 1973 coup for Mexico City.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 15): Left Chile after the 1973 coup for Mexico City." }
+  ]}
+  ,{ id: "exile-16-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "Julio Cortázar, Hopscotch", pageName: "Exiled in Paris: Julio Cortázar", lng: 2.3364, lat: 48.8442, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "Hopscotch by Julio Cortázar, stop 16 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where Julio Cortázar lived in exile.",
+    hero: "Stop 16 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where Julio Cortázar lived in exile.", books: [
+    { title: "Hopscotch", author: "Julio Cortázar", isbn: "9780394752846", cover: "atlas/cover-hopscotch.jpg",
+      setting: "Paris, France, where Julio Cortázar lived in exile", note: "Argentine writer who moved to Paris in 1951.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 16): Argentine writer who moved to Paris in 1951." }
+  ]}
+  ,{ id: "exile-17-new-york", name: "New York, USA", heading: "Exiled in New York", sub: "Reinaldo Arenas, Before Night Falls", pageName: "Exiled in New York: Reinaldo Arenas", lng: -74.0212, lat: 40.7303, area: false, cc: "US", cont: "North America", reg: ["new york", "usa", "exile", "exiled authors"],
+    desc: "Before Night Falls by Reinaldo Arenas, stop 17 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in New York, USA, where Reinaldo Arenas lived in exile.",
+    hero: "Stop 17 of 47 on the Exiled Authors: No Return Address route. The pin marks New York, USA, where Reinaldo Arenas lived in exile.", books: [
+    { title: "Before Night Falls", author: "Reinaldo Arenas", isbn: "9780140157659", cover: "atlas/cover-before-night-falls.jpg",
+      setting: "New York, USA, where Reinaldo Arenas lived in exile", note: "Escaped Cuba in the 1980 Mariel boatlift and wrote this memoir in New York.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 17): Escaped Cuba in the 1980 Mariel boatlift and wrote this memoir in New York." }
+  ]}
+  ,{ id: "exile-18-barcelona", name: "Barcelona, Spain", heading: "Exiled in Barcelona", sub: "Cristina Peri Rossi, State of Exile", pageName: "Exiled in Barcelona: Cristina Peri Rossi", lng: 2.1734, lat: 41.3851, area: false, cc: "ES", cont: "Europe", reg: ["barcelona", "spain", "exile", "exiled authors"],
+    desc: "State of Exile by Cristina Peri Rossi, stop 18 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Barcelona, Spain, where Cristina Peri Rossi lived in exile.",
+    hero: "Stop 18 of 47 on the Exiled Authors: No Return Address route. The pin marks Barcelona, Spain, where Cristina Peri Rossi lived in exile.", books: [
+    { title: "State of Exile", author: "Cristina Peri Rossi", isbn: "9780872864634", cover: "atlas/cover-state-of-exile.jpg",
+      setting: "Barcelona, Spain, where Cristina Peri Rossi lived in exile", note: "Uruguayan poet who fled the dictatorship in 1972 for Barcelona.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 18): Uruguayan poet who fled the dictatorship in 1972 for Barcelona." }
+  ]}
+  ,{ id: "exile-19-beirut", name: "Beirut, Lebanon", heading: "Exiled in Beirut", sub: "Mahmoud Darwish, Unfortunately, It Was Paradise", pageName: "Exiled in Beirut: Mahmoud Darwish", lng: 35.4849, lat: 33.8857, area: false, cc: "LB", cont: "Asia", reg: ["beirut", "lebanon", "exile", "exiled authors"],
+    desc: "Unfortunately, It Was Paradise by Mahmoud Darwish, stop 19 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Beirut, Lebanon, where Mahmoud Darwish lived in exile.",
+    hero: "Stop 19 of 47 on the Exiled Authors: No Return Address route. The pin marks Beirut, Lebanon, where Mahmoud Darwish lived in exile.", books: [
+    { title: "Unfortunately, It Was Paradise", author: "Mahmoud Darwish", isbn: "9780520237544", cover: "atlas/cover-unfortunately-it-was-paradise.jpg",
+      setting: "Beirut, Lebanon, where Mahmoud Darwish lived in exile", note: "Palestinian poet living in Beirut from 1973 to 1982.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 19): Palestinian poet living in Beirut from 1973 to 1982." }
+  ]}
+  ,{ id: "exile-20-irvine", name: "Irvine, California", heading: "Exiled in Irvine", sub: "Ngũgĩ wa Thiong'o, Wizard of the Crow", pageName: "Exiled in Irvine: Ngũgĩ wa Thiong'o", lng: -117.8265, lat: 33.6846, area: false, cc: "US", cont: "North America", reg: ["irvine", "california", "exile", "exiled authors", "california"],
+    desc: "Wizard of the Crow by Ngũgĩ wa Thiong'o, stop 20 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Irvine, California, where Ngũgĩ wa Thiong'o lived in exile.",
+    hero: "Stop 20 of 47 on the Exiled Authors: No Return Address route. The pin marks Irvine, California, where Ngũgĩ wa Thiong'o lived in exile.", books: [
+    { title: "Wizard of the Crow", author: "Ngũgĩ wa Thiong'o", isbn: "9781400033843", cover: "atlas/cover-wizard-of-the-crow.jpg",
+      setting: "Irvine, California, where Ngũgĩ wa Thiong'o lived in exile", note: "After detention in Kenya, wrote this novel in exile while teaching at UC Irvine.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 20): After detention in Kenya, wrote this novel in exile while teaching at UC Irvine." }
+  ]}
+  ,{ id: "exile-21-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "Gao Xingjian, Soul Mountain", pageName: "Exiled in Paris: Gao Xingjian", lng: 2.3606, lat: 48.8414, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "Soul Mountain by Gao Xingjian, stop 21 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where Gao Xingjian lived in exile.",
+    hero: "Stop 21 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where Gao Xingjian lived in exile.", books: [
+    { title: "Soul Mountain", author: "Gao Xingjian", isbn: "9780060936235", cover: "atlas/cover-soul-mountain.jpg",
+      setting: "Paris, France, where Gao Xingjian lived in exile", note: "Left China in 1987 and settled in Paris.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 21): Left China in 1987 and settled in Paris." }
+  ]}
+  ,{ id: "exile-22-paris", name: "Paris, France", heading: "Exiled in Paris", sub: "James Baldwin, Giovanni's Room", pageName: "Exiled in Paris: James Baldwin", lng: 2.3765, lat: 48.8538, area: false, cc: "FR", cont: "Europe", reg: ["paris", "france", "exile", "exiled authors"],
+    desc: "Giovanni's Room by James Baldwin, stop 22 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Paris, France, where James Baldwin lived in exile.",
+    hero: "Stop 22 of 47 on the Exiled Authors: No Return Address route. The pin marks Paris, France, where James Baldwin lived in exile.", books: [
+    { title: "Giovanni's Room", author: "James Baldwin", isbn: "9780345806567", cover: "atlas/cover-giovannis-room.jpg",
+      setting: "Paris, France, where James Baldwin lived in exile", note: "Self-exile in Paris, where he wrote this novel.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 22): Self-exile in Paris, where he wrote this novel." }
+  ]}
+  ,{ id: "exile-23-chicago", name: "Chicago, USA", heading: "Exiled in Chicago", sub: "Aleksandar Hemon, The Lazarus Project", pageName: "Exiled in Chicago: Aleksandar Hemon", lng: -87.6317, lat: 41.8943, area: false, cc: "US", cont: "North America", reg: ["chicago", "usa", "exile", "exiled authors"],
+    desc: "The Lazarus Project by Aleksandar Hemon, stop 23 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Chicago, USA, where Aleksandar Hemon lived in exile.",
+    hero: "Stop 23 of 47 on the Exiled Authors: No Return Address route. The pin marks Chicago, USA, where Aleksandar Hemon lived in exile.", books: [
+    { title: "The Lazarus Project", author: "Aleksandar Hemon", isbn: "9781594483752", cover: "atlas/cover-the-lazarus-project.jpg",
+      setting: "Chicago, USA, where Aleksandar Hemon lived in exile", note: "Bosnian writer stranded in Chicago when the 1992 war began.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 23): Bosnian writer stranded in Chicago when the 1992 war began." }
+  ]}
+  ,{ id: "exile-24-constanta", name: "Constanța (ancient Tomis), Romania", heading: "Exiled in Constanța", sub: "Ovid, Tristia; Ex Ponto", pageName: "Exiled in Constanța: Ovid", lng: 28.6348, lat: 44.1598, area: false, cc: "RO", cont: "Europe", reg: ["constanța", "romania", "exile", "exiled authors"],
+    desc: "Tristia; Ex Ponto by Ovid, stop 24 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Constanța (ancient Tomis), Romania, where Ovid lived in exile.",
+    hero: "Stop 24 of 47 on the Exiled Authors: No Return Address route. The pin marks Constanța (ancient Tomis), Romania, where Ovid lived in exile.", books: [
+    { title: "Tristia; Ex Ponto", author: "Ovid", isbn: "9780674991675", cover: "atlas/cover-tristia-ex-ponto.jpg",
+      setting: "Constanța (ancient Tomis), Romania, where Ovid lived in exile", note: "Banished from Rome by Augustus in 8 AD; his Black Sea verse letters founded exile literature.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 24): Banished from Rome by Augustus in 8 AD; his Black Sea verse letters founded exile literature." }
+  ]}
+  ,{ id: "exile-25-ravenna", name: "Ravenna, Italy", heading: "Exiled in Ravenna", sub: "Dante Alighieri, Inferno", pageName: "Exiled in Ravenna: Dante Alighieri", lng: 12.2035, lat: 44.4184, area: false, cc: "IT", cont: "Europe", reg: ["ravenna", "italy", "exile", "exiled authors"],
+    desc: "Inferno by Dante Alighieri, stop 25 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Ravenna, Italy, where Dante Alighieri lived in exile.",
+    hero: "Stop 25 of 47 on the Exiled Authors: No Return Address route. The pin marks Ravenna, Italy, where Dante Alighieri lived in exile.", books: [
+    { title: "Inferno", author: "Dante Alighieri", isbn: "9780553213393", cover: "atlas/cover-inferno.jpg",
+      setting: "Ravenna, Italy, where Dante Alighieri lived in exile", note: "Exiled from Florence in 1302; finished the Comedy in Ravenna.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 25): Exiled from Florence in 1302; finished the Comedy in Ravenna." }
+  ]}
+  ,{ id: "exile-26-st-peter-port", name: "St Peter Port, Guernsey", heading: "Exiled in St Peter Port", sub: "Victor Hugo, The Toilers of the Sea", pageName: "Exiled in St Peter Port: Victor Hugo", lng: -2.536, lat: 49.4557, area: false, cc: "GG", cont: "Europe", reg: ["st peter port", "guernsey", "exile", "exiled authors"],
+    desc: "The Toilers of the Sea by Victor Hugo, stop 26 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in St Peter Port, Guernsey, where Victor Hugo lived in exile.",
+    hero: "Stop 26 of 47 on the Exiled Authors: No Return Address route. The pin marks St Peter Port, Guernsey, where Victor Hugo lived in exile.", books: [
+    { title: "The Toilers of the Sea", author: "Victor Hugo", isbn: "9780375761324", cover: "atlas/cover-the-toilers-of-the-sea.jpg",
+      setting: "St Peter Port, Guernsey, where Victor Hugo lived in exile", note: "Spent 15 years of exile from Napoleon III on Guernsey.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 26): Spent 15 years of exile from Napoleon III on Guernsey." }
+  ]}
+  ,{ id: "exile-27-alexandria", name: "Alexandria, Egypt", heading: "Exiled in Alexandria", sub: "Judah Halevi, Selected Poems of Jehudah Halevi", pageName: "Exiled in Alexandria: Judah Halevi", lng: 29.9187, lat: 31.2001, area: false, cc: "EG", cont: "Africa", reg: ["alexandria", "egypt", "exile", "exiled authors"],
+    desc: "Selected Poems of Jehudah Halevi by Judah Halevi, stop 27 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Alexandria, Egypt, where Judah Halevi lived in exile.",
+    hero: "Stop 27 of 47 on the Exiled Authors: No Return Address route. The pin marks Alexandria, Egypt, where Judah Halevi lived in exile.", books: [
+    { title: "Selected Poems of Jehudah Halevi", author: "Judah Halevi", isbn: "9780827600584", cover: "atlas/cover-selected-poems-of-jehudah-halevi.jpg",
+      setting: "Alexandria, Egypt, where Judah Halevi lived in exile", note: "Medieval Jewish poet who left Spain in 1140 and wrote songs of longing for Zion in Alexandria.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 27): Medieval Jewish poet who left Spain in 1140 and wrote songs of longing for Zion in Alexandria." }
+  ]}
+  ,{ id: "exile-28-london", name: "London, England", heading: "Exiled in London", sub: "Alexander Herzen, My Past and Thoughts", pageName: "Exiled in London: Alexander Herzen", lng: -0.0997, lat: 51.4865, area: false, cc: "GB", cont: "Europe", reg: ["london", "england", "exile", "exiled authors"],
+    desc: "My Past and Thoughts by Alexander Herzen, stop 28 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in London, England, where Alexander Herzen lived in exile.",
+    hero: "Stop 28 of 47 on the Exiled Authors: No Return Address route. The pin marks London, England, where Alexander Herzen lived in exile.", books: [
+    { title: "My Past and Thoughts", author: "Alexander Herzen", isbn: "9780520041912", cover: "atlas/cover-my-past-and-thoughts.jpg",
+      setting: "London, England, where Alexander Herzen lived in exile", note: "Settled in London in the 1850s and ran his Free Russian Press there.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 28): Settled in London in the 1850s and ran his Free Russian Press there." }
+  ]}
+  ,{ id: "exile-29-buenos-aires", name: "Buenos Aires, Argentina", heading: "Exiled in Buenos Aires", sub: "Witold Gombrowicz, Diary", pageName: "Exiled in Buenos Aires: Witold Gombrowicz", lng: -58.3816, lat: -34.6037, area: false, cc: "AR", cont: "South America", reg: ["buenos aires", "argentina", "exile", "exiled authors"],
+    desc: "Diary by Witold Gombrowicz, stop 29 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Buenos Aires, Argentina, where Witold Gombrowicz lived in exile.",
+    hero: "Stop 29 of 47 on the Exiled Authors: No Return Address route. The pin marks Buenos Aires, Argentina, where Witold Gombrowicz lived in exile.", books: [
+    { title: "Diary", author: "Witold Gombrowicz", isbn: "9780810107144", cover: "atlas/cover-diary.jpg",
+      setting: "Buenos Aires, Argentina, where Witold Gombrowicz lived in exile", note: "War stranded the Polish writer in Buenos Aires in 1939; he stayed 24 years.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 29): War stranded the Polish writer in Buenos Aires in 1939; he stayed 24 years." }
+  ]}
+  ,{ id: "exile-30-san-diego", name: "San Diego, California", heading: "Exiled in San Diego", sub: "Sándor Márai, Embers", pageName: "Exiled in San Diego: Sándor Márai", lng: -117.1611, lat: 32.7157, area: false, cc: "US", cont: "North America", reg: ["san diego", "california", "exile", "exiled authors", "california"],
+    desc: "Embers by Sándor Márai, stop 30 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in San Diego, California, where Sándor Márai lived in exile.",
+    hero: "Stop 30 of 47 on the Exiled Authors: No Return Address route. The pin marks San Diego, California, where Sándor Márai lived in exile.", books: [
+    { title: "Embers", author: "Sándor Márai", isbn: "9780375707421", cover: "atlas/cover-embers.jpg",
+      setting: "San Diego, California, where Sándor Márai lived in exile", note: "Hungarian novelist who chose exile in 1948 and spent his last decades in San Diego.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 30): Hungarian novelist who chose exile in 1948 and spent his last decades in San Diego." }
+  ]}
+  ,{ id: "exile-31-pacific-palisades", name: "Pacific Palisades, California", heading: "Exiled in Pacific Palisades", sub: "Thomas Mann, Doctor Faustus", pageName: "Exiled in Pacific Palisades: Thomas Mann", lng: -118.5265, lat: 34.0459, area: false, cc: "US", cont: "North America", reg: ["pacific palisades", "california", "exile", "exiled authors", "california"],
+    desc: "Doctor Faustus by Thomas Mann, stop 31 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Pacific Palisades, California, where Thomas Mann lived in exile.",
+    hero: "Stop 31 of 47 on the Exiled Authors: No Return Address route. The pin marks Pacific Palisades, California, where Thomas Mann lived in exile.", books: [
+    { title: "Doctor Faustus", author: "Thomas Mann", isbn: "9780679600428", cover: "atlas/cover-doctor-faustus.jpg",
+      setting: "Pacific Palisades, California, where Thomas Mann lived in exile", note: "Fled Nazi Germany and wrote this novel on San Remo Drive.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 31): Fled Nazi Germany and wrote this novel on San Remo Drive." }
+  ]}
+  ,{ id: "exile-32-prague", name: "Prague, Czechia", heading: "Exiled in Prague", sub: "Marina Tsvetaeva, Selected Poems", pageName: "Exiled in Prague: Marina Tsvetaeva", lng: 14.4378, lat: 50.0755, area: false, cc: "CZ", cont: "Europe", reg: ["prague", "czechia", "exile", "exiled authors"],
+    desc: "Selected Poems by Marina Tsvetaeva, stop 32 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Prague, Czechia, where Marina Tsvetaeva lived in exile.",
+    hero: "Stop 32 of 47 on the Exiled Authors: No Return Address route. The pin marks Prague, Czechia, where Marina Tsvetaeva lived in exile.", books: [
+    { title: "Selected Poems", author: "Marina Tsvetaeva", isbn: "9780140187595", cover: "atlas/cover-selected-poems-tsvetaeva.jpg",
+      setting: "Prague, Czechia, where Marina Tsvetaeva lived in exile", note: "Left Russia in 1922 and wrote through poverty in Prague exile.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 32): Left Russia in 1922 and wrote through poverty in Prague exile." }
+  ]}
+  ,{ id: "exile-33-stockholm", name: "Stockholm, Sweden", heading: "Exiled in Stockholm", sub: "Nelly Sachs, O the Chimneys", pageName: "Exiled in Stockholm: Nelly Sachs", lng: 18.0426, lat: 59.32, area: false, cc: "SE", cont: "Europe", reg: ["stockholm", "sweden", "exile", "exiled authors"],
+    desc: "O the Chimneys by Nelly Sachs, stop 33 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Stockholm, Sweden, where Nelly Sachs lived in exile.",
+    hero: "Stop 33 of 47 on the Exiled Authors: No Return Address route. The pin marks Stockholm, Sweden, where Nelly Sachs lived in exile.", books: [
+    { title: "O the Chimneys", author: "Nelly Sachs", isbn: "9780374223809", cover: "atlas/cover-o-the-chimneys.jpg",
+      setting: "Stockholm, Sweden, where Nelly Sachs lived in exile", note: "Jewish poet who escaped Berlin in 1940 and wrote these poems in Stockholm.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 33): Jewish poet who escaped Berlin in 1940 and wrote these poems in Stockholm." }
+  ]}
+  ,{ id: "exile-34-serowe", name: "Serowe, Botswana", heading: "Exiled in Serowe", sub: "Bessie Head, When Rain Clouds Gather", pageName: "Exiled in Serowe: Bessie Head", lng: 26.71, lat: -22.3833, area: false, cc: "BW", cont: "Africa", reg: ["serowe", "botswana", "exile", "exiled authors"],
+    desc: "When Rain Clouds Gather by Bessie Head, stop 34 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Serowe, Botswana, where Bessie Head lived in exile.",
+    hero: "Stop 34 of 47 on the Exiled Authors: No Return Address route. The pin marks Serowe, Botswana, where Bessie Head lived in exile.", books: [
+    { title: "When Rain Clouds Gather", author: "Bessie Head", isbn: "9781478607595", cover: "atlas/cover-when-rain-clouds-gather.jpg",
+      setting: "Serowe, Botswana, where Bessie Head lived in exile", note: "Left apartheid South Africa in 1964 and wrote most of her work in Serowe.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 34): Left apartheid South Africa in 1964 and wrote most of her work in Serowe." }
+  ]}
+  ,{ id: "exile-35-cape-town", name: "Cape Town, South Africa", heading: "Exiled in Cape Town", sub: "Nuruddin Farah, Maps", pageName: "Exiled in Cape Town: Nuruddin Farah", lng: 18.4241, lat: -33.9249, area: false, cc: "ZA", cont: "Africa", reg: ["cape town", "south africa", "exile", "exiled authors"],
+    desc: "Maps by Nuruddin Farah, stop 35 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Cape Town, South Africa, where Nuruddin Farah lived in exile.",
+    hero: "Stop 35 of 47 on the Exiled Authors: No Return Address route. The pin marks Cape Town, South Africa, where Nuruddin Farah lived in exile.", books: [
+    { title: "Maps", author: "Nuruddin Farah", isbn: "9780140296433", cover: "atlas/cover-maps.jpg",
+      setting: "Cape Town, South Africa, where Nuruddin Farah lived in exile", note: "Spent 22 years in exile from Somalia.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 35): Spent 22 years in exile from Somalia." }
+  ]}
+  ,{ id: "exile-36-pittsburgh", name: "Pittsburgh, Pennsylvania", heading: "Exiled in Pittsburgh", sub: "Dennis Brutus, A Simple Lust", pageName: "Exiled in Pittsburgh: Dennis Brutus", lng: -80.0134, lat: 40.4313, area: false, cc: "US", cont: "North America", reg: ["pittsburgh", "pennsylvania", "exile", "exiled authors"],
+    desc: "A Simple Lust by Dennis Brutus, stop 36 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Pittsburgh, Pennsylvania, where Dennis Brutus lived in exile.",
+    hero: "Stop 36 of 47 on the Exiled Authors: No Return Address route. The pin marks Pittsburgh, Pennsylvania, where Dennis Brutus lived in exile.", books: [
+    { title: "A Simple Lust", author: "Dennis Brutus", isbn: "9780809086788", cover: "atlas/cover-a-simple-lust.jpg",
+      setting: "Pittsburgh, Pennsylvania, where Dennis Brutus lived in exile", note: "South African poet in exile who fought deportation and taught at Pittsburgh.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 36): South African poet in exile who fought deportation and taught at Pittsburgh." }
+  ]}
+  ,{ id: "exile-37-richmond", name: "Richmond, California", heading: "Exiled in Richmond", sub: "Shahrnush Parsipur, Women Without Men", pageName: "Exiled in Richmond: Shahrnush Parsipur", lng: -122.3477, lat: 37.9358, area: false, cc: "US", cont: "North America", reg: ["richmond", "california", "exile", "exiled authors", "california"],
+    desc: "Women Without Men by Shahrnush Parsipur, stop 37 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Richmond, California, where Shahrnush Parsipur lived in exile.",
+    hero: "Stop 37 of 47 on the Exiled Authors: No Return Address route. The pin marks Richmond, California, where Shahrnush Parsipur lived in exile.", books: [
+    { title: "Women Without Men", author: "Shahrnush Parsipur", isbn: "9781558614529", cover: "atlas/cover-women-without-men.jpg",
+      setting: "Richmond, California, where Shahrnush Parsipur lived in exile", note: "Iranian novelist who emigrated to the US in 1994 and lived in exile in Richmond.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 37): Iranian novelist who emigrated to the US in 1994 and lived in exile in Richmond." }
+  ]}
+  ,{ id: "exile-38-beirut", name: "Beirut, Lebanon", heading: "Exiled in Beirut", sub: "Faiz Ahmed Faiz, The Rebel's Silhouette", pageName: "Exiled in Beirut: Faiz Ahmed Faiz", lng: 35.5187, lat: 33.8857, area: false, cc: "LB", cont: "Asia", reg: ["beirut", "lebanon", "exile", "exiled authors"],
+    desc: "The Rebel's Silhouette by Faiz Ahmed Faiz, stop 38 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Beirut, Lebanon, where Faiz Ahmed Faiz lived in exile.",
+    hero: "Stop 38 of 47 on the Exiled Authors: No Return Address route. The pin marks Beirut, Lebanon, where Faiz Ahmed Faiz lived in exile.", books: [
+    { title: "The Rebel's Silhouette", author: "Faiz Ahmed Faiz", isbn: "9780870239755", cover: "atlas/cover-the-rebels-silhouette.jpg",
+      setting: "Beirut, Lebanon, where Faiz Ahmed Faiz lived in exile", note: "Pakistani poet who exiled himself to Beirut and edited Lotus there.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 38): Pakistani poet who exiled himself to Beirut and edited Lotus there." }
+  ]}
+  ,{ id: "exile-39-beirut", name: "Beirut, Lebanon", heading: "Exiled in Beirut", sub: "Adonis, Selected Poems", pageName: "Exiled in Beirut: Adonis", lng: 35.5018, lat: 33.91, area: false, cc: "LB", cont: "Asia", reg: ["beirut", "lebanon", "exile", "exiled authors"],
+    desc: "Selected Poems by Adonis, stop 39 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Beirut, Lebanon, where Adonis lived in exile.",
+    hero: "Stop 39 of 47 on the Exiled Authors: No Return Address route. The pin marks Beirut, Lebanon, where Adonis lived in exile.", books: [
+    { title: "Selected Poems", author: "Adonis", isbn: "9780300153064", cover: "atlas/cover-selected-poems-adonis.jpg",
+      setting: "Beirut, Lebanon, where Adonis lived in exile", note: "Fled Syria for Beirut in 1956 and shaped Arabic modernism there.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 39): Fled Syria for Beirut in 1956 and shaped Arabic modernism there." }
+  ]}
+  ,{ id: "exile-40-buru-island", name: "Buru Island, Indonesia", heading: "Exiled in Buru Island", sub: "Pramoedya Ananta Toer, This Earth of Mankind", pageName: "Exiled in Buru Island: Pramoedya Ananta Toer", lng: 126.65, lat: -3.4, area: false, cc: "ID", cont: "Asia", reg: ["buru island", "indonesia", "exile", "exiled authors"],
+    desc: "This Earth of Mankind by Pramoedya Ananta Toer, stop 40 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Buru Island, Indonesia, where Pramoedya Ananta Toer lived in exile.",
+    hero: "Stop 40 of 47 on the Exiled Authors: No Return Address route. The pin marks Buru Island, Indonesia, where Pramoedya Ananta Toer lived in exile.", books: [
+    { title: "This Earth of Mankind", author: "Pramoedya Ananta Toer", isbn: "9780140256352", cover: "atlas/cover-this-earth-of-mankind.jpg",
+      setting: "Buru Island, Indonesia, where Pramoedya Ananta Toer lived in exile", note: "Held as a political prisoner on Buru from 1969 to 1979; told this novel aloud to fellow prisoners.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 40): Held as a political prisoner on Buru from 1969 to 1979; told this novel aloud to fellow prisoners." }
+  ]}
+  ,{ id: "exile-41-london", name: "London, England", heading: "Exiled in London", sub: "Ma Jian, Red Dust", pageName: "Exiled in London: Ma Jian", lng: -0.0943, lat: 51.5246, area: false, cc: "GB", cont: "Europe", reg: ["london", "england", "exile", "exiled authors"],
+    desc: "Red Dust by Ma Jian, stop 41 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in London, England, where Ma Jian lived in exile.",
+    hero: "Stop 41 of 47 on the Exiled Authors: No Return Address route. The pin marks London, England, where Ma Jian lived in exile.", books: [
+    { title: "Red Dust", author: "Ma Jian", isbn: "9780385720236", cover: "atlas/cover-red-dust.jpg",
+      setting: "London, England, where Ma Jian lived in exile", note: "Chinese writer who moved to London in 1999.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 41): Chinese writer who moved to London in 1999." }
+  ]}
+  ,{ id: "exile-42-davis", name: "Davis, California", heading: "Exiled in Davis", sub: "Bei Dao, The August Sleepwalker", pageName: "Exiled in Davis: Bei Dao", lng: -121.7405, lat: 38.5449, area: false, cc: "US", cont: "North America", reg: ["davis", "california", "exile", "exiled authors", "california"],
+    desc: "The August Sleepwalker by Bei Dao, stop 42 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Davis, California, where Bei Dao lived in exile.",
+    hero: "Stop 42 of 47 on the Exiled Authors: No Return Address route. The pin marks Davis, California, where Bei Dao lived in exile.", books: [
+    { title: "The August Sleepwalker", author: "Bei Dao", isbn: "9780811211314", cover: "atlas/cover-the-august-sleepwalker.jpg",
+      setting: "Davis, California, where Bei Dao lived in exile", note: "Barred from China after 1989; taught for years at UC Davis.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 42): Barred from China after 1989; taught for years at UC Davis." }
+  ]}
+  ,{ id: "exile-43-new-york", name: "New York, USA", heading: "Exiled in New York", sub: "Sergei Dovlatov, The Suitcase", pageName: "Exiled in New York: Sergei Dovlatov", lng: -73.9739, lat: 40.7172, area: false, cc: "US", cont: "North America", reg: ["new york", "usa", "exile", "exiled authors"],
+    desc: "The Suitcase by Sergei Dovlatov, stop 43 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in New York, USA, where Sergei Dovlatov lived in exile.",
+    hero: "Stop 43 of 47 on the Exiled Authors: No Return Address route. The pin marks New York, USA, where Sergei Dovlatov lived in exile.", books: [
+    { title: "The Suitcase", author: "Sergei Dovlatov", isbn: "9780802112460", cover: "atlas/cover-the-suitcase.jpg",
+      setting: "New York, USA, where Sergei Dovlatov lived in exile", note: "Emigrated from the Soviet Union in 1979 into New York's Russian émigré circle.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 43): Emigrated from the Soviet Union in 1979 into New York's Russian émigré circle." }
+  ]}
+  ,{ id: "exile-44-amsterdam", name: "Amsterdam, Netherlands", heading: "Exiled in Amsterdam", sub: "Dubravka Ugrešić, The Ministry of Pain", pageName: "Exiled in Amsterdam: Dubravka Ugrešić", lng: 4.9041, lat: 52.3676, area: false, cc: "NL", cont: "Europe", reg: ["amsterdam", "netherlands", "exile", "exiled authors"],
+    desc: "The Ministry of Pain by Dubravka Ugrešić, stop 44 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Amsterdam, Netherlands, where Dubravka Ugrešić lived in exile.",
+    hero: "Stop 44 of 47 on the Exiled Authors: No Return Address route. The pin marks Amsterdam, Netherlands, where Dubravka Ugrešić lived in exile.", books: [
+    { title: "The Ministry of Pain", author: "Dubravka Ugrešić", isbn: "9780060825850", cover: "atlas/cover-the-ministry-of-pain.jpg",
+      setting: "Amsterdam, Netherlands, where Dubravka Ugrešić lived in exile", note: "Left Zagreb during the Yugoslav wars and settled in Amsterdam.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 44): Left Zagreb during the Yugoslav wars and settled in Amsterdam." }
+  ]}
+  ,{ id: "exile-45-neuchatel", name: "Neuchâtel, Switzerland", heading: "Exiled in Neuchâtel", sub: "Ágota Kristóf, The Notebook", pageName: "Exiled in Neuchâtel: Ágota Kristóf", lng: 6.9293, lat: 46.9896, area: false, cc: "CH", cont: "Europe", reg: ["neuchâtel", "switzerland", "exile", "exiled authors"],
+    desc: "The Notebook by Ágota Kristóf, stop 45 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in Neuchâtel, Switzerland, where Ágota Kristóf lived in exile.",
+    hero: "Stop 45 of 47 on the Exiled Authors: No Return Address route. The pin marks Neuchâtel, Switzerland, where Ágota Kristóf lived in exile.", books: [
+    { title: "The Notebook", author: "Ágota Kristóf", isbn: "9780802110244", cover: "atlas/cover-the-notebook.jpg",
+      setting: "Neuchâtel, Switzerland, where Ágota Kristóf lived in exile", note: "Escaped Hungary in 1956 and wrote this in French from Neuchâtel.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 45): Escaped Hungary in 1956 and wrote this in French from Neuchâtel." }
+  ]}
+  ,{ id: "exile-46-london", name: "London, England", heading: "Exiled in London", sub: "Guillermo Cabrera Infante, Three Trapped Tigers", pageName: "Exiled in London: Guillermo Cabrera Infante", lng: -0.1555, lat: 51.5279, area: false, cc: "GB", cont: "Europe", reg: ["london", "england", "exile", "exiled authors"],
+    desc: "Three Trapped Tigers by Guillermo Cabrera Infante, stop 46 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in London, England, where Guillermo Cabrera Infante lived in exile.",
+    hero: "Stop 46 of 47 on the Exiled Authors: No Return Address route. The pin marks London, England, where Guillermo Cabrera Infante lived in exile.", books: [
+    { title: "Three Trapped Tigers", author: "Guillermo Cabrera Infante", isbn: "9781564783790", cover: "atlas/cover-three-trapped-tigers.jpg",
+      setting: "London, England, where Guillermo Cabrera Infante lived in exile", note: "Cuban novelist exiled to Madrid, then London.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 46): Cuban novelist exiled to Madrid, then London." }
+  ]}
+  ,{ id: "exile-47-new-york", name: "New York, USA", heading: "Exiled in New York", sub: "José Martí, Selected Writings", pageName: "Exiled in New York: José Martí", lng: -73.9429, lat: 40.7473, area: false, cc: "US", cont: "North America", reg: ["new york", "usa", "exile", "exiled authors"],
+    desc: "Selected Writings by José Martí, stop 47 on the Exiled Authors: No Return Address route of the Book & Shores Atlas, pinned in New York, USA, where José Martí lived in exile.",
+    hero: "Stop 47 of 47 on the Exiled Authors: No Return Address route. The pin marks New York, USA, where José Martí lived in exile.", books: [
+    { title: "Selected Writings", author: "José Martí", isbn: "9780142437049", cover: "atlas/cover-selected-writings-marti.jpg",
+      setting: "New York, USA, where José Martí lived in exile", note: "Cuban poet and independence leader during his long New York exile.",
+      srcUrl: "https://bookandshores.com/exiled-authors.html",
+      src: "Exiled Authors: No Return Address, Book & Shores (stop 47): Cuban poet and independence leader during his long New York exile." }
+  ]}
+
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
@@ -1140,4 +1520,10 @@ window.bsRoutes = [
     note: "Five of the six shortlisted novels. May We Feed the King isn't pinned because its medieval palace and kingdom aren't named. Each popup cites its source.",
     blurb: "Five stops. The shortlist, from Kingston to the Kent coast.",
     stops: ["kingston", "massachusetts", "hebrides", "london-black-bag", "kent"] }
+  /* B&S: Exiled Authors: No Return Address. AE approved the 47-stop list Dec 17, 2026. Each stop is its own pin marking the place where the writer lived in exile;
+     stops that share a city are offset slightly around it so each stop keeps its own number. Companion page: exiled-authors.html. */
+  ,{ id: "exiled-authors", name: "Exiled Authors: No Return Address", eyebrow: "A reading route · Exiled authors", isNew: true, order: "in route order", color: "#7a1f2b",
+    note: "Each pin marks the place where the writer lived in exile. Stops that share a city sit slightly apart so each keeps its number.",
+    blurb: "47 stops. Writers who lived and wrote in exile, from Ovid on the Black Sea to Snowden in Moscow.",
+    stops: ["exile-01-mexico-city", "exile-02-london", "exile-03-moscow", "exile-04-petropolis", "exile-05-paris", "exile-06-new-york", "exile-07-paris", "exile-08-portbou", "exile-09-paris", "exile-10-berkeley", "exile-11-santa-monica", "exile-12-berlin", "exile-13-new-york", "exile-14-mexico-city", "exile-15-mexico-city", "exile-16-paris", "exile-17-new-york", "exile-18-barcelona", "exile-19-beirut", "exile-20-irvine", "exile-21-paris", "exile-22-paris", "exile-23-chicago", "exile-24-constanta", "exile-25-ravenna", "exile-26-st-peter-port", "exile-27-alexandria", "exile-28-london", "exile-29-buenos-aires", "exile-30-san-diego", "exile-31-pacific-palisades", "exile-32-prague", "exile-33-stockholm", "exile-34-serowe", "exile-35-cape-town", "exile-36-pittsburgh", "exile-37-richmond", "exile-38-beirut", "exile-39-beirut", "exile-40-buru-island", "exile-41-london", "exile-42-davis", "exile-43-new-york", "exile-44-amsterdam", "exile-45-neuchatel", "exile-46-london", "exile-47-new-york"] }
 ];
