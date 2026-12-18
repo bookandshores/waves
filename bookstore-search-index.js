@@ -249,7 +249,7 @@ window.bsSearchIndex = [
 "isbn": "9798855427875",
 "cover": "9798855427875.jpg",
 "buy": "https://bookshop.org/a/125864/9798855427875",
-"page": "bookstore.html",
+"page": "book-caring-for-a-corpse.html",
 "aff": true
 },
 {
@@ -325,12 +325,21 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Creation Lake",
+"author": "Rachel Kushner",
+"isbn": "9781982116538",
+"cover": "9781982116538.jpg",
+"buy": "https://bookshop.org/a/125864/9781982116538",
+"page": "book-creation-lake.html",
+"aff": true
+},
+{
 "title": "Cursed Thing",
 "author": "Nashi (translated by Jim Rion)",
 "isbn": "9781846019180",
 "cover": "9781846019180.jpg",
 "buy": "https://bookshop.org/a/125864/9781846019180",
-"page": "bookstore.html",
+"page": "book-cursed-thing.html",
 "aff": true
 },
 {
@@ -467,6 +476,15 @@ window.bsSearchIndex = [
 "page": "bookstore.html",
 "isbn": "",
 "aff": false
+},
+{
+"title": "The Flower Brings Death",
+"author": "Chihiro Kurihara",
+"isbn": "9780008863807",
+"cover": "9780008863807.jpg",
+"buy": "https://bookshop.org/a/125864/9780008863807",
+"page": "book-the-flower-brings-death.html",
+"aff": true
 },
 {
 "title": "The Fortress of Solitude",
@@ -618,7 +636,7 @@ window.bsSearchIndex = [
 "isbn": "9780593854105",
 "cover": "IMG_2775.jpg",
 "buy": "https://bookshop.org/a/125864/9780593854105",
-"page": "bookstore.html",
+"page": "book-i-made-you-up-inside-my-head.html",
 "aff": true
 },
 {
@@ -852,7 +870,7 @@ window.bsSearchIndex = [
 "isbn": "9781668246870",
 "cover": "9781668246870.jpg",
 "buy": "https://bookshop.org/a/125864/9781668246870",
-"page": "bookstore.html",
+"page": "book-the-mountain.html",
 "aff": true
 },
 {
@@ -861,7 +879,7 @@ window.bsSearchIndex = [
 "isbn": "9780593702062",
 "cover": "9780593702062.jpg",
 "buy": "https://bookshop.org/a/125864/9780593702062",
-"page": "bookstore.html",
+"page": "book-the-museum-of-silence.html",
 "aff": true
 },
 {
@@ -906,7 +924,7 @@ window.bsSearchIndex = [
 "isbn": "9781805680413",
 "cover": "9781805680413.jpg",
 "buy": "https://bookshop.org/a/125864/9781805680413",
-"page": "bookstore.html",
+"page": "book-negative-space.html",
 "aff": true
 },
 {
@@ -996,7 +1014,7 @@ window.bsSearchIndex = [
 "isbn": "9780811239424",
 "cover": "9780811239424.jpg",
 "buy": "https://bookshop.org/a/125864/9780811239424",
-"page": "bookstore.html",
+"page": "book-platonic-love.html",
 "aff": true
 },
 {
@@ -1014,7 +1032,7 @@ window.bsSearchIndex = [
 "isbn": "9781846017537",
 "cover": "9781846017537.jpg",
 "buy": "https://bookshop.org/a/125864/9781846017537",
-"page": "bookstore.html",
+"page": "book-please-form-pairs.html",
 "aff": true
 },
 {
@@ -1108,6 +1126,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Reservoir Bitches",
+"author": "Dahlia de la Cerda",
+"isbn": "9781558613119",
+"cover": "BITCHES.png",
+"buy": "https://bookshop.org/a/125864/9781558613119",
+"page": "book-reservoir-bitches.html",
+"aff": true
+},
+{
 "title": "Rewriting American Architecture: Contesting the Myths of National Culture",
 "author": "Charles L. Davis II, Kathryn E. Holliday, Joanna Merwood-Salisbury",
 "isbn": "9781477334171",
@@ -1149,7 +1176,7 @@ window.bsSearchIndex = [
 "isbn": "9781668204740",
 "cover": "9781668204740.jpg",
 "buy": "https://bookshop.org/a/125864/9781668204740",
-"page": "bookstore.html",
+"page": "book-scream.html",
 "aff": true
 },
 {
@@ -1158,7 +1185,7 @@ window.bsSearchIndex = [
 "isbn": "9798855423679",
 "cover": "9798855423679.jpg",
 "buy": "https://bookshop.org/a/125864/9798855423679",
-"page": "bookstore.html",
+"page": "book-sickness-unto-love.html",
 "aff": true
 },
 {
@@ -1176,7 +1203,7 @@ window.bsSearchIndex = [
 "isbn": "9781427888341",
 "cover": "9781427888341.jpg",
 "buy": "https://bookshop.org/a/125864/9781427888341",
-"page": "bookstore.html",
+"page": "book-six-paths-of-horror.html",
 "aff": true
 },
 {
@@ -1284,7 +1311,7 @@ window.bsSearchIndex = [
 "isbn": "9780063577268",
 "cover": "9780063577268.jpg",
 "buy": "https://bookshop.org/a/125864/9780063577268",
-"page": "bookstore.html",
+"page": "book-strange-maps.html",
 "aff": true
 },
 {
@@ -1474,6 +1501,15 @@ window.bsSearchIndex = [
 "cover": "Wild.png",
 "buy": "https://bookshop.org/a/125864/9780375706431",
 "page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Women in the Shadows",
+"author": "Ann Bannon",
+"isbn": "9781573441490",
+"cover": "Shadows.jpg",
+"buy": "https://bookshop.org/a/125864/9781573441490",
+"page": "book-women-in-the-shadows.html",
 "aff": true
 },
 {
