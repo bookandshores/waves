@@ -258,7 +258,7 @@ window.bsSearchIndex = [
 "isbn": "9780062938817",
 "cover": "aotm-lethem-brooklyn-crime-novel.jpg",
 "buy": "https://bookshop.org/a/125864/9780062938817",
-"page": "author-of-the-month.html#9780062938817",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -330,7 +330,7 @@ window.bsSearchIndex = [
 "isbn": "9780307277527",
 "cover": "aotm-lethem-chronic-city.jpg",
 "buy": "https://bookshop.org/a/125864/9780307277527",
-"page": "author-of-the-month.html#9780307277527",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -456,7 +456,7 @@ window.bsSearchIndex = [
 "isbn": "9780063388840",
 "cover": "LETHEM.jpg",
 "buy": "https://bookshop.org/a/125864/9780063388840",
-"page": "author-of-the-month.html#9780063388840",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -582,7 +582,7 @@ window.bsSearchIndex = [
 "isbn": "9780375724886",
 "cover": "aotm-lethem-fortress-of-solitude.jpg",
 "buy": "https://bookshop.org/a/125864/9780375724886",
-"page": "author-of-the-month.html#9780375724886",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -663,7 +663,7 @@ window.bsSearchIndex = [
 "isbn": "9780156028974",
 "cover": "aotm-lethem-gun-occasional-music.jpg",
 "buy": "https://bookshop.org/a/125864/9780156028974",
-"page": "author-of-the-month.html#9780156028974",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1032,7 +1032,7 @@ window.bsSearchIndex = [
 "isbn": "9780375724831",
 "cover": "aotm-lethem-motherless-brooklyn.jpg",
 "buy": "https://bookshop.org/a/125864/9780375724831",
-"page": "author-of-the-month.html#9780375724831",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1176,7 +1176,7 @@ window.bsSearchIndex = [
 "isbn": "9781961341180",
 "cover": "aotm-lethem-office-politics.jpg",
 "buy": "https://bookshop.org/a/125864/9781961341180",
-"page": "author-of-the-month.html#9781961341180",
+"page": "bookstore.html",
 "aff": true
 },
 {
