@@ -109,6 +109,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The August Sleepwalker",
+"author": "Bei Dao",
+"isbn": "9780811211314",
+"cover": "atlas/cover-the-august-sleepwalker.jpg",
+"buy": "https://bookshop.org/a/125864/9780811211314",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Autobiography of a Yogi",
 "author": "Paramahansa Yogananda",
 "isbn": "9780876120835",
@@ -136,12 +145,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Before Night Falls",
+"author": "Reinaldo Arenas",
+"isbn": "9780140157659",
+"cover": "atlas/cover-before-night-falls.jpg",
+"buy": "https://bookshop.org/a/125864/9780140157659",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Beginning Middle End",
 "author": "Valeria Luiselli",
 "isbn": "9798217208319",
 "cover": "9798217208319.jpg",
 "buy": "https://bookshop.org/a/125864/9798217208319",
 "page": "book-beginning-middle-end.html",
+"aff": true
+},
+{
+"title": "Berlin Childhood around 1900",
+"author": "Walter Benjamin",
+"isbn": "9780674022225",
+"cover": "atlas/cover-berlin-childhood-around-1900.jpg",
+"buy": "https://bookshop.org/a/125864/9780674022225",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -217,6 +244,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Book of Laughter and Forgetting",
+"author": "Milan Kundera",
+"isbn": "9780060932145",
+"cover": "atlas/cover-the-book-of-laughter-and-forgetting.jpg",
+"buy": "https://bookshop.org/a/125864/9780060932145",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Brooklyn Crime Novel",
 "author": "Jonathan Lethem",
 "isbn": "9780062938817",
@@ -235,6 +271,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Captive Mind",
+"author": "Czesław Miłosz",
+"isbn": "9780679728566",
+"cover": "atlas/cover-the-captive-mind.jpg",
+"buy": "https://bookshop.org/a/125864/9780679728566",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Carbon Wave: A Story of Democracy, Parenthood, and the Race to Protect Our Planet",
 "author": "Leah C. Stokes",
 "isbn": "9780262054775",
@@ -250,6 +295,15 @@ window.bsSearchIndex = [
 "cover": "9798855427875.jpg",
 "buy": "https://bookshop.org/a/125864/9798855427875",
 "page": "book-caring-for-a-corpse.html",
+"aff": true
+},
+{
+"title": "The Case of Comrade Tulayev",
+"author": "Victor Serge",
+"isbn": "9781590170649",
+"cover": "atlas/cover-the-case-of-comrade-tulayev.jpg",
+"buy": "https://bookshop.org/a/125864/9781590170649",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -388,6 +442,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Diary",
+"author": "Witold Gombrowicz",
+"isbn": "9780810107144",
+"cover": "atlas/cover-diary.jpg",
+"buy": "https://bookshop.org/a/125864/9780810107144",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "A Different Kind of Tension",
 "author": "Jonathan Lethem",
 "isbn": "9780063388840",
@@ -403,6 +466,15 @@ window.bsSearchIndex = [
 "cover": "IMG_2779.jpg",
 "buy": "https://bookshop.org/a/125864/9780593717202",
 "page": "book-the-disappearers.html",
+"aff": true
+},
+{
+"title": "Doctor Faustus",
+"author": "Thomas Mann",
+"isbn": "9780679600428",
+"cover": "atlas/cover-doctor-faustus.jpg",
+"buy": "https://bookshop.org/a/125864/9780679600428",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -442,12 +514,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Embers",
+"author": "Sándor Márai",
+"isbn": "9780375707421",
+"cover": "atlas/cover-embers.jpg",
+"buy": "https://bookshop.org/a/125864/9780375707421",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The End of Everything",
 "author": "M. John Harrison",
 "isbn": "9798217438655",
 "cover": "weekly-end-of-everything.jpg",
 "buy": "https://bookshop.org/a/125864/9798217438655",
 "page": "book-the-end-of-everything.html",
+"aff": true
+},
+{
+"title": "Enemies, A Love Story",
+"author": "Isaac Bashevis Singer",
+"isbn": "9780374515225",
+"cover": "atlas/cover-enemies-a-love-story.jpg",
+"buy": "https://bookshop.org/a/125864/9780374515225",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -532,6 +622,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Giovanni's Room",
+"author": "James Baldwin",
+"isbn": "9780345806567",
+"cover": "atlas/cover-giovannis-room.jpg",
+"buy": "https://bookshop.org/a/125864/9780345806567",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "A Glacier's Guide to Dying",
 "author": "Michelle Porter",
 "isbn": "9781523538003",
@@ -604,6 +703,24 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Hopscotch",
+"author": "Julio Cortázar",
+"isbn": "9780394752846",
+"cover": "atlas/cover-hopscotch.jpg",
+"buy": "https://bookshop.org/a/125864/9780394752846",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Hotel Years",
+"author": "Joseph Roth",
+"isbn": "9780811224871",
+"cover": "atlas/cover-the-hotel-years.jpg",
+"buy": "https://bookshop.org/a/125864/9780811224871",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Housewives Underground",
 "author": "Kaitlyn Tiffany",
 "isbn": "9780593728628",
@@ -649,6 +766,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Inferno",
+"author": "Dante Alighieri",
+"isbn": "9780553213393",
+"cover": "atlas/cover-inferno.jpg",
+"buy": "https://bookshop.org/a/125864/9780553213393",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "James",
 "author": "Percival Everett",
 "isbn": "9780385550369",
@@ -673,6 +799,15 @@ window.bsSearchIndex = [
 "cover": "booker26-john-of-john.jpg",
 "buy": "https://bookshop.org/a/125864/9780802167194",
 "page": "book-john-of-john.html",
+"aff": true
+},
+{
+"title": "Joseph Anton",
+"author": "Salman Rushdie",
+"isbn": "9780812982602",
+"cover": "atlas/cover-joseph-anton.jpg",
+"buy": "https://bookshop.org/a/125864/9780812982602",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -712,12 +847,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Lazarus Project",
+"author": "Aleksandar Hemon",
+"isbn": "9781594483752",
+"cover": "atlas/cover-the-lazarus-project.jpg",
+"buy": "https://bookshop.org/a/125864/9781594483752",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Learning from Savannah: From Ideal City to Elastic Urbanism",
 "author": "David W. Gobel, Robin B. Williams",
 "isbn": "9780820374604",
 "cover": "9780820374604.jpg",
 "buy": "https://bookshop.org/a/125864/9780820374604",
 "page": "book-learning-from-savannah.html",
+"aff": true
+},
+{
+"title": "Less Than One",
+"author": "Joseph Brodsky",
+"isbn": "9780374520557",
+"cover": "atlas/cover-less-than-one.jpg",
+"buy": "https://bookshop.org/a/125864/9780374520557",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -802,6 +955,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Maps",
+"author": "Nuruddin Farah",
+"isbn": "9780140296433",
+"cover": "atlas/cover-maps.jpg",
+"buy": "https://bookshop.org/a/125864/9780140296433",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "May We Feed the King",
 "author": "Rebecca Perry",
 "isbn": "9798893380620",
@@ -817,6 +979,15 @@ window.bsSearchIndex = [
 "cover": "weekly-midnight-special.jpg",
 "buy": "https://bookshop.org/a/125864/9781324051398",
 "page": "book-the-midnight-special.html",
+"aff": true
+},
+{
+"title": "The Ministry of Pain",
+"author": "Dubravka Ugrešić",
+"isbn": "9780060825850",
+"cover": "atlas/cover-the-ministry-of-pain.jpg",
+"buy": "https://bookshop.org/a/125864/9780060825850",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -901,6 +1072,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "My Past and Thoughts",
+"author": "Alexander Herzen",
+"isbn": "9780520041912",
+"cover": "atlas/cover-my-past-and-thoughts.jpg",
+"buy": "https://bookshop.org/a/125864/9780520041912",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Nary a Horse Left Standing",
 "author": "Lee Alan Dugatkin",
 "isbn": "9780262054546",
@@ -955,12 +1135,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Notebook",
+"author": "Ágota Kristóf",
+"isbn": "9780802110244",
+"cover": "atlas/cover-the-notebook.jpg",
+"buy": "https://bookshop.org/a/125864/9780802110244",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Nova Scotia House",
 "author": "Charlie Porter",
 "isbn": "9781643622002",
 "cover": "9781643622002.jpg",
 "buy": "https://bookshop.org/a/125864/9781643622002",
 "page": "book-nova-scotia-house.html",
+"aff": true
+},
+{
+"title": "O the Chimneys",
+"author": "Nelly Sachs",
+"isbn": "9780374223809",
+"cover": "atlas/cover-o-the-chimneys.jpg",
+"buy": "https://bookshop.org/a/125864/9780374223809",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1009,6 +1207,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Permanent Record",
+"author": "Edward Snowden",
+"isbn": "9781250756541",
+"cover": "atlas/cover-permanent-record.jpg",
+"buy": "https://bookshop.org/a/125864/9781250756541",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Platonic Love",
 "author": "Mieko Kanai (translated by Polly Barton)",
 "isbn": "9780811239424",
@@ -1041,6 +1248,15 @@ window.bsSearchIndex = [
 "isbn": "9780778310600",
 "cover": "Plunge.png",
 "buy": "https://bookshop.org/a/125864/9780778310600",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Poems 1913–1956",
+"author": "Bertolt Brecht",
+"isbn": "9780878300723",
+"cover": "atlas/cover-poems-19131956.jpg",
+"buy": "https://bookshop.org/a/125864/9780878300723",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1126,6 +1342,24 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Rebel's Silhouette",
+"author": "Faiz Ahmed Faiz",
+"isbn": "9780870239755",
+"cover": "atlas/cover-the-rebels-silhouette.jpg",
+"buy": "https://bookshop.org/a/125864/9780870239755",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Red Dust",
+"author": "Ma Jian",
+"isbn": "9780385720236",
+"cover": "atlas/cover-red-dust.jpg",
+"buy": "https://bookshop.org/a/125864/9780385720236",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Reservoir Bitches",
 "author": "Dahlia de la Cerda",
 "isbn": "9781558613119",
@@ -1162,6 +1396,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Savage Detectives",
+"author": "Roberto Bolaño",
+"isbn": "9780312427481",
+"cover": "atlas/cover-the-savage-detectives.jpg",
+"buy": "https://bookshop.org/a/125864/9780312427481",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The School of Night",
 "author": "Karl Ove Knausgaard",
 "isbn": "9780593832820",
@@ -1180,12 +1423,66 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Selected Poems",
+"author": "Marina Tsvetaeva",
+"isbn": "9780140187595",
+"cover": "atlas/cover-selected-poems-tsvetaeva.jpg",
+"buy": "https://bookshop.org/a/125864/9780140187595",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Selected Poems",
+"author": "Adonis",
+"isbn": "9780300153064",
+"cover": "atlas/cover-selected-poems-adonis.jpg",
+"buy": "https://bookshop.org/a/125864/9780300153064",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Selected Poems and Prose of Paul Celan",
+"author": "Paul Celan",
+"isbn": "9780393322248",
+"cover": "atlas/cover-selected-poems-and-prose-of-paul-celan.jpg",
+"buy": "https://bookshop.org/a/125864/9780393322248",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Selected Poems of Jehudah Halevi",
+"author": "Judah Halevi",
+"isbn": "9780827600584",
+"cover": "atlas/cover-selected-poems-of-jehudah-halevi.jpg",
+"buy": "https://bookshop.org/a/125864/9780827600584",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Selected Writings",
+"author": "José Martí",
+"isbn": "9780142437049",
+"cover": "atlas/cover-selected-writings-marti.jpg",
+"buy": "https://bookshop.org/a/125864/9780142437049",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Sickness unto Love",
 "author": "Yuki Shasendo (translated by Michael Blaskowsky)",
 "isbn": "9798855423679",
 "cover": "9798855423679.jpg",
 "buy": "https://bookshop.org/a/125864/9798855423679",
 "page": "book-sickness-unto-love.html",
+"aff": true
+},
+{
+"title": "A Simple Lust",
+"author": "Dennis Brutus",
+"isbn": "9780809086788",
+"cover": "atlas/cover-a-simple-lust.jpg",
+"buy": "https://bookshop.org/a/125864/9780809086788",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1252,6 +1549,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Soul Mountain",
+"author": "Gao Xingjian",
+"isbn": "9780060936235",
+"cover": "atlas/cover-soul-mountain.jpg",
+"buy": "https://bookshop.org/a/125864/9780060936235",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Sound Within Sound: Radical Composers of the Twentieth Century",
 "author": "Kate Molleson",
 "isbn": "9781419753565",
@@ -1288,6 +1594,24 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Speak, Memory",
+"author": "Vladimir Nabokov",
+"isbn": "9780679723394",
+"cover": "atlas/cover-speak-memory.jpg",
+"buy": "https://bookshop.org/a/125864/9780679723394",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "State of Exile",
+"author": "Cristina Peri Rossi",
+"isbn": "9780872864634",
+"cover": "atlas/cover-state-of-exile.jpg",
+"buy": "https://bookshop.org/a/125864/9780872864634",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Stations",
 "author": "Louise Kennedy",
 "isbn": "9780593714607",
@@ -1320,6 +1644,15 @@ window.bsSearchIndex = [
 "isbn": "9781668205730",
 "cover": "IMG_2770.jpg",
 "buy": "https://bookshop.org/a/125864/9781668205730",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Suitcase",
+"author": "Sergei Dovlatov",
+"isbn": "9780802112460",
+"cover": "atlas/cover-the-suitcase.jpg",
+"buy": "https://bookshop.org/a/125864/9780802112460",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1378,6 +1711,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "This Earth of Mankind",
+"author": "Pramoedya Ananta Toer",
+"isbn": "9780140256352",
+"cover": "atlas/cover-this-earth-of-mankind.jpg",
+"buy": "https://bookshop.org/a/125864/9780140256352",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "This Impossible Life",
 "author": "Chinelo Okparanta",
 "isbn": "9780358650171",
@@ -1387,11 +1729,29 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Three Trapped Tigers",
+"author": "Guillermo Cabrera Infante",
+"isbn": "9781564783790",
+"cover": "atlas/cover-three-trapped-tigers.jpg",
+"buy": "https://bookshop.org/a/125864/9781564783790",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Tin Can Coast",
 "author": "Joseph Ogilvy",
 "isbn": "9781639736812",
 "cover": "TIN.png",
 "buy": "https://bookshop.org/a/125864/9781639736812",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Toilers of the Sea",
+"author": "Victor Hugo",
+"isbn": "9780375761324",
+"cover": "atlas/cover-the-toilers-of-the-sea.jpg",
+"buy": "https://bookshop.org/a/125864/9780375761324",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1414,6 +1774,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Tristia; Ex Ponto",
+"author": "Ovid",
+"isbn": "9780674991675",
+"cover": "atlas/cover-tristia-ex-ponto.jpg",
+"buy": "https://bookshop.org/a/125864/9780674991675",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Turning Away",
 "author": "Benjamin A. Saltzman",
 "isbn": "9780226847221",
@@ -1423,11 +1792,29 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Unfortunately, It Was Paradise",
+"author": "Mahmoud Darwish",
+"isbn": "9780520237544",
+"cover": "atlas/cover-unfortunately-it-was-paradise.jpg",
+"buy": "https://bookshop.org/a/125864/9780520237544",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Unsex Me Here",
 "author": "Aurora Mattia",
 "isbn": "9781643622705",
 "cover": "UNISEX.png",
 "buy": "https://bookshop.org/a/125864/9781643622705",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Unthinkable Tenderness: Selected Poems",
+"author": "Juan Gelman",
+"isbn": "9780520205871",
+"cover": "atlas/cover-unthinkable-tenderness-selected-poems.jpg",
+"buy": "https://bookshop.org/a/125864/9780520205871",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1486,6 +1873,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "When Rain Clouds Gather",
+"author": "Bessie Head",
+"isbn": "9781478607595",
+"cover": "atlas/cover-when-rain-clouds-gather.jpg",
+"buy": "https://bookshop.org/a/125864/9781478607595",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Whole Routine",
 "author": "Edward Thomasson",
 "cover": "WHOLE.png",
@@ -1504,6 +1900,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Wizard of the Crow",
+"author": "Ngũgĩ wa Thiong'o",
+"isbn": "9781400033843",
+"cover": "atlas/cover-wizard-of-the-crow.jpg",
+"buy": "https://bookshop.org/a/125864/9781400033843",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Women in the Shadows",
 "author": "Ann Bannon",
 "isbn": "9781573441490",
@@ -1513,12 +1918,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Women Without Men",
+"author": "Shahrnush Parsipur",
+"isbn": "9781558614529",
+"cover": "atlas/cover-women-without-men.jpg",
+"buy": "https://bookshop.org/a/125864/9781558614529",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "World Film Locations: Tokyo",
 "isbn": "9781841504834",
 "cover": "9781841504834.jpg",
 "buy": "https://bookshop.org/a/125864/9781841504834",
 "page": "book-world-film-locations-tokyo.html",
 "author": "",
+"aff": true
+},
+{
+"title": "The World of Yesterday",
+"author": "Stefan Zweig",
+"isbn": "9780803226616",
+"cover": "atlas/cover-the-world-of-yesterday.jpg",
+"buy": "https://bookshop.org/a/125864/9780803226616",
+"page": "bookstore.html",
 "aff": true
 },
 {
