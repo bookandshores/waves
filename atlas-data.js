@@ -83,8 +83,8 @@ window.bsAtlas = [
       page: "bookstore.html",
       src: "bookstore.html card blurb (\"London to 1980s New York ... Manhattan\")" },
     { title: "Office Politics", author: "Wilfrid Sheed", year: 1966, isbn: "9781961341180", cover: "atlas/cover-office-politics.jpg",
-      setting: "A drab office on the east side of Manhattan: the staff of The Outsider, a small highbrow weekly, 1960s", note: "A McNally Editions reissue of the 1966 novel, and one of the books Jonathan Lethem champions as our Author of the Month for November 2026.",
-      page: "author-of-the-month.html#9781961341180",
+      setting: "A drab office on the east side of Manhattan: the staff of The Outsider, a small highbrow weekly, 1960s", note: "A McNally Editions reissue of the 1966 novel.",
+      page: "bookstore.html",
       src: "author-of-the-month.html (Lethem's Office Politics pick); Electric Literature, \"Wilfrid Sheed's Office Politics Reconsidered\" (the office is \"somewhere on the east side of Manhattan\"); McNally Editions (publisher page: a satire of 1960s intellectual New York, set at the magazine The Outsider)" },
     { title: "Audition", author: "Katie Kitamura", year: 2025, isbn: "9780593852323", cover: "Audition.png",
       setting: "A Manhattan restaurant, where two people meet for lunch, and rehearsals for a premiere", note: "A novel by Katie Kitamura. Riverhead / Penguin Random House. Finalist for the Booker Prize and the Pulitzer Prize.",
@@ -102,8 +102,8 @@ window.bsAtlas = [
       page: "bookstore.html",
       src: "Abrams (publisher page: Us v. Them, the Brooklyn indie-music scene 2004\u20132014); Brooklyn Magazine interview (Mar. 24, 2026); Library Journal review" },
     { title: "Motherless Brooklyn", author: "Jonathan Lethem", year: 1999, isbn: "9780375724831", cover: "atlas/cover-motherless-brooklyn.jpg",
-      setting: "Brooklyn: a Tourettic private eye and the orphans of Frank Minna's agency", note: "Won the 1999 National Book Critics Circle Award for fiction. Jonathan Lethem is our Author of the Month for November 2026.",
-      page: "author-of-the-month.html",
+      setting: "Brooklyn: a Tourettic private eye and the orphans of Frank Minna's agency", note: "Won the 1999 National Book Critics Circle Award for fiction.",
+      page: "bookstore.html",
       src: "author-of-the-month.html (\"a Brooklyn orphan with Tourette's\"); Wikipedia (Motherless Brooklyn): Lionel Essrog and the Minna Men are orphans from Brooklyn; NBCC Award 1999" }
   ]},
   { id: "massachusetts", name: "Coastal Massachusetts, USA", lng: -70.7000, lat: 42.5000, area: true, cc: "US", cont: "North America", reg: ["massachusetts", "cape ann", "new england"], books: [
@@ -263,37 +263,37 @@ window.bsAtlas = [
   { id: "upper-east-side", name: "Upper East Side, Manhattan", lng: -73.9566, lat: 40.7736, area: true, cc: "US", cont: "North America", reg: ["upper east side", "manhattan", "new york", "new york city", "nyc"], books: [
     { title: "Chronic City", author: "Jonathan Lethem", year: 2009, isbn: "9780307277527", cover: "atlas/cover-chronic-city.jpg",
       setting: "The Upper East Side of Manhattan, in a foggy, surreal city with a tiger on the loose", note: "A former child star and a paranoid pop-culture critic wander a strange New York.",
-      page: "author-of-the-month.html",
+      page: "bookstore.html",
       src: "author-of-the-month.html (\"a foggy, surreal Manhattan with a tiger on the loose\"); Wikipedia (Chronic City): Lethem said it is \"set on the Upper East Side of Manhattan\"" }
   ]},
   { id: "boerum-hill", name: "Boerum Hill, Brooklyn", lng: -73.9857, lat: 40.686, area: true, cc: "US", cont: "North America", reg: ["boerum hill", "dean street", "gowanus", "brooklyn", "kings county", "new york", "new york city", "nyc"], books: [
     { title: "The Fortress of Solitude", author: "Jonathan Lethem", year: 2003, isbn: "9780375724886", cover: "atlas/cover-fortress-of-solitude.jpg",
       setting: "Boerum Hill, Brooklyn, in the 1970s: two boys on the same block", note: "Funk, graffiti, superheroes and a friendship that breaks your heart a little.",
-      page: "author-of-the-month.html",
+      page: "bookstore.html",
       src: "author-of-the-month.html (\"the same 1970s Brooklyn block\"); Wikipedia (The Fortress of Solitude; Jonathan Lethem): the two friends grow up on the same block in Boerum Hill" },
     { title: "Brooklyn Crime Novel", author: "Jonathan Lethem", year: 2023, isbn: "9780062938817", cover: "atlas/cover-brooklyn-crime-novel.jpg",
       setting: "Dean Street, Brooklyn, over more than fifty years", note: "One block, fifty years, and the kids who grew up on it. The pin sits in Boerum Hill, where Dean Street runs.",
-      page: "author-of-the-month.html",
+      page: "bookstore.html",
       src: "author-of-the-month.html (\"more than fifty years of one Brooklyn neighborhood\"); HarperCollins page (blurb: \"If Dean Street could talk, Brooklyn Crime Novel would be its voice ... a half-century of Brooklyn's dirt\")" }
   ]},
   { id: "boerum-hill-lethem-essay", name: "Lethem's room, Boerum Hill, Brooklyn", lng: -73.9846, lat: 40.6853, area: false, cc: "US", cont: "North America", reg: ["boerum hill", "brooklyn", "new york", "new york city", "nyc", "lethem"], books: [
     { title: "9 Failures of the Imagination", author: "Jonathan Lethem", year: 2001, cover: "atlas/cover-lethem-9-failures.jpg",
-      setting: "Lethem's own room in Boerum Hill, Brooklyn, in the days after September 11, 2001", note: "A New York Times Magazine essay, Sept. 23, 2001, written from home in Boerum Hill. Jonathan Lethem is our Author of the Month for November 2026.",
-      page: "author-of-the-month.html",
+      setting: "Lethem's own room in Boerum Hill, Brooklyn, in the days after September 11, 2001", note: "A New York Times Magazine essay, Sept. 23, 2001, written from home in Boerum Hill.",
+      page: "bookstore.html",
       srcUrl: "https://www.nytimes.com/2001/09/23/magazine/9-failures-of-the-imagination.html",
       src: "The New York Times Magazine, \"9 Failures of the Imagination\" by Jonathan Lethem, Sept. 23, 2001 (opens: \"It began for me here, in the same room where I sit now, in Boerum Hill\")" }
   ]},
   { id: "bay-area-lethem-tension", name: "San Francisco Bay Area, California", lng: -122.33, lat: 37.82, area: true, cc: "US", cont: "North America", reg: ["bay area", "san francisco bay area", "oakland", "berkeley", "san francisco", "california", "lethem"], books: [
     { title: "A Different Kind of Tension", author: "Jonathan Lethem", year: 2025, isbn: "9780063388864", cover: "atlas/cover-different-kind-of-tension.jpg",
-      setting: "The Bay Area, in the new story \"The Red Sun School of Thoughts\"", note: "New and selected stories from more than three decades, led by a never-before-published story set in the Bay Area. Paperback from Ecco, Sept. 1, 2026. Jonathan Lethem is our Author of the Month for November 2026.",
-      page: "author-of-the-month.html",
+      setting: "The Bay Area, in the new story \"The Red Sun School of Thoughts\"", note: "New and selected stories from more than three decades, led by a never-before-published story set in the Bay Area. Paperback from Ecco, Sept. 1, 2026.",
+      page: "bookstore.html",
       srcUrl: "https://penguinbookshop.com/book/9780063388864",
       src: "Alta, quoted on the Penguin Bookshop page (\"a brand-new Bay Area\u2013set story, 'The Red Sun School of Thoughts'\"); HarperCollins page (paperback on sale Sept. 1, 2026), https://www.harpercollins.com/products/a-different-kind-of-tension-jonathan-lethem" }
   ]},
   { id: "oakland", name: "Oakland, California", lng: -122.2712, lat: 37.8044, area: true, cc: "US", cont: "North America", reg: ["oakland", "san francisco", "bay area", "alameda county", "california"], books: [
     { title: "Gun, with Occasional Music", author: "Jonathan Lethem", year: 1994, isbn: "9780156028974", cover: "atlas/cover-gun-occasional-music.jpg",
       setting: "A near-future version of Oakland and San Francisco", note: "Noir, but weirder: a private eye, a rabbit in his waiting room and a kangaroo on his tail.",
-      page: "author-of-the-month.html",
+      page: "bookstore.html",
       src: "author-of-the-month.html (\"a private eye in near-future Oakland\"); Wikipedia (Gun, with Occasional Music): a futuristic San Francisco and Oakland" }
   ]},
   { id: "ithaca", name: "Ithaca, New York", lng: -76.4966, lat: 42.444, area: false, cc: "US", cont: "North America", reg: ["ithaca", "tompkins county", "finger lakes", "new york", "upstate new york"], books: [
@@ -1465,7 +1465,7 @@ window.bsRoutes = [
   /* Weekly Reads route: only books that were Book & Shores Weekly Reads picks (index.html history) AND already have a sourced pin above.
      Every book at each stop is a Weekly Reads pick. Picks with no single stated setting stay off the map. */
   { id: "weekly-reads", name: "Weekly Reads", eyebrow: "A reading route · Weekly Reads, Nov 8", isNew: false, order: "west to east", color: "#1f4e79",
-    note: "The Nov 8 Weekly Reads picks with a sourced setting, plus two stops from our Author of the Month Jonathan Lethem, his latest book and his Times essay from Boerum Hill, standing in for The Last Leaf, which doesn't center on one place. The Night Before is pinned at 64 East Seventh Street, the building one of its essays is about. Each popup cites its source.",
+    note: "The Nov 8 Weekly Reads picks with a sourced setting, plus two Jonathan Lethem stops, his latest book and his Times essay from Boerum Hill, standing in for The Last Leaf, which doesn't center on one place. The Night Before is pinned at 64 East Seventh Street, the building one of its essays is about. Each popup cites its source.",
     blurb: "Six stops. The Nov 8 Weekly Reads picks and Jonathan Lethem, from the Bay Area to Paris.",
     stops: ["bay-area-lethem-tension", "ucla-westwood", "east-seventh-street", "boerum-hill-lethem-essay", "north-atlantic", "paris-image-of-her"] },
   /* B&S: Seoul to Tokyo route, Weekly Reads Nov 15 (local draft for AE packet; not live).
