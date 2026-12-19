@@ -412,7 +412,7 @@
             </a>
         </div>
         <section id="reads" class="section">
-            <!-- B&S: Weekly Reads, Dec 13, 2026: Tokyo by Ear (five books, AE's illustration). Same poster layout as No. 6 (Nov 21, 2026), poster layout per AE's reference (Nov 21, 9:26 AM): title + mono subtitle + rule; art left with black drop shadow, covers 2 x 3 right; closing line + rule. Titles go to the buy link; covers and tags go to each dedicated page. -->
+            <!-- B&S: Weekly Reads, Dec 19, 2026: Exiled Authors: No Return Address (five books from the Atlas route, AE's black-robe jumbo airliner illustration). Previous edition: Dec 13, 2026, Tokyo by Ear. Same poster layout as No. 6 (Nov 21, 2026), poster layout per AE's reference (Nov 21, 9:26 AM): title + mono subtitle + rule; art left with black drop shadow, covers 2 x 3 right; closing line + rule. Titles go to the buy link; covers and tags go to each dedicated page. -->
             <style>
             .wrp { max-width: 1060px; margin: 0 auto; color: var(--black); text-align: left; }
             .wrp-sub { font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: clamp(.9rem, 2.6vw, 1.15rem); text-align: center; margin: .5rem 0 0; }
@@ -423,6 +423,10 @@
             /* B&S: Tokyo by Ear (Dec 13) issue only: design title under the illustration */
             .wrp-ear-title { display: flex; justify-content: center; align-items: baseline; gap: .28em; margin: 1.9rem 10px 0 0; color: var(--black); text-decoration: none; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(3rem, 7.2vw, 5.2rem); line-height: 1; letter-spacing: .03em; white-space: nowrap; transition: opacity .15s; }
             .wrp-ear-title .wrp-ear-by { font-family: 'IBM Plex Mono', monospace; font-weight: 400; font-style: italic; font-size: .42em; letter-spacing: 0; }
+            /* B&S: Exiled Authors (Dec 19) issue: same one-line black title style, sized to fit the longer title */
+            .wrp-exiled-title { font-size: clamp(1.35rem, 3.3vw, 1.9rem); text-transform: uppercase; }
+            @media (min-width: 761px) { .wrp-exiled-title { font-size: clamp(1.1rem, 2.3vw, 1.7rem); } }
+            @media (max-width: 480px) { .wrp-exiled-title { font-size: 4.6vw; } }
             .wrp-ear-title:hover, .wrp-ear-title:focus-visible { opacity: .72; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .1em; }
             .wrp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 1.4rem; }
             .wrp-book { min-width: 0; }
@@ -449,47 +453,47 @@
             </style>
             <div class="wrp">
                 <h2 class="bs-title">Weekly Reads</h2>
-                <p class="wrp-sub">New this week at bookandshores.com. Tokyo by Ear: jazz kissa and film.</p>
+                <p class="wrp-sub">New this week at bookandshores.com. Exiled Authors: No Return Address.</p>
                 <hr class="wrp-rule" aria-hidden="true">
                 <div class="wrp-layout">
                     <figure class="wrp-art">
-                        <img src="weekly-reads-tokyo-by-ear-illustration.jpg?v=2" width="886" height="1161" loading="lazy" alt="Book &amp; Shores illustration: a pin-up woman in a pink floral robe holds a read me. mug beside a record turntable, with Tokyo Tower and a Tokyo street behind her, signed AE">
-                        <a class="wrp-ear-title" href="atlas.html#tokyo-by-ear" aria-label="Take the Tokyo by Ear route on the B&amp;S Literary Atlas"><span>TOKYO</span> <span class="wrp-ear-by">by</span> <span>EAR</span></a>
+                        <img src="exiled-authors-now-featuring-illustration.jpg" width="864" height="1152" loading="lazy" alt="Book &amp; Shores illustration: a blonde woman on the beach in a black satin lace robe and vintage French black sunglasses holding a read me. mug, with a jumbo airliner climbing over the ocean pier behind her">
+                        <a class="wrp-ear-title wrp-exiled-title" href="atlas.html#exiled-authors" aria-label="Take the Exiled Authors: No Return Address route on the B&amp;S Literary Atlas"><span>EXILED AUTHORS:</span> <span>NO RETURN ADDRESS</span></a>
                     </figure>
                     <div class="wrp-grid" id="weekly-grid">
                     <div class="wrp-book">
-                        <a class="wrp-cov" href="book-tokyo-jazz-joints.html" aria-label="Tokyo Jazz Joints by Philip Arneill with James Catchpole, details"><img src="9783969001202.jpg" loading="lazy" alt="Cover of Tokyo Jazz Joints by Philip Arneill with James Catchpole"></a>
-                        <a class="wrp-t" href="https://bookshop.org/a/125864/9783969001202" target="_blank" rel="noopener sponsored">Tokyo Jazz Joints</a>
-                        <span class="wrp-a">Philip Arneill with James Catchpole</span>
-                        <a class="wrp-d" href="book-tokyo-jazz-joints.html">Out now</a>
+                        <a class="wrp-cov" href="atlas-exile-05-paris.html" aria-label="The Hotel Years by Joseph Roth, details"><img src="atlas/cover-the-hotel-years.jpg" loading="lazy" alt="Cover of The Hotel Years by Joseph Roth"></a>
+                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780811224871" target="_blank" rel="noopener sponsored">The Hotel Years</a>
+                        <span class="wrp-a">Joseph Roth</span>
+                        <a class="wrp-d" href="atlas-exile-05-paris.html">Stop 5 · Paris</a>
                     </div>
                     <div class="wrp-book">
-                        <a class="wrp-cov" href="book-south-of-the-border-west-of-the-sun.html" aria-label="South of the Border, West of the Sun by Haruki Murakami, tr. Philip Gabriel, details"><img src="9780679767398.jpg" loading="lazy" alt="Cover of South of the Border, West of the Sun by Haruki Murakami, tr. Philip Gabriel"></a>
-                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780679767398" target="_blank" rel="noopener sponsored">South of the Border, West of the Sun</a>
-                        <span class="wrp-a">Haruki Murakami, tr. Philip Gabriel</span>
-                        <a class="wrp-d" href="book-south-of-the-border-west-of-the-sun.html">Out now</a>
+                        <a class="wrp-cov" href="atlas-exile-04-petropolis.html" aria-label="The World of Yesterday by Stefan Zweig, details"><img src="atlas/cover-the-world-of-yesterday.jpg" loading="lazy" alt="Cover of The World of Yesterday by Stefan Zweig"></a>
+                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780803226616" target="_blank" rel="noopener sponsored">The World of Yesterday</a>
+                        <span class="wrp-a">Stefan Zweig</span>
+                        <a class="wrp-d" href="atlas-exile-04-petropolis.html">Stop 4 · Petrópolis</a>
                     </div>
                     <div class="wrp-book">
-                        <a class="wrp-cov" href="book-free-jazz-in-japan.html" aria-label="Free Jazz in Japan by Teruto Soejima, tr. Kato David Hopkins, details"><img src="9784990863654.jpg" loading="lazy" alt="Cover of Free Jazz in Japan by Teruto Soejima, tr. Kato David Hopkins"></a>
-                        <a class="wrp-t" href="https://bookshop.org/a/125864/9784990863654" target="_blank" rel="noopener sponsored">Free Jazz in Japan</a>
-                        <span class="wrp-a">Teruto Soejima, tr. Kato David Hopkins</span>
-                        <a class="wrp-d" href="book-free-jazz-in-japan.html">Out now</a>
+                        <a class="wrp-cov" href="atlas-exile-08-portbou.html" aria-label="Berlin Childhood around 1900 by Walter Benjamin, details"><img src="atlas/cover-berlin-childhood-around-1900.jpg" loading="lazy" alt="Cover of Berlin Childhood around 1900 by Walter Benjamin"></a>
+                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780674022225" target="_blank" rel="noopener sponsored">Berlin Childhood around 1900</a>
+                        <span class="wrp-a">Walter Benjamin</span>
+                        <a class="wrp-d" href="atlas-exile-08-portbou.html">Stop 8 · Portbou</a>
                     </div>
                     <div class="wrp-book">
-                        <a class="wrp-cov" href="book-world-film-locations-tokyo.html" aria-label="World Film Locations: Tokyo by Chris MaGee, ed., details"><img src="9781841504834.jpg" loading="lazy" alt="Cover of World Film Locations: Tokyo by Chris MaGee, ed."></a>
-                        <a class="wrp-t" href="https://bookshop.org/a/125864/9781841504834" target="_blank" rel="noopener sponsored">World Film Locations: Tokyo</a>
-                        <span class="wrp-a">Chris MaGee, ed.</span>
-                        <a class="wrp-d" href="book-world-film-locations-tokyo.html">Out now</a>
+                        <a class="wrp-cov" href="atlas-exile-15-mexico-city.html" aria-label="The Savage Detectives by Roberto Bolaño, details"><img src="atlas/cover-the-savage-detectives.jpg" loading="lazy" alt="Cover of The Savage Detectives by Roberto Bolaño"></a>
+                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780312427481" target="_blank" rel="noopener sponsored">The Savage Detectives</a>
+                        <span class="wrp-a">Roberto Bolaño</span>
+                        <a class="wrp-d" href="atlas-exile-15-mexico-city.html">Stop 15 · Mexico City</a>
                     </div>
                     <div class="wrp-book">
-                        <a class="wrp-cov" href="book-after-dark.html" aria-label="After Dark by Haruki Murakami, tr. Jay Rubin, details"><img src="9780307278739.jpg" loading="lazy" alt="Cover of After Dark by Haruki Murakami, tr. Jay Rubin"></a>
-                        <a class="wrp-t" href="https://bookshop.org/a/125864/9780307278739" target="_blank" rel="noopener sponsored">After Dark</a>
-                        <span class="wrp-a">Haruki Murakami, tr. Jay Rubin</span>
-                        <a class="wrp-d" href="book-after-dark.html">Out now</a>
+                        <a class="wrp-cov" href="atlas-exile-23-chicago.html" aria-label="The Lazarus Project by Aleksandar Hemon, details"><img src="atlas/cover-the-lazarus-project.jpg" loading="lazy" alt="Cover of The Lazarus Project by Aleksandar Hemon"></a>
+                        <a class="wrp-t" href="https://bookshop.org/a/125864/9781594483752" target="_blank" rel="noopener sponsored">The Lazarus Project</a>
+                        <span class="wrp-a">Aleksandar Hemon</span>
+                        <a class="wrp-d" href="atlas-exile-23-chicago.html">Stop 23 · Chicago</a>
                     </div>
                     </div>
                 </div>
-                <p class="wrp-close">Five picks for your shelf, each with a link to find your copy. Then take the <a href="atlas.html#tokyo-by-ear">Tokyo by Ear route</a> on the B&amp;S Literary Atlas: a night walk through the listening rooms. Go There. Read It.</p>
+                <p class="wrp-close">Five picks from the <a href="exiled-authors.html">Exiled Authors: No Return Address</a> route, each with a link to find your copy. Then take the <a href="atlas.html#exiled-authors">Exiled Authors route</a> on the B&amp;S Literary Atlas: forty-seven stops by writers who wrote away from home. Go There. Read It.</p>
                 <hr class="wrp-rule" aria-hidden="true">
                 <div class="wrp-foot">
                     <p class="wr-past"><a href="weekly-reads.html">Past Weekly Reads, by date →</a></p>
