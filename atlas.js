@@ -213,6 +213,59 @@
         if (!silent) {
             try { history.replaceState(null, "", on ? "#" + ROUTE.id : location.pathname + location.search); } catch (e) { /* file:// etc. */ }
         }
+        updateSpotlight();
+    }
+    // B&S Dec 19: the Atlas spotlight ("Now featuring") shows the opened route's own graphic.
+    // Default landing (no route open) and routes without their own graphic keep Exiled Authors: No Return Address.
+    var SPOTLIGHT_DEFAULT = { img: "exiled-authors-now-featuring-illustration.jpg", w: 864, h: 1152,
+        alt: "Book & Shores illustration: a blonde woman on the beach in a black satin lace robe and vintage French black sunglasses holding a read me. mug, with a jumbo airliner climbing over the ocean pier behind her",
+        title: "Exiled Authors: No Return Address",
+        p1: "Forty-seven stops, each with its own book, by writers who wrote away from home. From Paris hotel rooms to Petr\u00f3polis, Berlin and Mexico City.",
+        p2: "The exile route is already on the map. Go There. Read It.",
+        links: [["#exiled-authors", "Exiled Authors route"], ["bookstore.html#exiled-writers", "Exiled Writers shelf"]] };
+    var SPOTLIGHTS = {
+        "exiled-authors": SPOTLIGHT_DEFAULT,
+        "tokyo-by-ear": { img: "weekly-reads-tokyo-by-ear-illustration.jpg?v=2", w: 886, h: 1161,
+            alt: "Book & Shores illustration: a pin-up woman in a pink floral robe holds a read me. mug beside a record turntable, with Tokyo Tower and a Tokyo street behind her, signed AE",
+            title: "Tokyo by Ear",
+            p1: "Jazz kissa, Murakami and Tokyo on film. Tokyo's listening rooms, where you hush and let the records play. Weekly Reads, Dec 13, five picks.",
+            p2: "Tokyo is already on the map. Go There. Read It.",
+            links: [["weekly-reads.html#wr-2026-12-13", "Weekly Reads"], ["#tokyo-by-ear", "Tokyo by Ear route"]] },
+        "six-strange-ones": { img: "weekly-reads-japanese-lit-illustration.jpg?v=2", w: 750, h: 1215,
+            alt: "Book & Shores illustration: a pin-up woman in red samurai armor and goggles sips from a read me. mug on the beach, a surfer and a UFO over the pier behind her, signed AE",
+            title: "Six Strange Ones: Japanese Literature",
+            p1: "Ghost stories, curses, death games, an ominous old map and a museum of stolen things. Weekly Reads No. 6, six strange ones picked from the shelf.",
+            p2: "Tokyo is already on the map. Go There. Read It.",
+            links: [["weekly-reads.html#wr-2026-11-21", "Weekly Reads No. 6"], ["bookstore.html#japanese-lit", "Japanese Lit in the Bookstore"], ["#six-strange-ones", "Six Strange Ones route"]] },
+        "seoul-tokyo": { img: "weekly-reads-boys-illustration.jpg", w: 1147, h: 1517,
+            alt: "Book & Shores illustration: two men in a street kiss, one in a white tank top holding a read me. mug, the other in a black leather jacket, with a green awning behind them",
+            title: "Seoul to Tokyo",
+            p1: "Weekly Reads, Nov 15. Seoul, Tokyo and the Pacific, linked into one reading route.",
+            p2: "Seoul and Tokyo are already on the map. Go There. Read It.",
+            links: [["weekly-reads.html#wr-2026-11-15", "Weekly Reads"], ["#seoul-tokyo", "Seoul to Tokyo route"]] },
+        "weekly-reads": { img: "weekly-reads-desert-illustration.jpg", w: 705, h: 1100,
+            alt: "Book & Shores illustration: by a black vintage car on a desert road, a man in a black robe raises a read me. mug while kissing a man in a Viking helmet who reads a Weekly Reads Route B&S map",
+            title: "Weekly Reads",
+            p1: "The Weekly Reads route, west to east, from the Bay Area to Paris.",
+            p2: "Every stop is already on the map. Go There. Read It.",
+            links: [["weekly-reads.html#wr-2026-11-08", "Weekly Reads, Nov 8"], ["#weekly-reads", "Weekly Reads route"]] }
+    };
+    function updateSpotlight() {
+        var card = document.querySelector(".jl-feature .jl-card"); if (!card) { return; }
+        var s = (routeOn && ROUTE && SPOTLIGHTS[ROUTE.id]) || SPOTLIGHT_DEFAULT;
+        if (card.getAttribute("data-spotlight") === s.img) { return; }
+        card.setAttribute("data-spotlight", s.img);
+        var img = card.querySelector("img");
+        if (img) { img.src = s.img; img.width = s.w; img.height = s.h; img.alt = s.alt; }
+        var h2 = document.getElementById("jl-title"); if (h2) { h2.textContent = s.title; }
+        var ps = card.querySelectorAll("div > p:not(.eyebrow)");
+        if (ps[0]) { ps[0].textContent = s.p1; }
+        if (ps[1]) { ps[1].textContent = s.p2; }
+        var links = card.querySelector(".jl-links");
+        if (links) {
+            links.textContent = "";
+            s.links.forEach(function (l) { var a = el("a", null, l[1]); a.href = l[0]; links.appendChild(a); });
+        }
     }
     function zoomToRoute() {
         if (!map || !routeStops.length) { return; }
