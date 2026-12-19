@@ -566,12 +566,8 @@
         /* B&S: one title style shared by Dates to Remember, Weekly Reads and the Atlas (AE, Nov 21). */
         h2.bs-title, .dtr h2 { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(2.4rem, 8vw, 4.5rem); line-height: 0.95; letter-spacing: -0.02em; margin: 0.3rem 0; text-transform: uppercase; text-align: center; }
         .dtr-k, .ast-k { text-align: center; }
-        .dtr-sub { font-weight: 600; border-bottom: 3px solid var(--black); padding-bottom: 1rem; margin: 0; }
-        .dtr-dates { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
-        .dtr-d { flex: 1 1 260px; background: var(--black); color: var(--yellow); border-radius: 10px; padding: 1rem 1.2rem; text-decoration: none; }
-        .dtr-d .n { display: block; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1; }
-        .dtr-d .w { display: block; font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1.25rem; color: #fff; margin: 0.3rem 0 0.15rem; }
-        .dtr-d .x { display: block; font-size: 0.85rem; color: #fff; }
+        .dtr-sub { font-weight: 600; border-bottom: 3px solid var(--black); padding-bottom: 1rem; margin: 0 0 1.5rem; }
+        .dtr-sub a { color: var(--black); text-decoration: underline; text-underline-offset: 3px; }
         .dtr-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.4rem 0.9rem; }
         .dtr-book { display: block; color: var(--black); text-decoration: none; }
         .dtr-book img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border: 3px solid var(--black); border-radius: 4px; display: block; transition: transform .15s; }
@@ -599,12 +595,8 @@
         </style>
         <section class="dtr" id="dates-to-remember" aria-labelledby="dtr-title">
             <div class="dtr-k">Prize season</div>
-            <h2 id="dtr-title" class="bs-title">Dates to Remember</h2>
-            <p class="dtr-sub">The 2026 National Book Award winners (Nov 18, New York) and the Booker Prize winner (Nov 9, London)</p>
-            <div class="dtr-dates">
-                <a class="dtr-d" href="atlas.html#national-book-awards-2026"><span class="n">WED NOV 18</span><span class="w">National Book Awards</span><span class="x">Winners announced</span></a>
-                <a class="dtr-d" href="booker-2026-shortlist.html"><span class="n">MON NOV 9</span><span class="w">Booker Prize</span><span class="x">Winner announced in London</span></a>
-            </div>
+            <h2 id="dtr-title" class="bs-title">2026 Prize Winners</h2>
+            <p class="dtr-sub">The 2026 <a href="atlas.html#national-book-awards-2026">National Book Awards</a> and <a href="atlas.html#booker-prize-2026">Booker Prize</a> winners, on the Atlas</p>
             <div class="dtr-win">
                     <a class="dtr-book is-winner" href="book-paradiso-17.html"><img src="nba26-paradiso-17.jpg" alt="Cover of Paradiso 17 by Hannah Lillith Assadi, Fiction winner" loading="lazy"><span class="dtr-t">Paradiso 17</span><span class="dtr-a">Hannah Lillith Assadi</span><span class="dtr-c">Fiction</span><span class="dtr-w">Winner</span></a>
                     <a class="dtr-book is-winner" href="book-huna.html"><img src="nba26-huna.jpg" alt="Cover of Huna by Abdelrahman ElGendy, Nonfiction winner" loading="lazy"><span class="dtr-t">Huna</span><span class="dtr-a">Abdelrahman ElGendy</span><span class="dtr-c">Nonfiction</span><span class="dtr-w">Winner</span></a>
