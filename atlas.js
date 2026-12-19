@@ -248,15 +248,55 @@
             title: "Weekly Reads",
             p1: "The Weekly Reads route, west to east, from the Bay Area to Paris.",
             p2: "Every stop is already on the map. Go There. Read It.",
-            links: [["weekly-reads.html#wr-2026-11-08", "Weekly Reads, Nov 8"], ["#weekly-reads", "Weekly Reads route"]] }
+            links: [["weekly-reads.html#wr-2026-11-08", "Weekly Reads, Nov 8"], ["#weekly-reads", "Weekly Reads route"]] },
+        "booker-prize-2026": { img: null, covers: true,
+            title: "Booker Prize 2026",
+            p1: "The 2026 Booker Prize winner and shortlist, pinned on the map.",
+            p2: "Follow the Booker Prize route across the map. Go There. Read It.",
+            links: [["#booker-prize-2026", "Booker Prize 2026 route"], ["index.html#dates-to-remember", "2026 Prize Winners"]] },
+        "national-book-awards-2026": { img: null, covers: true,
+            title: "National Book Awards 2026",
+            p1: "The 2026 National Book Award winners and finalists, pinned on the map.",
+            p2: "Follow the National Book Awards route across the map. Go There. Read It.",
+            links: [["#national-book-awards-2026", "National Book Awards 2026 route"], ["index.html#dates-to-remember", "2026 Prize Winners"]] }
     };
     function updateSpotlight() {
         var card = document.querySelector(".jl-feature .jl-card"); if (!card) { return; }
-        var s = (routeOn && ROUTE && SPOTLIGHTS[ROUTE.id]) || SPOTLIGHT_DEFAULT;
-        if (card.getAttribute("data-spotlight") === s.img) { return; }
-        card.setAttribute("data-spotlight", s.img);
+        var key = (routeOn && ROUTE && SPOTLIGHTS[ROUTE.id]) ? ROUTE.id : "exiled-authors";
+        var s = SPOTLIGHTS[key] || SPOTLIGHT_DEFAULT;
+        if (card.getAttribute("data-spotlight") === key) { return; }
+        card.setAttribute("data-spotlight", key);
         var img = card.querySelector("img");
-        if (img) { img.src = s.img; img.width = s.w; img.height = s.h; img.alt = s.alt; }
+        var grid = card.querySelector(".jl-covers-grid");
+        if (s.img) {
+            if (grid) { grid.style.display = "none"; }
+            if (img) { img.style.display = ""; img.src = s.img; img.width = s.w; img.height = s.h; img.alt = s.alt; }
+        } else if (s.covers) {
+            if (img) { img.style.display = "none"; }
+            if (!grid) {
+                grid = el("div", "jl-covers-grid");
+                grid.style.cssText = "display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-self:center;width:100%;max-width:260px;";
+                card.insertBefore(grid, card.firstChild);
+            }
+            grid.textContent = "";
+            grid.style.display = "grid";
+            var seen = {}, list = [];
+            routeStops.forEach(function (id) {
+                var pl = place(id);
+                if (!pl) { return; }
+                pl.books.forEach(function (b) {
+                    if (b.cover && !seen[b.title] && list.length < 6) { seen[b.title] = 1; list.push(b); }
+                });
+            });
+            list.forEach(function (b) {
+                var im = el("img"); im.src = b.cover; im.alt = "Cover of " + b.title + " by " + b.author; im.loading = "lazy";
+                im.style.cssText = "width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18);display:block;";
+                if (b.page) {
+                    var a = el("a"); a.href = b.page; a.setAttribute("aria-label", b.title + " by " + b.author);
+                    a.appendChild(im); grid.appendChild(a);
+                } else { grid.appendChild(im); }
+            });
+        }
         var h2 = document.getElementById("jl-title"); if (h2) { h2.textContent = s.title; }
         var ps = card.querySelectorAll("div > p:not(.eyebrow)");
         if (ps[0]) { ps[0].textContent = s.p1; }
