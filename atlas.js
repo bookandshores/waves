@@ -248,7 +248,7 @@
             title: "Weekly Reads",
             p1: "The Weekly Reads route, west to east, from the Bay Area to Paris.",
             p2: "Every stop is already on the map. Go There. Read It.",
-            links: [["weekly-reads.html#wr-2026-11-08", "Weekly Reads, Nov 8"], ["#weekly-reads", "Weekly Reads route"]] },
+            links: [["weekly-reads.html", "Archive of Our Weekly Reads"], ["#weekly-reads", "Weekly Reads route"]] },
         "booker-prize-2026": { img: null, covers: true,
             title: "Booker Prize 2026",
             p1: "The 2026 Booker Prize winner and shortlist, pinned on the map.",
