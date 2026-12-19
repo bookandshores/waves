@@ -248,7 +248,7 @@
             title: "Weekly Reads",
             p1: "The Weekly Reads route, west to east, from the Bay Area to Paris.",
             p2: "Every stop is already on the map. Go There. Read It.",
-            links: [["weekly-reads.html#wr-2026-11-08", "Weekly Reads, Nov 8"], ["#weekly-reads", "Weekly Reads route"]] },
+            links: [["weekly-reads.html", "Archive of Our Weekly Reads"], ["#weekly-reads", "Weekly Reads route"]] },
         "booker-prize-2026": { img: null, covers: true,
             title: "Booker Prize 2026",
             p1: "The 2026 Booker Prize winner and shortlist, pinned on the map.",
@@ -266,7 +266,7 @@
         var s = SPOTLIGHTS[key] || SPOTLIGHT_DEFAULT;
         if (card.getAttribute("data-spotlight") === key) { return; }
         card.setAttribute("data-spotlight", key);
-        var img = card.querySelector("img");
+        var img = card.querySelector(":scope > img");
         var grid = card.querySelector(".jl-covers-grid");
         if (s.img) {
             if (grid) { grid.style.display = "none"; }
@@ -276,7 +276,7 @@
             if (!grid) {
                 grid = el("div", "jl-covers-grid");
                 grid.style.cssText = "display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-self:center;width:100%;max-width:260px;";
-                card.insertBefore(grid, card.firstChild);
+                card.insertBefore(grid, img ? img.nextSibling : card.firstChild);
             }
             grid.textContent = "";
             grid.style.display = "grid";
