@@ -676,12 +676,6 @@ window.bsAtlas = [
       srcUrl: "https://facesmag.com/culture-en/tokyo-jazz-joints-by-philip-arneill/",
       src: "FACES magazine on the book, photo caption \"Pithecanthropus Erectus, Ota-ku, Tokyo\"" }
   ]}
-  ,{ id: "japan-caring-for-a-corpse", name: "The Japanese mountains, Japan", heading: "Caring for a Corpse", sub: "The Japanese mountains, Japan", lng: 138.2529, lat: 36.2048, area: true, cc: "JP", cont: "Asia", reg: ["japan", "japanese mountains", "japanese alps", "honshu", "japanese literature"], books: [
-    { title: "Caring for a Corpse", author: "Harumi Miura, tr. Tristan Hill", isbn: "9798855427875", cover: "9798855427875.jpg", page: "book-caring-for-a-corpse.html",
-      setting: "A sprawling, ominous mansion \"deep in the Japanese mountains\"", note: "Weekly Reads No. 6, Nov 21. Avocado House (Yen Press). The publisher doesn't name the mountains, so the dashed ring marks Japan, not one place.",
-      srcUrl: "https://avocadohouse.com/books/9798855427875-caring-for-a-corpse",
-      src: "Avocado House book page (\"Deep in the Japanese mountains, Akane Kuriya begins a new job as a live-in caregiver. She moves into a sprawling, ominous mansion\")" }
-  ]}
   /* B&S: past Weekly Reads pinned Nov 24, 2026 (AE: "Every Weekly Read in the past should be on our Atlas"). Only books with a real, named setting from a citable source. */
   ,{ id: "guyenne-creation-lake", name: "The Guyenne, southwestern France", heading: "Creation Lake", sub: "The Guyenne, southwestern France", lng: 0.62, lat: 44.6, area: true, cc: "FR", cont: "Europe", reg: ["guyenne", "aquitaine", "southwestern france", "south-west france", "france"], books: [
     { title: "Creation Lake", author: "Rachel Kushner", isbn: "9781982116538", cover: "9781982116538.jpg", page: "book-creation-lake.html",
@@ -1455,6 +1449,38 @@ window.bsAtlas = [
       src: "Exiled Authors: No Return Address, Book & Shores (stop 47): Cuban poet and independence leader during his long New York exile." }
   ]}
 
+  /* B&S: Six Strange Ones route stops (Dec 19, 2026). Caring for a Corpse was removed at AE's request (Dec 10).
+     Each of these books names no real place, so each stop is pinned at its press, on its own pin so the route shows only these books. */
+  ,{ id: "sso-platonic-love", name: "New York, New York", heading: "Published in New York", sub: "New Directions", cardBy: "New Directions", published: true, lng: -73.962, lat: 40.748, area: true, cc: "US", cont: "North America", reg: ["new york", "new york city", "nyc", "manhattan", "new directions"],
+    desc: "Platonic Love by Mieko Kanai, tr. Polly Barton, stop 1 on the Six Strange Ones route, pinned at New Directions in New York. The short stories name no single place, so the pin marks the press.", books: [
+    { title: "Platonic Love", author: "Mieko Kanai, tr. Polly Barton", year: 2027, isbn: "9780811239424", cover: "9780811239424.jpg",
+      setting: "Published in New York by New Directions", note: "Short stories first published in Japan in the 1970s, with no single named place, so the pin marks the press. In the Japanese Lit collection.",
+      page: "book-platonic-love.html",
+      srcUrl: "https://www.ndbooks.com/about/contact/",
+      src: "book-platonic-love.html (New Directions, April 2027; short stories, no single place); New Directions contact page, 80 Eighth Avenue, New York, NY 10011, https://www.ndbooks.com/about/contact/" }
+  ]}
+  ,{ id: "sso-cursed-thing", name: "London, England", heading: "Published in London", sub: "Octopus Publishing Group", cardBy: "Octopus Publishing Group", published: true, lng: -0.088, lat: 51.503, area: true, cc: "GB", cont: "Europe", reg: ["london", "england", "uk", "octopus"],
+    desc: "Cursed Thing by Nashi, tr. Jim Rion, stop 3 on the Six Strange Ones route, pinned at Octopus in London. Octopus does not name the city in the story, so the pin marks the press.", books: [
+    { title: "Cursed Thing", author: "Nashi, tr. Jim Rion", year: 2027, isbn: "9781846019180", cover: "9781846019180.jpg",
+      setting: "Published in London by Octopus Publishing Group", note: "Octopus describes images of a young woman's face across the city and does not name the city, so the pin marks the press. In the Japanese Lit collection.",
+      page: "book-cursed-thing.html",
+      srcUrl: "https://www.hachette.co.uk/titles/nashi/cursed-thing/9781846019180/",
+      src: "Hachette UK / Octopus book listing (Cursed Thing, 9781846019180); book-cursed-thing.html (Octopus does not name the city); Octopus contact page, Carmelite House, 50 Victoria Embankment, London EC4Y 0DZ, https://www.octopusbooks.co.uk/imprint/octopus/page/contact-octopus/" }
+  ]}
+  ,{ id: "sso-strange-maps", name: "New York, New York", heading: "Published in New York", sub: "HarperVia", cardBy: "HarperVia", published: true, lng: -74.0, lat: 40.77, area: true, cc: "US", cont: "North America", reg: ["new york", "new york city", "nyc", "manhattan", "harpervia"],
+    desc: "Strange Maps by Uketsu, tr. Jim Rion, stop 4 on the Six Strange Ones route, pinned at HarperVia in New York. HarperVia does not name the village or the town, so the pin marks the press.", books: [
+    { title: "Strange Maps", author: "Uketsu, tr. Jim Rion", year: 2027, isbn: "9780063577268", cover: "9780063577268.jpg",
+      setting: "Published in New York by HarperVia", note: "HarperVia names a deserted coastal village and a town and does not name either place, so the pin marks the press. In the Japanese Lit collection.",
+      page: "book-strange-maps.html",
+      src: "book-strange-maps.html (HarperVia, April 2027; does not name the village or the town); HarperCollins Publishers privacy notice, 195 Broadway, New York, NY 10007, https://www.harpercollins.com/pages/privacy-notice" }
+  ]}
+  ,{ id: "sso-museum-of-silence", name: "New York, New York", heading: "Published in New York", sub: "Pantheon", cardBy: "Pantheon", published: true, lng: -73.956, lat: 40.77, area: true, cc: "US", cont: "North America", reg: ["new york", "new york city", "nyc", "manhattan", "pantheon"],
+    desc: "The Museum of Silence by Yoko Ogawa, tr. Stephen Snyder, stop 5 on the Six Strange Ones route, pinned at Pantheon in New York. Pantheon does not name the town, so the pin marks the press.", books: [
+    { title: "The Museum of Silence", author: "Yoko Ogawa, tr. Stephen Snyder", year: 2027, isbn: "9780593702062", cover: "9780593702062.jpg",
+      setting: "Published in New York by Pantheon", note: "Pantheon places the story in a small, nondescript town and does not name the town, so the pin marks the press. In the Japanese Lit collection.",
+      page: "book-the-museum-of-silence.html",
+      src: "book-the-museum-of-silence.html (Pantheon, 8 June 2027; a small, nondescript town, unnamed); Penguin Random House, \"Headquartered in New York City,\" https://www.penguinrandomhouse.com/about-us/our-story/" }
+  ]}
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
@@ -1485,19 +1511,12 @@ window.bsRoutes = [
     /* Route ticket stub (existing Tally forms; stubs are emailed by the B&S stub pipeline). */
     stub: { img: "route-stub-seoul-to-tokyo.jpg", alt: "Seoul to Tokyo route ticket stub: The Pacific, Energy Fields, with A. E. Goodson's illustration of two men kissing, one holding a read me. mug",
       signup: "https://tally.so/r/Z9Ed5o", finish: "https://tally.so/r/gbd5DO", routeLabel: "Weekly Reads" } },
-  /* B&S: Six Strange Ones, Weekly Reads No. 6 (Nov 21): Japanese Literature. AE's go, Nov 23. Only this week's six books.
-     Only Caring for a Corpse has a publisher-stated setting (the Japanese mountains); the other five name no real place and are listed, not pinned. */
-  { id: "six-strange-ones", name: "Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: false, order: "plus five more listed below the map", color: "#0b5d6b",
-    note: "Pins sit only where a publisher names the place. Five of this week's six books name no real place, so they're listed below the map and pinned at their presses. Each popup cites its source.",
-    blurb: "The Nov 21 Weekly Reads picks: Japanese Literature. Only Caring for a Corpse names a real place, the Japanese mountains. The other five are pinned at their presses.",
-    stops: ["japan-caring-for-a-corpse"],
-    alsoOn: [
-      { title: "Platonic Love", author: "Mieko Kanai, tr. Polly Barton", cover: "9780811239424.jpg", url: "book-platonic-love.html", page: "book-platonic-love.html", why: "Short stories; no single place. Pinned at New Directions in New York." },
-      { title: "Six: Paths of Horror", author: "Nashi", cover: "9781427888341.jpg", url: "book-six-paths-of-horror.html", page: "book-six-paths-of-horror.html", why: "Six stories; no single place. Pinned at TOKYOPOP in Marina del Rey." },
-      { title: "Cursed Thing", author: "Nashi, tr. Jim Rion", cover: "9781846019180.jpg", url: "book-cursed-thing.html", page: "book-cursed-thing.html", why: "A city the publisher doesn't name. Pinned at Octopus in London." },
-      { title: "Strange Maps", author: "Uketsu, tr. Jim Rion", cover: "9780063577268.jpg", url: "book-strange-maps.html", page: "book-strange-maps.html", why: "A coastal village the publisher doesn't name. Pinned at HarperVia in New York." },
-      { title: "The Museum of Silence", author: "Yoko Ogawa, tr. Stephen Snyder", cover: "9780593702062.jpg", url: "book-the-museum-of-silence.html", page: "book-the-museum-of-silence.html", why: "A small town the publisher doesn't name. Pinned at Pantheon in New York." }
-    ] },
+  /* B&S: Six Strange Ones, Weekly Reads No. 6 (Nov 21): Japanese Literature. AE's go, Nov 23.
+     Dec 19, 2026: Caring for a Corpse removed (AE asked on Dec 10). The five remaining books name no real place, so each stop is pinned at its press. */
+  { id: "six-strange-ones", name: "Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: false, order: "in Weekly Reads order", color: "#0b5d6b",
+    note: "None of these books names a real place, so each stop is pinned at its press. Each popup cites its source.",
+    blurb: "Five stops. The Nov 21 Weekly Reads picks: Japanese Literature, each pinned at its press.",
+    stops: ["sso-platonic-love", "marina-del-rey-tokyopop", "sso-cursed-thing", "sso-strange-maps", "sso-museum-of-silence"] },
   /* B&S: Tokyo by Ear: Kissa Kissa Route, Weekly Reads Dec 13. A night walk, dusk to dawn. Reuses the existing Tokyo city pin for After Dark; Jazz Kissa is already pinned on the Seoul to Tokyo route. */
   { id: "tokyo-by-ear", name: "Tokyo by Ear: Kissa Kissa Route", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
     note: "Dashed rings mark a ward or neighborhood, not an address. Tokyo Jazz Joints shows up at three stops, one for each ward it names. The last stop is Tokyo's city pin, which also holds A Quiet Place. Each popup cites its source.",
