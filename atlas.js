@@ -266,7 +266,7 @@
         var s = SPOTLIGHTS[key] || SPOTLIGHT_DEFAULT;
         if (card.getAttribute("data-spotlight") === key) { return; }
         card.setAttribute("data-spotlight", key);
-        var img = card.querySelector("img");
+        var img = card.querySelector(":scope > img");
         var grid = card.querySelector(".jl-covers-grid");
         if (s.img) {
             if (grid) { grid.style.display = "none"; }
@@ -276,7 +276,7 @@
             if (!grid) {
                 grid = el("div", "jl-covers-grid");
                 grid.style.cssText = "display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-self:center;width:100%;max-width:260px;";
-                card.insertBefore(grid, card.firstChild);
+                card.insertBefore(grid, img ? img.nextSibling : card.firstChild);
             }
             grid.textContent = "";
             grid.style.display = "grid";
