@@ -1481,6 +1481,187 @@ window.bsAtlas = [
       page: "book-the-museum-of-silence.html",
       src: "book-the-museum-of-silence.html (Pantheon, 8 June 2027; a small, nondescript town, unnamed); Penguin Random House, \"Headquartered in New York City,\" https://www.penguinrandomhouse.com/about-us/our-story/" }
   ]}
+  /* ---- Literary Atlas routes No. 08 to No. 10 (staged) ---- */
+  ,{ id: "r08-01-complex", name: "Delhi, India", lng: 77.209, lat: 28.6139, area: true, cc: "IN", cont: "Asia", reg: ["delhi", " india"], books: [
+    { title: "The Complex", author: "Karan Mahajan", isbn: "9780593832905", cover: "atlas/cover-complex.jpg",
+      setting: "Delhi, India", note: "A sprawling family saga set in Delhi, from the author of The Association of Small Bombs. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher and New York Times 100 Notable Books of 2026 listing" }
+  ]}
+  ,{ id: "r08-02-serpent", name: "Lahore and Punjab, Pakistan", lng: 74.3587, lat: 31.5204, area: true, cc: "PK", cont: "Asia", reg: ["lahore and punjab", " pakistan"], books: [
+    { title: "This Is Where the Serpent Lives", author: "Daniyal Mueenuddin", isbn: "9780525655152", cover: "atlas/cover-serpent.jpg",
+      setting: "Lahore and the Punjab countryside, Pakistan", note: "Linked lives across Lahore and rural Punjab, by the author of In Other Rooms, Other Wonders. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher and New York Times 100 Notable Books of 2026 listing" }
+  ]}
+  ,{ id: "r08-03-traveler", name: "Mainz, Germany", lng: 8.2473, lat: 49.9929, area: false, cc: "DE", cont: "Europe", reg: ["mainz", " germany"], books: [
+    { title: "The Traveler", author: "Andrea Wulf", isbn: "9780593803400", cover: "atlas/cover-traveler.jpg",
+      setting: "Mainz, Germany, birthplace of the naturalist and revolutionary George Forster", note: "Andrea Wulf's biography of George Forster, who sailed with Captain Cook and later joined the Mainz Republic. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description (biography of George Forster, born in Prussia near Danzig, a leader of the Mainz Republic)" }
+  ]}
+  ,{ id: "r08-04-frenchmen", name: "Cambridge, Massachusetts (Harvard)", lng: -71.1167, lat: 42.377, area: false, cc: "US", cont: "North America", reg: ["cambridge", " massachusetts ", "harvard"], books: [
+    { title: "The Frenchmen", author: "Emily Eakin", isbn: "9781594206320", cover: "atlas/cover-frenchmen.jpg",
+      setting: "Cambridge, Massachusetts, where French theory took hold at Harvard and other American universities", note: "How French thinkers from Lévi-Strauss to Derrida reshaped American intellectual life. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description" }
+  ]}
+  ,{ id: "r08-05-kin", name: "Louisiana", lng: -91.9623, lat: 30.9843, area: true, cc: "US", cont: "North America", reg: ["louisiana"], books: [
+    { title: "Kin", author: "Tayari Jones", isbn: "9780525659181", cover: "atlas/cover-kin.jpg",
+      setting: "Louisiana", note: "Tayari Jones's novel of two girlhood friends whose lives diverge across the South. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description" }
+  ]}
+  ,{ id: "r08-06-good-people", name: "Northern Virginia", lng: -77.3, lat: 38.84, area: true, cc: "US", cont: "North America", reg: ["northern virginia"], books: [
+    { title: "Good People", author: "Patmeena Sabit", isbn: "9780593801062", cover: "atlas/cover-good-people.jpg",
+      setting: "Northern Virginia", note: "An Afghan American family in Northern Virginia faces suspicion after a daughter's death. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description" }
+  ]}
+  ,{ id: "r08-07-it-will-come-back-to-you", name: "New York City, New York", lng: -73.9911, lat: 40.7359, area: true, cc: "US", cont: "North America", reg: ["new york city", " new york"], books: [
+    { title: "It Will Come Back to You", author: "Sigrid Nunez", isbn: "9798217179152", cover: "atlas/cover-it-will-come-back-to-you.jpg",
+      setting: "New York City, where many of the stories unfold", note: "The first collected stories from the National Book Award-winning author of The Friend. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description (Riverhead)" }
+  ]}
+  ,{ id: "r08-08-london-falling", name: "London, England", lng: -0.126, lat: 51.509, area: true, cc: "GB", cont: "Europe", reg: ["london", " england"], books: [
+    { title: "London Falling", author: "Patrick Radden Keefe", isbn: "9780385548533", cover: "atlas/cover-london-falling.jpg",
+      setting: "London, England", note: "Patrick Radden Keefe investigates a teenager's death and the gilded London world behind it. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description (Doubleday): \"the glamorous London of posh mansions and private nightclubs\"" }
+  ]}
+  ,{ id: "r08-09-stay-alive-berlin", name: "Berlin, Germany (1939–1945)", lng: 13.3889, lat: 52.517, area: true, cc: "DE", cont: "Europe", reg: ["berlin", " germany ", "1939–1945"], books: [
+    { title: "Stay Alive: Berlin, 1939–1945", author: "Ian Buruma", isbn: "9780593654347", cover: "atlas/cover-stay-alive-berlin.jpg",
+      setting: "Berlin, Germany, 1939 to 1945", note: "Everyday life in wartime Berlin, told through diaries, letters and memoirs, including those of Buruma's own father. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description" }
+  ]}
+  ,{ id: "r08-10-effingers", name: "Berlin, Germany", lng: 13.4244, lat: 52.5065, area: true, cc: "DE", cont: "Europe", reg: ["berlin", " germany"], books: [
+    { title: "Effingers", author: "Gabriele Tergit", isbn: "9781681379791", cover: "atlas/cover-effingers.jpg",
+      setting: "Berlin, Germany, home of the Effinger and Oppner families", note: "Tergit's rediscovered 1951 saga of two German-Jewish families across three generations. One of the New York Times 100 Notable Books of 2026.",
+      page: "bookstore.html",
+      src: "Publisher description (NYRB Classics)" }
+  ]}
+  ,{ id: "r09-01-palaver", name: "Shinjuku, Tokyo, Japan", lng: 139.7034, lat: 35.6938, area: true, cc: "JP", cont: "Asia", reg: ["shinjuku", " tokyo", " japan"], books: [
+    { title: "Palaver", author: "Bryan Washington", isbn: "9780374609078", cover: "atlas/cover-palaver.jpg",
+      setting: "Tokyo, Japan, where a son lives and his mother comes to visit", note: "A son in Tokyo and the mother who flies in to see him, in a novel of estrangement and repair. Winner of the 2026 Los Angeles Times Book Prize for Fiction.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (Fiction winner)" }
+  ]}
+  ,{ id: "r09-02-playworld", name: "Upper West Side, Manhattan, New York", lng: -73.981, lat: 40.774, area: true, cc: "US", cont: "North America", reg: ["upper west side", " manhattan", " new york"], books: [
+    { title: "Playworld", author: "Adam Ross", isbn: "9780385351294", cover: "atlas/cover-playworld.jpg",
+      setting: "Manhattan's Upper West Side, New York, in the 1980s", note: "A child actor grows up on the Upper West Side in the early 1980s. Winner of the 2026 Los Angeles Times Christopher Isherwood Prize for Autobiographical Prose.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (Isherwood Prize winner)" }
+  ]}
+  ,{ id: "r09-03-ibis", name: "Chaguanas, Trinidad", lng: -61.4114, lat: 10.5167, area: true, cc: "TT", cont: "North America", reg: ["chaguanas", " trinidad"], books: [
+    { title: "Ibis", author: "Justin Haynes", isbn: "9781419772771", cover: "atlas/cover-ibis.jpg",
+      setting: "Trinidad, including the village of New Felicity near Chaguanas", note: "A debut novel of family, inheritance and myth in Trinidad. Winner of the 2026 Los Angeles Times Art Seidenbaum Award for First Fiction.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (First Fiction winner)" }
+  ]}
+  ,{ id: "r09-04-strangers", name: "London, England", lng: -0.0922, lat: 51.5155, area: true, cc: "GB", cont: "Europe", reg: ["london", " england"], books: [
+    { title: "The Strangers", author: "Ekow Eshun", isbn: "9780063450523", cover: "atlas/cover-strangers.jpg",
+      setting: "London, England, where several of the five men lived and worked", note: "Five pioneering Black men, among them Ira Aldridge, and the worlds that made them. Winner of the 2026 Los Angeles Times Book Prize for Biography.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (Biography winner)" }
+  ]}
+  ,{ id: "r09-05-life-drawing", name: "Los Angeles, California", lng: -118.2437, lat: 34.0522, area: true, cc: "US", cont: "North America", reg: ["los angeles", " california"], books: [
+    { title: "Life Drawing", author: "Jaime Hernandez", isbn: "9798875000492", cover: "atlas/cover-life-drawing.jpg",
+      setting: "Southern California, including Los Angeles and Oxnard", note: "Ten years of Love and Rockets, weaving two generations of Jaime Hernandez's characters. Winner of the 2026 Los Angeles Times Book Prize for Graphic Novel/Comics.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (Graphic Novel/Comics winner)" }
+  ]}
+  ,{ id: "r09-06-there-is-no-place-for-us", name: "Atlanta, Georgia", lng: -84.388, lat: 33.749, area: true, cc: "US", cont: "North America", reg: ["atlanta", " georgia"], books: [
+    { title: "There Is No Place for Us", author: "Brian Goldstone", isbn: "9780593237168", cover: "atlas/cover-there-is-no-place-for-us.jpg",
+      setting: "Atlanta, Georgia", note: "Five Atlanta families working full time yet unable to keep a home. Winner of the 2026 Los Angeles Times Book Prize for Current Interest.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (Current Interest winner)" }
+  ]}
+  ,{ id: "r09-07-born-in-flames", name: "The Bronx, New York", lng: -73.8648, lat: 40.8448, area: true, cc: "US", cont: "North America", reg: ["the bronx", " new york"], books: [
+    { title: "Born in Flames", author: "Bench Ansfield", isbn: "9781324093510", cover: "atlas/cover-born-in-flames.jpg",
+      setting: "The Bronx, New York", note: "How arson, insurance and redlining reshaped the Bronx and other American cities. Winner of the 2026 Los Angeles Times Book Prize for History.",
+      page: "bookstore.html",
+      src: "Los Angeles Times Book Prizes 2026 (History winner)" }
+  ]}
+  ,{ id: "r09-08-the-correspondent", name: "Maryland", lng: -76.6413, lat: 39.0458, area: true, cc: "US", cont: "North America", reg: ["maryland"], books: [
+    { title: "The Correspondent", author: "Virginia Evans", isbn: "9798890984203", cover: "atlas/cover-the-correspondent.jpg",
+      setting: "Maryland, where the letter-writer Sybil Van Antwerp lives", note: "An epistolary novel told through the letters of a retired lawyer in her seventies. Winner of the 2026 Los Angeles Times Book Prize for Audiobook.",
+      page: "bookstore.html",
+      src: "Slate review, Jan 2026 (Sybil Van Antwerp, \"living in Maryland\"); Los Angeles Times Book Prizes 2026 (Audiobook winner)" }
+  ]}
+  ,{ id: "r09-09-el-dorado-drive", name: "Suburban Detroit, Michigan", lng: -83.2219, lat: 42.4734, area: true, cc: "US", cont: "North America", reg: ["suburban detroit", " michigan"], books: [
+    { title: "El Dorado Drive", author: "Megan Abbott", isbn: "9780593084984", cover: "atlas/cover-el-dorado-drive.jpg",
+      setting: "The moneyed suburbs of Detroit, Michigan", note: "Three sisters in Detroit's declining suburbs are drawn into a women-led pyramid scheme. Winner of the 2026 Los Angeles Times Book Prize for Mystery/Thriller.",
+      page: "bookstore.html",
+      src: "Penguin Random House description (\"the moneyed suburbs of Detroit\"); Los Angeles Times Book Prizes 2026 (Mystery/Thriller winner)" }
+  ]}
+  ,{ id: "r09-10-luminous", name: "Seoul, Korea", lng: 126.978, lat: 37.5665, area: true, cc: "KR", cont: "Asia", reg: ["seoul", " korea"], books: [
+    { title: "Luminous", author: "Silvia Park", isbn: "9781668021675", cover: "atlas/cover-luminous.jpg",
+      setting: "A near-future reunified Korea", note: "Three siblings, two human and one robot, in a near-future reunified Korea. Winner of the 2026 Los Angeles Times Book Prize for Science Fiction, Fantasy & Speculative Fiction.",
+      page: "bookstore.html",
+      src: "Wikipedia (\"Set in Korea\"); Los Angeles Times Book Prizes 2026 (SF/Fantasy winner)" }
+  ]}
+  ,{ id: "r10-01-chess-story", name: "Buenos Aires, Argentina", lng: -58.3816, lat: -34.6037, area: false, cc: "AR", cont: "South America", reg: ["buenos aires", " argentina"], books: [
+    { title: "Chess Story", author: "Stefan Zweig", isbn: "9781782270959", cover: "atlas/cover-chess-story.jpg",
+      setting: "A passenger ship bound for Buenos Aires, Argentina", note: "Zweig's last work, a duel of minds aboard a ship to Buenos Aires, written before his death in Brazil. Pushkin Press.",
+      page: "bookstore.html",
+      src: "Publisher description (Pushkin Press)" }
+  ]}
+  ,{ id: "r10-02-the-years", name: "Paris, France", lng: 2.3522, lat: 48.8566, area: true, cc: "FR", cont: "Europe", reg: ["paris", " france"], books: [
+    { title: "The Years", author: "Annie Ernaux (translated by Alison L. Strayer)", isbn: "9781910695784", cover: "atlas/cover-the-years.jpg",
+      setting: "France, from postwar Normandy to Paris", note: "Ernaux's collective autobiography of France from the 1940s to the 2000s. Fitzcarraldo Editions.",
+      page: "bookstore.html",
+      src: "Publisher description (Fitzcarraldo Editions)" }
+  ]}
+  ,{ id: "r10-03-elena-knows", name: "Buenos Aires, Argentina", lng: -58.4333, lat: -34.6158, area: true, cc: "AR", cont: "South America", reg: ["buenos aires", " argentina"], books: [
+    { title: "Elena Knows", author: "Claudia Piñeiro (translated by Frances Riddle)", isbn: "9781999368432", cover: "atlas/cover-elena-knows.jpg",
+      setting: "Buenos Aires, Argentina", note: "A mother with Parkinson's crosses Buenos Aires to learn the truth about her daughter's death. Charco Press.",
+      page: "bookstore.html",
+      src: "Publisher description (Charco Press)" }
+  ]}
+  ,{ id: "r10-04-mussel-feast", name: "West Berlin, Germany", lng: 13.32, lat: 52.506, area: true, cc: "DE", cont: "Europe", reg: ["west berlin", " germany"], books: [
+    { title: "The Mussel Feast", author: "Birgit Vanderbeke (translated by Jamie Bulloch)", isbn: "9781908670083", cover: "atlas/cover-mussel-feast.jpg",
+      setting: "West Berlin, Germany", note: "A family waits at the dinner table for a father who never arrives. Peirene Press.",
+      page: "bookstore.html",
+      src: "Publisher description (Peirene Press)" }
+  ]}
+  ,{ id: "r10-05-tokyo-ueno-station", name: "Ueno Park, Tokyo, Japan", lng: 139.7734, lat: 35.7148, area: true, cc: "JP", cont: "Asia", reg: ["ueno park", " tokyo", " japan"], books: [
+    { title: "Tokyo Ueno Station", author: "Yū Miri (translated by Morgan Giles)", isbn: "9781911284161", cover: "atlas/cover-tokyo-ueno-station.jpg",
+      setting: "Ueno Park, Tokyo, Japan", note: "The ghost of a homeless laborer remembers his life in the park beside Ueno Station. Tilted Axis Press; winner of the National Book Award for Translated Literature.",
+      page: "bookstore.html",
+      src: "Publisher description (Tilted Axis Press)" }
+  ]}
+  ,{ id: "r10-06-heart-lamp", name: "Karnataka, India", lng: 77.5946, lat: 12.9716, area: true, cc: "IN", cont: "Asia", reg: ["karnataka", " india"], books: [
+    { title: "Heart Lamp", author: "Banu Mushtaq (translated by Deepa Bhasthi)", isbn: "9781916751163", cover: "atlas/cover-heart-lamp.jpg",
+      setting: "Southern Karnataka, India", note: "Stories of women's lives in southern India. And Other Stories; winner of the 2025 International Booker Prize.",
+      page: "bookstore.html",
+      src: "Publisher description (And Other Stories)" }
+  ]}
+  ,{ id: "r10-07-the-employees", name: "Copenhagen, Denmark", heading: "Published in Copenhagen", sub: "Lolli Editions", cardBy: "Lolli Editions", published: true, lng: 12.5683, lat: 55.6761, area: false, cc: "DK", cont: "Europe", reg: ["copenhagen", " denmark"], books: [
+    { title: "The Employees", author: "Olga Ravn (translated by Martin Aitken)", isbn: "9781999992880", cover: "atlas/cover-the-employees.jpg",
+      setting: "Published in Copenhagen, Denmark, by Lolli Editions", note: "Statements from the human and humanoid crew of a spaceship. Published in Copenhagen by Lolli Editions.",
+      page: "bookstore.html",
+      src: "Publisher (Lolli Editions, Copenhagen); no single Earth setting named" }
+  ]}
+  ,{ id: "r10-08-death-in-persia", name: "Tehran, Iran", lng: 51.389, lat: 35.6892, area: true, cc: "IR", cont: "Asia", reg: ["tehran", " iran"], books: [
+    { title: "Death in Persia", author: "Annemarie Schwarzenbach (translated by Lucy Renner Jones)", isbn: "9780857428233", cover: "atlas/cover-death-in-persia.jpg",
+      setting: "Persia (Iran), including Tehran", note: "Schwarzenbach's 1930s travels through Persia, written in spare, searching prose. Seagull Books.",
+      page: "bookstore.html",
+      src: "Publisher description (Seagull Books)" }
+  ]}
+  ,{ id: "r10-09-standing-heavy", name: "Paris, France", lng: 2.295, lat: 48.8738, area: true, cc: "FR", cont: "Europe", reg: ["paris", " france"], books: [
+    { title: "Standing Heavy", author: "Gauz' (translated by Frank Wynne)", isbn: "9781771966009", cover: "atlas/cover-standing-heavy.jpg",
+      setting: "Paris, France, where Ivorian security guards keep watch in department stores", note: "Three generations of Ivorian guards in Paris, seen from the shop floor. MacLehose Press.",
+      page: "bookstore.html",
+      src: "Publisher description (MacLehose Press)" }
+  ]}
+  ,{ id: "r10-10-yugoslavia-my-fatherland", name: "Ljubljana, Slovenia", lng: 14.5058, lat: 46.0569, area: true, cc: "SI", cont: "Europe", reg: ["ljubljana", " slovenia"], books: [
+    { title: "Yugoslavia, My Fatherland", author: "Goran Vojnović (translated by Olivia Hellewell)", isbn: "9781908236272", cover: "atlas/cover-yugoslavia-my-fatherland.jpg",
+      setting: "Ljubljana, Slovenia, and the former Yugoslavia", note: "A son searches for his father, a Yugoslav army officer gone missing, across the former Yugoslavia. Istros Books.",
+      page: "bookstore.html",
+      src: "Publisher description (Istros Books)" }
+  ]}
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
@@ -1490,14 +1671,14 @@ window.bsAtlas = [
 window.bsRoutes = [
   /* Weekly Reads route: only books that were Book & Shores Weekly Reads picks (index.html history) AND already have a sourced pin above.
      Every book at each stop is a Weekly Reads pick. Picks with no single stated setting stay off the map. */
-  { id: "weekly-reads", name: "Weekly Reads", eyebrow: "A reading route · Weekly Reads, Nov 8", isNew: false, order: "west to east", color: "#1f4e79",
+  { id: "weekly-reads", name: "No. 01 · Weekly Reads", eyebrow: "A reading route · Weekly Reads, Nov 8", isNew: false, order: "west to east", color: "#1f4e79",
     note: "The Nov 8 Weekly Reads picks with a sourced setting, plus two Jonathan Lethem stops, his latest book and his Times essay from Boerum Hill, standing in for The Last Leaf, which doesn't center on one place. The Night Before is pinned at 64 East Seventh Street, the building one of its essays is about. Each popup cites its source.",
     blurb: "Six stops. The Nov 8 Weekly Reads picks and Jonathan Lethem, from the Bay Area to Paris.",
     stops: ["bay-area-lethem-tension", "ucla-westwood", "east-seventh-street", "boerum-hill-lethem-essay", "north-atlantic", "paris-image-of-her"] },
   /* B&S: Seoul to Tokyo route, Weekly Reads Nov 15 (local draft for AE packet; not live).
      Stops are empty until AE chooses optional pins. The chip can still deep-link; the note explains that this week's picks are on the list and off the map for now.
      Approved stub artwork is unchanged and lives outside this file. */
-  { id: "seoul-tokyo", name: "Seoul to Tokyo", eyebrow: "A reading route · Weekly Reads, Nov 15", isNew: false, order: "west to east", color: "#8b1e3f",
+  { id: "seoul-tokyo", name: "No. 02 · Seoul to Tokyo", eyebrow: "A reading route · Weekly Reads, Nov 15", isNew: false, order: "west to east", color: "#8b1e3f",
     note: "Pins sit only where a publisher names the place. Dashed rings mark a city or region, not an address. Each popup cites its source.",
     blurb: "Three stops. The Nov 15 Weekly Reads picks, from Seoul to Tokyo and out to the Pacific.",
     stops: ["seoul-korean-music", "tokyo-seoul-to-tokyo", "pacific-energy-fields"],
@@ -1513,12 +1694,12 @@ window.bsRoutes = [
       signup: "https://tally.so/r/Z9Ed5o", finish: "https://tally.so/r/gbd5DO", routeLabel: "Weekly Reads" } },
   /* B&S: Six Strange Ones, Weekly Reads No. 6 (Nov 21): Japanese Literature. AE's go, Nov 23.
      Dec 19, 2026: Caring for a Corpse removed (AE asked on Dec 10). The five remaining books name no real place, so each stop is pinned at its press. */
-  { id: "six-strange-ones", name: "Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: false, order: "in Weekly Reads order", color: "#0b5d6b",
+  { id: "six-strange-ones", name: "No. 03 · Six Strange Ones", eyebrow: "A reading route · Weekly Reads No. 6, Nov 21", isNew: false, order: "in Weekly Reads order", color: "#0b5d6b",
     note: "None of these books names a real place, so each stop is pinned at its press. Each popup cites its source.",
     blurb: "Five stops. The Nov 21 Weekly Reads picks: Japanese Literature, each pinned at its press.",
     stops: ["sso-platonic-love", "marina-del-rey-tokyopop", "sso-cursed-thing", "sso-strange-maps", "sso-museum-of-silence"] },
   /* B&S: Tokyo by Ear: Kissa Kissa Route, Weekly Reads Dec 13. A night walk, dusk to dawn. Reuses the existing Tokyo city pin for After Dark; Jazz Kissa is already pinned on the Seoul to Tokyo route. */
-  { id: "tokyo-by-ear", name: "Tokyo by Ear: Kissa Kissa Route", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
+  { id: "tokyo-by-ear", name: "No. 04 · Tokyo by Ear: Kissa Kissa Route", eyebrow: "A reading route · Weekly Reads, Dec 13", isNew: true, order: "dusk to dawn", color: "#2b2d6e",
     note: "Dashed rings mark a ward or neighborhood, not an address. Tokyo Jazz Joints shows up at three stops, one for each ward it names. The last stop is Tokyo's city pin, which also holds A Quiet Place. Each popup cites its source.",
     blurb: "Five stops. A night walk through Tokyo's listening rooms, from Shinjuku to dawn.",
     stops: ["tokyo-shinjuku", "tokyo-aoyama", "tokyo-setagaya", "tokyo-ota", "tokyo"],
@@ -1531,18 +1712,25 @@ window.bsRoutes = [
     note: "Public-domain classics show their first-edition covers. Where a book is set is cited in each popup.",
     blurb: "Seven stops, eight books, oldest to newest. Lock the door first.",
     stops: ["otranto", "geneva", "thornfield", "yorkshire", "london-gothic", "whitby", "kerry"] },
-  { id: "national-book-awards-2026", name: "National Book Awards 2026", eyebrow: "Award route · winners announced Nov 18", order: "west to east", color: "#111111",
+  { id: "national-book-awards-2026", name: "No. 05 · National Book Awards 2026", eyebrow: "Award route · winners announced Nov 18", order: "west to east", color: "#111111",
     note: "Three of the eleven finalists (Let the Poets Govern, Mother Tongue and Spawning Season) don't center on one place, so they are pinned at their presses rather than on this award route. Each popup cites its source.",
     blurb: "Nine stops. The 2026 National Book Award winners and finalists, from Bogotá to Galilee.",
     stops: ["bogota", "miami", "florida", "dakar", "sicily", "szonden-oder", "cairo", "gaza", "safad"] },
-  { id: "booker-prize-2026", name: "Booker Prize 2026", eyebrow: "Award route · winner named Nov 9", order: "west to east", color: "#7a4f00",
+  { id: "booker-prize-2026", name: "No. 06 · Booker Prize 2026", eyebrow: "Award route · winner named Nov 9", order: "west to east", color: "#7a4f00",
     note: "Five of the six shortlisted novels. May We Feed the King isn't pinned because its medieval palace and kingdom aren't named. Each popup cites its source.",
     blurb: "Five stops. The shortlist, from Kingston to the Kent coast.",
     stops: ["kingston", "massachusetts", "hebrides", "london-black-bag", "kent"] }
   /* B&S: Exiled Authors: No Return Address. AE approved the 47-stop list Dec 17, 2026. Each stop is its own pin marking the place where the writer lived in exile;
      stops that share a city are offset slightly around it so each stop keeps its own number. Companion page: exiled-authors.html. */
-  ,{ id: "exiled-authors", name: "Exiled Authors: No Return Address", eyebrow: "A reading route · Exiled authors", isNew: true, order: "in route order", color: "#7a1f2b",
+  ,{ id: "exiled-authors", name: "No. 07 · Exiled Authors: No Return Address", eyebrow: "A reading route · Exiled authors", isNew: true, order: "in route order", color: "#7a1f2b",
     note: "Each pin marks the place where the writer lived in exile. Stops that share a city sit slightly apart so each keeps its number.",
     blurb: "47 stops. Writers who lived and wrote in exile, from Ovid on the Black Sea to Snowden in Moscow.",
     stops: ["exile-01-mexico-city", "exile-02-london", "exile-03-moscow", "exile-04-petropolis", "exile-05-paris", "exile-06-new-york", "exile-07-paris", "exile-08-portbou", "exile-09-paris", "exile-10-berkeley", "exile-11-santa-monica", "exile-12-berlin", "exile-13-new-york", "exile-14-mexico-city", "exile-15-mexico-city", "exile-16-paris", "exile-17-new-york", "exile-18-barcelona", "exile-19-beirut", "exile-20-irvine", "exile-21-paris", "exile-22-paris", "exile-23-chicago", "exile-24-constanta", "exile-25-ravenna", "exile-26-st-peter-port", "exile-27-alexandria", "exile-28-london", "exile-29-buenos-aires", "exile-30-san-diego", "exile-31-pacific-palisades", "exile-32-prague", "exile-33-stockholm", "exile-34-serowe", "exile-35-cape-town", "exile-36-pittsburgh", "exile-37-richmond", "exile-38-beirut", "exile-39-beirut", "exile-40-buru-island", "exile-41-london", "exile-42-davis", "exile-43-new-york", "exile-44-amsterdam", "exile-45-neuchatel", "exile-46-london", "exile-47-new-york"] }
+  /* ---- Literary Atlas routes No. 08 to No. 10 (staged) ---- */
+  ,{ id: "nyt-notable-2026", name: "No. 08 · NYT 100 Notable Books of 2026", eyebrow: "Literary Atlas route · No. 08", isNew: true, order: "in route order", color: "#2c3e50", note: "Ten picks from the New York Times 100 Notable Books of 2026, pinned to their real settings. Each popup cites its source.", blurb: "Ten stops. Ten picks from the New York Times 100 Notable Books of 2026, from Louisiana to Lahore.",
+    stops: ["r08-01-complex", "r08-02-serpent", "r08-03-traveler", "r08-04-frenchmen", "r08-05-kin", "r08-06-good-people", "r08-07-it-will-come-back-to-you", "r08-08-london-falling", "r08-09-stay-alive-berlin", "r08-10-effingers"] }
+  ,{ id: "la-times-book-prizes", name: "No. 09 · LA Times Book Review & Book Prize Standouts", eyebrow: "Literary Atlas route · No. 09", isNew: true, order: "in route order", color: "#b5651d", note: "Ten winners of the 2026 Los Angeles Times Book Prizes, pinned to their real settings. Each popup cites its source.", blurb: "Ten stops. Winners of the 2026 Los Angeles Times Book Prizes, from Trinidad to Tokyo.",
+    stops: ["r09-01-palaver", "r09-02-playworld", "r09-03-ibis", "r09-04-strangers", "r09-05-life-drawing", "r09-06-there-is-no-place-for-us", "r09-07-born-in-flames", "r09-08-the-correspondent", "r09-09-el-dorado-drive", "r09-10-luminous"] }
+  ,{ id: "independent-european-small-presses", name: "No. 10 · Independent European Small Presses", eyebrow: "Literary Atlas route · No. 10", isNew: true, order: "in route order", color: "#3b6b4a", note: "Ten books from independent European small presses, pinned to their settings or, where a book names no real place, to its press. Each popup cites its source.", blurb: "Ten stops. Ten books from independent European small presses, from Buenos Aires to Ljubljana.",
+    stops: ["r10-01-chess-story", "r10-02-the-years", "r10-03-elena-knows", "r10-04-mussel-feast", "r10-05-tokyo-ueno-station", "r10-06-heart-lamp", "r10-07-the-employees", "r10-08-death-in-persia", "r10-09-standing-heavy", "r10-10-yugoslavia-my-fatherland"] }
 ];
