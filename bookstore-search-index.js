@@ -253,6 +253,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Born in Flames",
+"author": "Bench Ansfield",
+"isbn": "9781324093510",
+"cover": "atlas/cover-born-in-flames.jpg",
+"buy": "https://bookshop.org/a/125864/9781324093510",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Brooklyn Crime Novel",
 "author": "Jonathan Lethem",
 "isbn": "9780062938817",
@@ -325,6 +334,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Chess Story",
+"author": "Stefan Zweig",
+"isbn": "9781782270959",
+"cover": "atlas/cover-chess-story.jpg",
+"buy": "https://bookshop.org/a/125864/9781782270959",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Chronic City",
 "author": "Jonathan Lethem",
 "isbn": "9780307277527",
@@ -352,6 +370,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Complex",
+"author": "Karan Mahajan",
+"isbn": "9780593832905",
+"cover": "atlas/cover-complex.jpg",
+"buy": "https://bookshop.org/a/125864/9780593832905",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Contessa",
 "author": "Benedetta Craveri",
 "isbn": "9798896230465",
@@ -366,6 +393,15 @@ window.bsSearchIndex = [
 "isbn": "9780385550505",
 "cover": "CoolMachine.png",
 "buy": "https://bookshop.org/a/125864/9780385550505",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Correspondent",
+"author": "Virginia Evans",
+"isbn": "9798890984203",
+"cover": "atlas/cover-the-correspondent.jpg",
+"buy": "https://bookshop.org/a/125864/9798890984203",
 "page": "bookstore.html",
 "aff": true
 },
@@ -411,6 +447,15 @@ window.bsSearchIndex = [
 "isbn": "9780593652701",
 "cover": "IMG_2776.jpg",
 "buy": "https://bookshop.org/a/125864/9780593652701",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Death in Persia",
+"author": "Annemarie Schwarzenbach (translated by Lucy Renner Jones)",
+"isbn": "9780857428233",
+"cover": "atlas/cover-death-in-persia.jpg",
+"buy": "https://bookshop.org/a/125864/9780857428233",
 "page": "bookstore.html",
 "aff": true
 },
@@ -505,6 +550,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Effingers",
+"author": "Gabriele Tergit",
+"isbn": "9781681379791",
+"cover": "atlas/cover-effingers.jpg",
+"buy": "https://bookshop.org/a/125864/9781681379791",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Ego Trip: Psychedelic Toads, a Trail of Deaths, and the Guru Who Peddled Transcendence",
 "author": "Kimon de Greef",
 "isbn": "9780385550246",
@@ -514,11 +568,38 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "El Dorado Drive",
+"author": "Megan Abbott",
+"isbn": "9780593084984",
+"cover": "atlas/cover-el-dorado-drive.jpg",
+"buy": "https://bookshop.org/a/125864/9780593084984",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Elena Knows",
+"author": "Claudia Piñeiro (translated by Frances Riddle)",
+"isbn": "9781999368432",
+"cover": "atlas/cover-elena-knows.jpg",
+"buy": "https://bookshop.org/a/125864/9781999368432",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Embers",
 "author": "Sándor Márai",
 "isbn": "9780375707421",
 "cover": "atlas/cover-embers.jpg",
 "buy": "https://bookshop.org/a/125864/9780375707421",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Employees",
+"author": "Olga Ravn (translated by Martin Aitken)",
+"isbn": "9781999992880",
+"cover": "atlas/cover-the-employees.jpg",
+"buy": "https://bookshop.org/a/125864/9781999992880",
 "page": "bookstore.html",
 "aff": true
 },
@@ -604,6 +685,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Frenchmen",
+"author": "Emily Eakin",
+"isbn": "9781594206320",
+"cover": "atlas/cover-frenchmen.jpg",
+"buy": "https://bookshop.org/a/125864/9781594206320",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Friday Afternoon Club",
 "author": "Griffin Dunne",
 "isbn": "9780593652848",
@@ -649,6 +739,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Good People",
+"author": "Patmeena Sabit",
+"isbn": "9780593801062",
+"cover": "atlas/cover-good-people.jpg",
+"buy": "https://bookshop.org/a/125864/9780593801062",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Great Eastern",
 "author": "Howard A. Rodman",
 "isbn": "9781644285541",
@@ -672,6 +771,15 @@ window.bsSearchIndex = [
 "isbn": "9781685892531",
 "cover": "HEAP.png",
 "buy": "https://bookshop.org/a/125864/9781685892531",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Heart Lamp",
+"author": "Banu Mushtaq (translated by Deepa Bhasthi)",
+"isbn": "9781916751163",
+"cover": "atlas/cover-heart-lamp.jpg",
+"buy": "https://bookshop.org/a/125864/9781916751163",
 "page": "bookstore.html",
 "aff": true
 },
@@ -757,6 +865,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Ibis",
+"author": "Justin Haynes",
+"isbn": "9781419772771",
+"cover": "atlas/cover-ibis.jpg",
+"buy": "https://bookshop.org/a/125864/9781419772771",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Image of Her",
 "author": "Simone de Beauvoir",
 "isbn": "9780300287172",
@@ -771,6 +888,15 @@ window.bsSearchIndex = [
 "isbn": "9780553213393",
 "cover": "atlas/cover-inferno.jpg",
 "buy": "https://bookshop.org/a/125864/9780553213393",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "It Will Come Back to You",
+"author": "Sigrid Nunez",
+"isbn": "9798217179152",
+"cover": "atlas/cover-it-will-come-back-to-you.jpg",
+"buy": "https://bookshop.org/a/125864/9798217179152",
 "page": "bookstore.html",
 "aff": true
 },
@@ -816,6 +942,15 @@ window.bsSearchIndex = [
 "isbn": "9798634663593",
 "cover": "Joy.jpg",
 "buy": "https://bookshop.org/a/125864/9798634663593",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Kin",
+"author": "Tayari Jones",
+"isbn": "9780525659181",
+"cover": "atlas/cover-kin.jpg",
+"buy": "https://bookshop.org/a/125864/9780525659181",
 "page": "bookstore.html",
 "aff": true
 },
@@ -892,6 +1027,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Life Drawing",
+"author": "Jaime Hernandez",
+"isbn": "9798875000492",
+"cover": "atlas/cover-life-drawing.jpg",
+"buy": "https://bookshop.org/a/125864/9798875000492",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Life’s Chemical Secret",
 "author": "Addy Pross",
 "isbn": "9780262054836",
@@ -906,6 +1050,15 @@ window.bsSearchIndex = [
 "isbn": "9781478025481",
 "cover": "LIVEDEAD.png",
 "buy": "https://bookshop.org/a/125864/9781478025481",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "London Falling",
+"author": "Patrick Radden Keefe",
+"isbn": "9780385548533",
+"cover": "atlas/cover-london-falling.jpg",
+"buy": "https://bookshop.org/a/125864/9780385548533",
 "page": "bookstore.html",
 "aff": true
 },
@@ -925,6 +1078,15 @@ window.bsSearchIndex = [
 "cover": "weekly-love-at-least.jpg",
 "buy": "https://bookshop.org/a/125864/9781593768317",
 "page": "book-love-at-least.html",
+"aff": true
+},
+{
+"title": "Luminous",
+"author": "Silvia Park",
+"isbn": "9781668021675",
+"cover": "atlas/cover-luminous.jpg",
+"buy": "https://bookshop.org/a/125864/9781668021675",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1063,6 +1225,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Mussel Feast",
+"author": "Birgit Vanderbeke (translated by Jamie Bulloch)",
+"isbn": "9781908670083",
+"cover": "atlas/cover-mussel-feast.jpg",
+"buy": "https://bookshop.org/a/125864/9781908670083",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "My Grandfather's Gallery",
 "author": "Anne Sinclair",
 "isbn": "9781250074775",
@@ -1189,6 +1360,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Palaver",
+"author": "Bryan Washington",
+"isbn": "9780374609078",
+"cover": "atlas/cover-palaver.jpg",
+"buy": "https://bookshop.org/a/125864/9780374609078",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Palm House",
 "author": "Gwendoline Riley",
 "isbn": "9798896230526",
@@ -1230,6 +1410,15 @@ window.bsSearchIndex = [
 "isbn": "9780262056045",
 "cover": "PLAYER.png",
 "buy": "https://bookshop.org/a/125864/9780262056045",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Playworld",
+"author": "Adam Ross",
+"isbn": "9780385351294",
+"cover": "atlas/cover-playworld.jpg",
+"buy": "https://bookshop.org/a/125864/9780385351294",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1603,6 +1792,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Standing Heavy",
+"author": "Gauz' (translated by Frank Wynne)",
+"isbn": "9781771966009",
+"cover": "atlas/cover-standing-heavy.jpg",
+"buy": "https://bookshop.org/a/125864/9781771966009",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "State of Exile",
 "author": "Cristina Peri Rossi",
 "isbn": "9780872864634",
@@ -1617,6 +1815,15 @@ window.bsSearchIndex = [
 "isbn": "9780593714607",
 "cover": "atlas/cover-stations.jpg",
 "buy": "https://bookshop.org/a/125864/9780593714607",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Stay Alive: Berlin, 1939–1945",
+"author": "Ian Buruma",
+"isbn": "9780593654347",
+"cover": "atlas/cover-stay-alive-berlin.jpg",
+"buy": "https://bookshop.org/a/125864/9780593654347",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1636,6 +1843,15 @@ window.bsSearchIndex = [
 "cover": "9780063577268.jpg",
 "buy": "https://bookshop.org/a/125864/9780063577268",
 "page": "book-strange-maps.html",
+"aff": true
+},
+{
+"title": "The Strangers",
+"author": "Ekow Eshun",
+"isbn": "9780063450523",
+"cover": "atlas/cover-strangers.jpg",
+"buy": "https://bookshop.org/a/125864/9780063450523",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1684,6 +1900,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "There Is No Place for Us",
+"author": "Brian Goldstone",
+"isbn": "9780593237168",
+"cover": "atlas/cover-there-is-no-place-for-us.jpg",
+"buy": "https://bookshop.org/a/125864/9780593237168",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Things We Never Say",
 "author": "Elizabeth Strout",
 "isbn": "9798217154746",
@@ -1729,6 +1954,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "This Is Where the Serpent Lives",
+"author": "Daniyal Mueenuddin",
+"isbn": "9780525655152",
+"cover": "atlas/cover-serpent.jpg",
+"buy": "https://bookshop.org/a/125864/9780525655152",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Three Trapped Tigers",
 "author": "Guillermo Cabrera Infante",
 "isbn": "9781564783790",
@@ -1765,11 +1999,29 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Tokyo Ueno Station",
+"author": "Yū Miri (translated by Morgan Giles)",
+"isbn": "9781911284161",
+"cover": "atlas/cover-tokyo-ueno-station.jpg",
+"buy": "https://bookshop.org/a/125864/9781911284161",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Touch of Grey, or How the Grateful Dead Became Pop Stars",
 "author": "John Brackett",
 "isbn": "9781478038894",
 "cover": "TOUCHGREY.png",
 "buy": "https://bookshop.org/a/125864/9781478038894",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Traveler",
+"author": "Andrea Wulf",
+"isbn": "9780593803400",
+"cover": "atlas/cover-traveler.jpg",
+"buy": "https://bookshop.org/a/125864/9780593803400",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1954,12 +2206,30 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Years",
+"author": "Annie Ernaux (translated by Alison L. Strayer)",
+"isbn": "9781910695784",
+"cover": "atlas/cover-the-years.jpg",
+"buy": "https://bookshop.org/a/125864/9781910695784",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Your Presence Is a Danger to Your Life",
 "author": "Samar Yazbek (translated by Leri Price)",
 "isbn": "9781635426120",
 "cover": "9781635426120.jpg",
 "buy": "https://bookshop.org/a/125864/9781635426120",
 "page": "book-your-presence-is-a-danger-to-your-life.html",
+"aff": true
+},
+{
+"title": "Yugoslavia, My Fatherland",
+"author": "Goran Vojnović (translated by Olivia Hellewell)",
+"isbn": "9781908236272",
+"cover": "atlas/cover-yugoslavia-my-fatherland.jpg",
+"buy": "https://bookshop.org/a/125864/9781908236272",
+"page": "bookstore.html",
 "aff": true
 }
 ];
