@@ -1758,6 +1758,128 @@ window.bsAtlas = [
       src: "Arms Control Today, December 2026 (a meeting in Geneva Nov. 16-20)",
       srcUrl: "https://www.armscontrol.org/act/2026-12/news/autonomous-weapons-deliberations-reach-turning-point" }
   ]}
+  /* ---- Literary Atlas route No. 11: Indian Yogis & the Yogic Tradition (ten books). AE, Dec 23, 2026. ---- */
+  ,{ id: "r11-01-autobiography-of-a-yogi", name: "Serampore, West Bengal, India", lng: 88.3417, lat: 22.755, area: false, cc: "IN", cont: "Asia", reg: ["serampore", "west bengal", "india"], books: [
+    { title: "Autobiography of a Yogi", author: "Paramahansa Yogananda", isbn: "9780876120835", cover: "9780876120835.jpg",
+      setting: "Serampore, West Bengal, the hermitage of Yogananda's guru Sri Yukteswar", note: "Yogananda's 1946 memoir tells of his childhood in India, his years with his guru Sri Yukteswar, his encounters with saints and yogis, and his later life teaching Kriya Yoga in America.",
+      page: "bookstore.html",
+      src: "Autobiography of a Yogi, chapters 12 and 19 (Serampore hermitage of Sri Yukteswar); Open Library ISBN record" }
+  ]}
+  ,{ id: "r11-02-jesus-lived-in-india", name: "Roza Bal shrine, Srinagar, Kashmir, India", lng: 74.8164, lat: 34.0942, area: false, cc: "IN", cont: "Asia", reg: ["srinagar", "kashmir", "roza bal", "india"], books: [
+    { title: "Jesus Lived in India: His Unknown Life Before and After the Crucifixion", author: "Holger Kersten", isbn: "9780143028291", cover: "atlas/cover-jesus-lived-in-india.jpg",
+      setting: "The Roza Bal shrine in Khanyar, Srinagar, Kashmir, the tomb the book discusses", note: "Holger Kersten argues that Jesus survived the crucifixion and later lived in India, and he examines traditions surrounding a tomb in Srinagar, Kashmir. Historians do not accept this claim.",
+      page: "bookstore.html",
+      src: "Penguin India (ISBN 9780143028291); Internet Archive scan of the 2001 Penguin edition (section \"The Tomb of Jesus in Srinagar\")" }
+  ]}
+  ,{ id: "r11-03-unknown-life-of-jesus-christ", name: "Hemis Monastery, Ladakh, India", lng: 77.7028, lat: 33.9125, area: false, cc: "IN", cont: "Asia", reg: ["hemis", "ladakh", "india"], books: [
+    { title: "The Unknown Life of Jesus Christ", author: "Nicolas Notovitch (translated by Virchand R. Gandhi)", isbn: "9780486468532", cover: "atlas/cover-the-unknown-life-of-jesus-christ.jpg",
+      setting: "Hemis Monastery, Ladakh, where Notovitch said he saw the manuscript he describes", note: "First published in 1894, Notovitch's book claims that Jesus spent his unrecorded years in India and Tibet, and that the author found an account of this in a manuscript at Hemis Monastery in Ladakh. The claim was disputed from the start. Max Müller challenged it, and the chief lama at Hemis replied that the monastery held no such documents. Modern scholars regard the account as fabricated.",
+      page: "bookstore.html",
+      src: "Dover Publications paperback, ISBN 9780486468532; Wikipedia, Nicolas Notovitch" }
+  ]}
+  ,{ id: "r11-04-gandhi-autobiography", name: "Porbandar, Gujarat, India", lng: 69.6565, lat: 21.6505, area: false, cc: "IN", cont: "Asia", reg: ["porbandar", "gujarat", "india"], books: [
+    { title: "An Autobiography: The Story of My Experiments with Truth", author: "M. K. Gandhi (translated by Mahadev Desai)", isbn: "9780807059098", cover: "atlas/cover-gandhi-an-autobiography.jpg",
+      setting: "Porbandar, Gujarat, where Gandhi was born on October 2, 1869", note: "Gandhi's autobiography, written in Gujarati and serialized in the 1920s, follows his childhood in Porbandar, his years in London and South Africa, and his development of satyagraha and nonviolent resistance.",
+      page: "bookstore.html",
+      src: "The Story of My Experiments with Truth, Part 1, Chapter 1 (\"I was born at Porbandar\"); Open Library ISBN:9780807059098" }
+  ]}
+  ,{ id: "r11-05-adiyogi", name: "Adiyogi Shiva bust, Isha Yoga Center, Coimbatore, Tamil Nadu, India", lng: 76.7406, lat: 10.9724, area: false, cc: "IN", cont: "Asia", reg: ["coimbatore", "isha", "adiyogi", "tamil nadu", "india"], books: [
+    { title: "Adiyogi: The Source of Yoga", author: "Sadhguru and Arundhathi Subramaniam", isbn: "9789352643929", cover: "atlas/cover-adiyogi.jpg",
+      setting: "The Adiyogi Shiva bust at the Isha Yoga Center, Coimbatore, where the book was launched in 2017", note: "Sadhguru, with Arundhathi Subramaniam, presents Shiva as Adiyogi, the first yogi, and reflects on yoga's origins, practice and meaning.",
+      page: "bookstore.html",
+      src: "HarperCollins India, Adiyogi; Wikipedia, Adiyogi Shiva bust" }
+  ]}
+  ,{ id: "r11-06-purana-purusha", name: "Varanasi, Uttar Pradesh, India", lng: 83.0076, lat: 25.3356, area: false, cc: "IN", cont: "Asia", reg: ["varanasi", "benares", "uttar pradesh", "india"], books: [
+    { title: "Purana Purusha: Yogiraj Sri Shama Churn Lahiree (A Complete Biography)", author: "Ashoke Kumar Chatterjee", isbn: "9788194137474", cover: "atlas/cover-purana-purusha.jpg",
+      setting: "Varanasi (Benares), where Lahiri Mahasaya lived and died in 1895", note: "A biography of Lahiri Mahasaya (1828–1895), the Varanasi householder yogi who revived Kriya Yoga, written by a devotee in the Kriya Yoga lineage.",
+      page: "bookstore.html",
+      src: "Motilal Banarsidass (ISBN 9788194137474); Wikipedia, Lahiri Mahasaya" }
+  ]}
+  ,{ id: "r11-07-sri-babaji", name: "Dunagiri, near Ranikhet, Kumaon Himalaya, Uttarakhand, India", lng: 79.4483, lat: 29.8231, area: false, cc: "IN", cont: "Asia", reg: ["dunagiri", "ranikhet", "kumaon", "uttarakhand", "india"], books: [
+    { title: "Sri Babaji: Immortal Yogi of the Himalaya", author: "Romola Butalia", isbn: "9789393214751", cover: "atlas/cover-sri-babaji.jpg",
+      setting: "Dunagiri, in the Kumaon Himalaya, where tradition places Lahiri Mahasaya's first reported encounter with Babaji in 1861", note: "Romola Butalia explores the traditions, pilgrimage places and accounts surrounding the Himalayan yogi Babaji, drawing on her travels in the Himalaya.",
+      page: "bookstore.html",
+      src: "India Travelogue, Sri Babaji; Wikipedia, Mahavatar Babaji" }
+  ]}
+  ,{ id: "r11-08-upanishads", name: "Published in Tomales, California, by Nilgiri Press", heading: "Published in Tomales", sub: "Nilgiri Press", cardBy: "Nilgiri Press", published: true, lng: -122.9063, lat: 38.2468, area: false, cc: "US", cont: "North America", reg: ["tomales", "california", "nilgiri press"], books: [
+    { title: "The Upanishads", author: "Translated by Eknath Easwaran", isbn: "9781586380212", cover: "atlas/cover-the-upanishads-easwaran.jpg",
+      setting: "Published in Tomales, California by Nilgiri Press", note: "Eknath Easwaran's translation of the principal Upanishads, the ancient Indian dialogues on the self and ultimate reality, with his introductions.",
+      page: "bookstore.html",
+      src: "Nilgiri Press, publishing arm of the Blue Mountain Center of Meditation, Tomales, California; Open Library" }
+  ]}
+  ,{ id: "r11-09-yoga-sutras", name: "Published in New York by North Point Press", heading: "Published in New York", sub: "North Point Press", cardBy: "North Point Press", published: true, lng: -74.006, lat: 40.7127, area: false, cc: "US", cont: "North America", reg: ["new york", "north point press"], books: [
+    { title: "The Yoga Sutras of Patanjali", author: "Translated and with commentary by Edwin F. Bryant", isbn: "9780865477360", cover: "atlas/cover-the-yoga-sutras-of-patanjali-bryant.jpg",
+      setting: "Published in New York by North Point Press", note: "Edwin F. Bryant's translation of Patanjali's Yoga Sutras, the foundational text of classical yoga, with commentary drawing on the traditional Sanskrit commentators.",
+      page: "bookstore.html",
+      src: "Open Library ISBN:9780865477360 (North Point Press, New York, 2009)" }
+  ]}
+  ,{ id: "r11-10-roots-of-yoga", name: "Published in London by Penguin Classics", heading: "Published in London", sub: "Penguin Classics", cardBy: "Penguin Classics", published: true, lng: -0.1278, lat: 51.5074, area: false, cc: "GB", cont: "Europe", reg: ["london", "penguin classics"], books: [
+    { title: "Roots of Yoga", author: "Translated and edited by James Mallinson and Mark Singleton", isbn: "9780241253045", cover: "atlas/cover-roots-of-yoga.jpg",
+      setting: "Published in London by Penguin Classics", note: "A collection of new translations from more than a hundred Sanskrit and other premodern yoga texts, covering posture, breath, mantra, meditation and the subtle body.",
+      page: "bookstore.html",
+      src: "Penguin Random House US (ISBN 9780241253045); penguin.co.uk" }
+  ]}
+  /* ---- Literary Atlas route No. 13: Nuclear Weapons & the Atomic Age (ten books). AE, Dec 23, 2026. ---- */
+  ,{ id: "r13-01-american-prometheus", name: "Los Alamos, New Mexico", lng: -106.2989, lat: 35.8814, area: false, cc: "US", cont: "North America", reg: ["los alamos", "new mexico"], books: [
+    { title: "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer", author: "Kai Bird and Martin J. Sherwin", isbn: "9780375726262", cover: "atlas/cover-american-prometheus.jpg",
+      setting: "Los Alamos, New Mexico, where Oppenheimer directed the wartime laboratory that built the atomic bomb", note: "The Pulitzer Prize-winning biography of J. Robert Oppenheimer, the physicist who led the effort to build the atomic bomb and later faced a security hearing over his politics. It is the main source for Christopher Nolan's film Oppenheimer.",
+      page: "bookstore.html",
+      src: "Penguin Random House, American Prometheus" }
+  ]}
+  ,{ id: "r13-02-black-rain", name: "Hiroshima, Japan", lng: 132.4519, lat: 34.3914, area: false, cc: "JP", cont: "Asia", reg: ["hiroshima", "japan"], books: [
+    { title: "Black Rain", author: "Masuji Ibuse (translated by John Bester)", isbn: "9781568364179", cover: "atlas/cover-black-rain.jpg",
+      setting: "Hiroshima, Japan, where the novel follows survivors of the atomic bombing", note: "A novel centered on a young woman caught in the radioactive \"black rain\" that fell after the bombing of Hiroshima, drawn from survivors' diaries and interviews.",
+      page: "bookstore.html",
+      src: "Kodansha USA, Black Rain" }
+  ]}
+  ,{ id: "r13-03-nagasaki", name: "Nagasaki, Japan", lng: 129.8736, lat: 32.7447, area: false, cc: "JP", cont: "Asia", reg: ["nagasaki", "japan"], books: [
+    { title: "Nagasaki: The Last Witnesses", author: "M. G. Sheftall", isbn: "9780593472286", cover: "atlas/cover-nagasaki-the-last-witnesses.jpg",
+      setting: "Nagasaki, Japan, site of the atomic bombing of August 9, 1945", note: "An account of the atomic bombing of Nagasaki and its aftermath, built on the author's interviews with hibakusha, the surviving witnesses.",
+      page: "bookstore.html",
+      src: "Penguin Random House, Nagasaki: The Last Witnesses" }
+  ]}
+  ,{ id: "r13-04-nuclear-war", name: "Diablo Canyon Power Plant, near Avila Beach, California", lng: -120.8561, lat: 35.2108, area: false, cc: "US", cont: "North America", reg: ["diablo canyon", "avila beach", "san luis obispo", "california"], books: [
+    { title: "Nuclear War: A Scenario", author: "Annie Jacobsen", isbn: "9780593476116", cover: "atlas/cover-nuclear-war-a-scenario.jpg",
+      setting: "Diablo Canyon Power Plant, California, the target of a second missile in the book's hypothetical scenario", note: "A minute-by-minute hypothetical scenario of how a nuclear exchange could escalate, based on interviews with military and civilian experts and on declassified planning documents, alongside the history of U.S. nuclear war planning.",
+      page: "bookstore.html",
+      src: "Penguin Random House, Nuclear War: A Scenario; English Wikipedia summary of the book (Diablo Canyon in the scenario)" }
+  ]}
+  ,{ id: "r13-05-command-and-control", name: "Damascus, Arkansas", lng: -92.397, lat: 35.414, area: false, cc: "US", cont: "North America", reg: ["damascus", "arkansas"], books: [
+    { title: "Command and Control: Nuclear Weapons, the Damascus Accident, and the Illusion of Safety", author: "Eric Schlosser", isbn: "9780143125785", cover: "atlas/cover-command-and-control.jpg",
+      setting: "Damascus, Arkansas, near the Titan II missile silo that exploded on September 18–19, 1980", note: "An account of the 1980 Titan II missile accident near Damascus, Arkansas, woven together with the wider history of how the United States has tried to keep its nuclear weapons from being stolen, used without authorization or detonated by accident.",
+      page: "bookstore.html",
+      src: "Penguin Random House, Command and Control" }
+  ]}
+  ,{ id: "r13-06-nuclear-folly", name: "Havana, Cuba", lng: -82.3589, lat: 23.1367, area: false, cc: "CU", cont: "North America", reg: ["havana", "cuba"], books: [
+    { title: "Nuclear Folly: A History of the Cuban Missile Crisis", author: "Serhii Plokhy", isbn: "9781324035985", cover: "atlas/cover-nuclear-folly.jpg",
+      setting: "Havana, Cuba, where Soviet nuclear missiles were placed in 1962", note: "A history of the Cuban missile crisis of October 1962, told from U.S., Soviet and Cuban perspectives and drawing on Soviet archives, including previously classified KGB documents.",
+      page: "bookstore.html",
+      src: "W. W. Norton, Nuclear Folly" }
+  ]}
+  ,{ id: "r13-07-eating-grass", name: "Islamabad, Pakistan", lng: 73.0639, lat: 33.6931, area: false, cc: "PK", cont: "Asia", reg: ["islamabad", "pakistan"], books: [
+    { title: "Eating Grass: The Making of the Pakistani Bomb", author: "Feroz Hassan Khan", isbn: "9780804776011", cover: "atlas/cover-eating-grass.jpg",
+      setting: "Islamabad, the capital of Pakistan, whose national nuclear weapons program the book traces", note: "A history of how and why Pakistan developed nuclear weapons, written by a retired Pakistani brigadier who worked on nuclear and conventional arms control policy.",
+      page: "bookstore.html",
+      src: "Stanford University Press, Eating Grass" }
+  ]}
+  ,{ id: "r13-08-atomic-steppe", name: "Semipalatinsk Test Site, Abai Region, Kazakhstan", lng: 77.7833, lat: 50.3833, area: false, cc: "KZ", cont: "Asia", reg: ["semipalatinsk", "polygon", "abai", "kazakhstan"], books: [
+    { title: "Atomic Steppe: How Kazakhstan Gave Up the Bomb", author: "Togzhan Kassenova", isbn: "9781503632431", cover: "atlas/cover-atomic-steppe.jpg",
+      setting: "The Semipalatinsk Test Site, the main Soviet nuclear test site in the Kazakh SSR", note: "The story of how Kazakhstan, which inherited the world's fourth-largest nuclear arsenal when the Soviet Union collapsed, chose to give it up, set against the legacy of Soviet nuclear testing on the Kazakh steppe.",
+      page: "bookstore.html",
+      src: "Stanford University Press, Atomic Steppe" }
+  ]}
+  ,{ id: "r13-09-china-builds-the-bomb", name: "Lop Nur, Xinjiang, China", lng: 90.5833, lat: 40.1667, area: false, cc: "CN", cont: "Asia", reg: ["lop nur", "xinjiang", "china"], books: [
+    { title: "China Builds the Bomb", author: "John W. Lewis and Xue Litai", isbn: "9780804718417", cover: "atlas/cover-china-builds-the-bomb.jpg",
+      setting: "Lop Nur, Xinjiang, where China tested its first atomic bomb on October 16, 1964", note: "A history of China's nuclear weapons program, from the 1955 decision to build an atomic bomb through its organization, uranium supply and bomb design, to the first test at Lop Nur in 1964.",
+      page: "bookstore.html",
+      src: "Stanford University Press, China Builds the Bomb (archived page); Publishers Weekly" }
+  ]}
+  ,{ id: "r13-10-nuclear-weapons-international-history", name: "Published in New Haven, Connecticut, by Yale University Press", heading: "Published in New Haven", sub: "Yale University Press", cardBy: "Yale University Press", published: true, lng: -72.925, lat: 41.3083, area: false, cc: "US", cont: "North America", reg: ["new haven", "connecticut", "yale"], books: [
+    { title: "Nuclear Weapons: An International History", author: "David Holloway", isbn: "9780300229448", cover: "atlas/cover-nuclear-weapons-an-international-history.jpg",
+      setting: "Published in New Haven, Connecticut, by Yale University Press", note: "A single-volume international history of nuclear weapons from their invention to the end of the Cold War, covering the U.S.-Soviet arms race, India and Pakistan, alliances, treaties and crises.",
+      page: "bookstore.html",
+      src: "Yale University Press, Nuclear Weapons: An International History; Arms Control Today, September 2026" }
+  ]}
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
@@ -1829,7 +1951,13 @@ window.bsRoutes = [
     stops: ["r09-01-palaver", "r09-02-playworld", "r09-03-ibis", "r09-04-strangers", "r09-05-life-drawing", "r09-06-there-is-no-place-for-us", "r09-07-born-in-flames", "r09-08-the-correspondent", "r09-09-el-dorado-drive", "r09-10-luminous"] }
   ,{ id: "independent-european-small-presses", name: "No. 10 · Independent European Small Presses", eyebrow: "Literary Atlas route · No. 10", isNew: true, order: "in route order", color: "#3b6b4a", note: "Ten books from independent European small presses, pinned to their settings or, where a book names no real place, to its press. Each popup cites its source.", blurb: "Ten stops. Ten books from independent European small presses, from Buenos Aires to Ljubljana.",
     stops: ["r10-01-chess-story", "r10-02-the-years", "r10-03-elena-knows", "r10-04-mussel-feast", "r10-05-tokyo-ueno-station", "r10-06-heart-lamp", "r10-07-the-employees", "r10-08-death-in-persia", "r10-09-standing-heavy", "r10-10-yugoslavia-my-fatherland"] }
+  /* ---- Literary Atlas route No. 11 (AE chose the title Dec 20, 2026) ---- */
+  ,{ id: "indian-yogis-and-the-yogic-tradition", name: "No. 11 · Indian Yogis & the Yogic Tradition", eyebrow: "Literary Atlas route · No. 11", isNew: true, order: "in route order", color: "#6a4c93", note: "Ten books on Indian yogis and the yogic tradition, pinned to places in the books or, where a book names no real place, to its press. Each popup cites its source.", blurb: "Ten stops. Ten books on Indian yogis and the yogic tradition, from Porbandar to Ladakh.",
+    stops: ["r11-01-autobiography-of-a-yogi", "r11-02-jesus-lived-in-india", "r11-03-unknown-life-of-jesus-christ", "r11-04-gandhi-autobiography", "r11-05-adiyogi", "r11-06-purana-purusha", "r11-07-sri-babaji", "r11-08-upanishads", "r11-09-yoga-sutras", "r11-10-roots-of-yoga"] }
   /* ---- Literary Atlas route No. 12 (AE chose the title Dec 23, 2026) ---- */
   ,{ id: "war-in-the-age-of-ai", name: "No. 12 · War in the Age of AI: 2026 to Present", eyebrow: "Literary Atlas route · No. 12", isNew: true, order: "in route order", color: "#1f3a5f", note: "Ten books and five article stops on artificial intelligence and the wars of 2026 and after. Article stops link to the article. Each popup cites its source.", blurb: "Fifteen stops. Ten books and five articles on AI and war, from Veldhoven to Zaporizhzhia.",
     stops: ["r12-01-machine-and-the-microchip", "r12-02-deep-unlearning", "r12-03-global-order", "r12-04-robots-in-command", "r12-05-algorithms-of-war", "r12-06-requiem-for-gaza", "r12-07-when-we-see-you-again", "r12-08-land-of-tears-and-hope", "r12-09-never-say-war", "r12-10-war-is-interested-in-you", "r12-a1-costa-mesa", "r12-a2-beijing", "r12-a3-iran", "r12-a4-zaporizhzhia", "r12-a5-geneva"] }
+  /* ---- Literary Atlas route No. 13 (AE chose "atomic age" for the title Dec 20, 2026) ---- */
+  ,{ id: "nuclear-weapons-and-the-atomic-age", name: "No. 13 · Nuclear Weapons & the Atomic Age", eyebrow: "Literary Atlas route · No. 13", isNew: true, order: "in route order", color: "#2c3e50", note: "Ten books on nuclear weapons and the atomic age, pinned to places in the books or, where a book names no single place, to its press. Each popup cites its source.", blurb: "Ten stops. Ten books on nuclear weapons and the atomic age, from Los Alamos to Lop Nur.",
+    stops: ["r13-01-american-prometheus", "r13-02-black-rain", "r13-03-nagasaki", "r13-04-nuclear-war", "r13-05-command-and-control", "r13-06-nuclear-folly", "r13-07-eating-grass", "r13-08-atomic-steppe", "r13-09-china-builds-the-bomb", "r13-10-nuclear-weapons-international-history"] }
 ];

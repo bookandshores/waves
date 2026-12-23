@@ -19,6 +19,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Adiyogi: The Source of Yoga",
+"author": "Sadhguru and Arundhathi Subramaniam",
+"isbn": "9789352643929",
+"cover": "atlas/cover-adiyogi.jpg",
+"buy": "https://bookshop.org/a/125864/9789352643929",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Aesthetics of Machine Vision: Critical Terms and Ideas",
 "author": "Edited by Kathrin Maurer, Rikke Munck Petersen, Dominique Routhier, Kassandra Wellendorf, and Kristin Veel",
 "isbn": "9780262054171",
@@ -73,6 +82,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer",
+"author": "Kai Bird and Martin J. Sherwin",
+"isbn": "9780375726262",
+"cover": "atlas/cover-american-prometheus.jpg",
+"buy": "https://bookshop.org/a/125864/9780375726262",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Animal Farm (75th Anniversary Edition)",
 "author": "George Orwell",
 "isbn": "9780451526342",
@@ -109,6 +127,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Atomic Steppe: How Kazakhstan Gave Up the Bomb",
+"author": "Togzhan Kassenova",
+"isbn": "9781503632431",
+"cover": "atlas/cover-atomic-steppe.jpg",
+"buy": "https://bookshop.org/a/125864/9781503632431",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Audition",
 "author": "Katie Kitamura",
 "isbn": "9780593852323",
@@ -132,6 +159,15 @@ window.bsSearchIndex = [
 "isbn": "9780876120835",
 "cover": "9780876120835.jpg",
 "buy": "https://bookshop.org/a/125864/9780876120835",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "An Autobiography: The Story of My Experiments with Truth",
+"author": "M. K. Gandhi (translated by Mahadev Desai)",
+"isbn": "9780807059098",
+"cover": "atlas/cover-gandhi-an-autobiography.jpg",
+"buy": "https://bookshop.org/a/125864/9780807059098",
 "page": "bookstore.html",
 "aff": true
 },
@@ -244,6 +280,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Black Rain",
+"author": "Masuji Ibuse (translated by John Bester)",
+"isbn": "9781568364179",
+"cover": "atlas/cover-black-rain.jpg",
+"buy": "https://bookshop.org/a/125864/9781568364179",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Blood Is Dripping onto the Courtyard",
 "author": "Elvira Navarro",
 "isbn": "9781966192077",
@@ -352,6 +397,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "China Builds the Bomb",
+"author": "John W. Lewis and Xue Litai",
+"isbn": "9780804718417",
+"cover": "atlas/cover-china-builds-the-bomb.jpg",
+"buy": "https://bookshop.org/a/125864/9780804718417",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Chronic City",
 "author": "Jonathan Lethem",
 "isbn": "9780307277527",
@@ -375,6 +429,15 @@ window.bsSearchIndex = [
 "isbn": "9781945572814",
 "cover": "Cocaine.png",
 "buy": "https://bookshop.org/a/125864/9781945572814",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Command and Control: Nuclear Weapons, the Damascus Accident, and the Illusion of Safety",
+"author": "Eric Schlosser",
+"isbn": "9780143125785",
+"cover": "atlas/cover-command-and-control.jpg",
+"buy": "https://bookshop.org/a/125864/9780143125785",
 "page": "bookstore.html",
 "aff": true
 },
@@ -556,6 +619,15 @@ window.bsSearchIndex = [
 "cover": "9780593803523.jpg",
 "buy": "https://bookshop.org/a/125864/9780593803523",
 "page": "book-dey.html",
+"aff": true
+},
+{
+"title": "Eating Grass: The Making of the Pakistani Bomb",
+"author": "Feroz Hassan Khan",
+"isbn": "9780804776011",
+"cover": "atlas/cover-eating-grass.jpg",
+"buy": "https://bookshop.org/a/125864/9780804776011",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -874,6 +946,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Human Acts",
+"author": "Han Kang (translated by Deborah Smith)",
+"isbn": "9781101906743",
+"cover": "atlas/cover-human-acts.jpg",
+"buy": "https://bookshop.org/a/125864/9781101906743",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Huna",
 "author": "Abdelrahman ElGendy",
 "isbn": "9798217153602",
@@ -943,6 +1024,15 @@ window.bsSearchIndex = [
 "cover": "weekly-jazz-kissa.jpg",
 "buy": "https://bookshop.org/a/125864/9789083532004",
 "page": "book-jazz-kissa.html",
+"aff": true
+},
+{
+"title": "Jesus Lived in India: His Unknown Life Before and After the Crucifixion",
+"author": "Holger Kersten",
+"isbn": "9780143028291",
+"cover": "atlas/cover-jesus-lived-in-india.jpg",
+"buy": "https://bookshop.org/a/125864/9780143028291",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1297,6 +1387,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Nagasaki: The Last Witnesses",
+"author": "M. G. Sheftall",
+"isbn": "9780593472286",
+"cover": "atlas/cover-nagasaki-the-last-witnesses.jpg",
+"buy": "https://bookshop.org/a/125864/9780593472286",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Nary a Horse Left Standing",
 "author": "Lee Alan Dugatkin",
 "isbn": "9780262054546",
@@ -1375,6 +1474,33 @@ window.bsSearchIndex = [
 "cover": "9781643622002.jpg",
 "buy": "https://bookshop.org/a/125864/9781643622002",
 "page": "book-nova-scotia-house.html",
+"aff": true
+},
+{
+"title": "Nuclear Folly: A History of the Cuban Missile Crisis",
+"author": "Serhii Plokhy",
+"isbn": "9781324035985",
+"cover": "atlas/cover-nuclear-folly.jpg",
+"buy": "https://bookshop.org/a/125864/9781324035985",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Nuclear War: A Scenario",
+"author": "Annie Jacobsen",
+"isbn": "9780593476116",
+"cover": "atlas/cover-nuclear-war-a-scenario.jpg",
+"buy": "https://bookshop.org/a/125864/9780593476116",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Nuclear Weapons: An International History",
+"author": "David Holloway",
+"isbn": "9780300229448",
+"cover": "atlas/cover-nuclear-weapons-an-international-history.jpg",
+"buy": "https://bookshop.org/a/125864/9780300229448",
+"page": "bookstore.html",
 "aff": true
 },
 {
@@ -1549,6 +1675,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Purana Purusha: Yogiraj Sri Shama Churn Lahiree (A Complete Biography)",
+"author": "Ashoke Kumar Chatterjee",
+"isbn": "9788194137474",
+"cover": "atlas/cover-purana-purusha.jpg",
+"buy": "https://bookshop.org/a/125864/9788194137474",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Pure Men",
 "author": "Mohamed Mbougar Sarr (translated by Lara Vergnaud)",
 "isbn": "9781635424706",
@@ -1637,6 +1772,15 @@ window.bsSearchIndex = [
 "buy": "https://www.hup.harvard.edu/books/9780674296428",
 "page": "bookstore.html",
 "aff": false
+},
+{
+"title": "Roots of Yoga",
+"author": "Translated and edited by James Mallinson and Mark Singleton",
+"isbn": "9780241253045",
+"cover": "atlas/cover-roots-of-yoga.jpg",
+"buy": "https://bookshop.org/a/125864/9780241253045",
+"page": "bookstore.html",
+"aff": true
 },
 {
 "title": "The Safekeep",
@@ -1860,6 +2004,15 @@ window.bsSearchIndex = [
 "isbn": "9780679723394",
 "cover": "atlas/cover-speak-memory.jpg",
 "buy": "https://bookshop.org/a/125864/9780679723394",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "Sri Babaji: Immortal Yogi of the Himalaya",
+"author": "Romola Butalia",
+"isbn": "9789393214751",
+"cover": "atlas/cover-sri-babaji.jpg",
+"buy": "https://bookshop.org/a/125864/9789393214751",
 "page": "bookstore.html",
 "aff": true
 },
@@ -2125,6 +2278,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Unknown Life of Jesus Christ",
+"author": "Nicolas Notovitch (translated by Virchand R. Gandhi)",
+"isbn": "9780486468532",
+"cover": "atlas/cover-the-unknown-life-of-jesus-christ.jpg",
+"buy": "https://bookshop.org/a/125864/9780486468532",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Unsex Me Here",
 "author": "Aurora Mattia",
 "isbn": "9781643622705",
@@ -2139,6 +2301,15 @@ window.bsSearchIndex = [
 "isbn": "9780520205871",
 "cover": "atlas/cover-unthinkable-tenderness-selected-poems.jpg",
 "buy": "https://bookshop.org/a/125864/9780520205871",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Upanishads",
+"author": "Translated by Eknath Easwaran",
+"isbn": "9781586380212",
+"cover": "atlas/cover-the-upanishads-easwaran.jpg",
+"buy": "https://bookshop.org/a/125864/9781586380212",
 "page": "bookstore.html",
 "aff": true
 },
@@ -2301,6 +2472,15 @@ window.bsSearchIndex = [
 "isbn": "9781910695784",
 "cover": "atlas/cover-the-years.jpg",
 "buy": "https://bookshop.org/a/125864/9781910695784",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Yoga Sutras of Patanjali",
+"author": "Translated and with commentary by Edwin F. Bryant",
+"isbn": "9780865477360",
+"cover": "atlas/cover-the-yoga-sutras-of-patanjali-bryant.jpg",
+"buy": "https://bookshop.org/a/125864/9780865477360",
 "page": "bookstore.html",
 "aff": true
 },
