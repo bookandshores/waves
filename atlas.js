@@ -60,8 +60,8 @@
             }
             if (b.partner) col.appendChild(el("div", "partner-tag", "Partner pin · " + b.partner));
             var act = el("div", "pp-actions");
-            var buy = newTab(el("a", "buy", "Buy the book")); buy.href = buyUrl(b);
-            buy.setAttribute("aria-label", "Buy " + b.title + " (opens in a new tab)");
+            var buy = newTab(el("a", "buy", b.buyLabel || "Buy the book")); buy.href = buyUrl(b);
+            buy.setAttribute("aria-label", (b.buyLabel || "Buy") + ": " + b.title + " (opens in a new tab)");
             act.appendChild(buy);
             col.appendChild(act);
             var pg;
@@ -340,8 +340,8 @@
             });
             li.appendChild(covs); ol.appendChild(li);
         });
-        var seen = {}, books = 0; routeStops.forEach(function (id) { place(id).books.forEach(function (b) { if (!seen[b.title]) { seen[b.title] = 1; books += 1; } }); });
-        document.getElementById("route-blurb").textContent = plural(routeStops.length, "stop") + ", " + plural(books, "book") + ", " + (ROUTE.order || "oldest to newest") + ". " + (ROUTE.blurb.split(". ").slice(1).join(". ") || "");
+        var seen = {}, books = 0, articles = 0; routeStops.forEach(function (id) { place(id).books.forEach(function (b) { if (!seen[b.title]) { seen[b.title] = 1; if (b.article) { articles += 1; } else { books += 1; } } }); });
+        document.getElementById("route-blurb").textContent = plural(routeStops.length, "stop") + ", " + plural(books, "book") + (articles ? ", " + plural(articles, "article") : "") + ", " + (ROUTE.order || "oldest to newest") + ". " + (ROUTE.blurb.split(". ").slice(1).join(". ") || "");
         var bt = document.getElementById("route-title"); if (bt) { bt.textContent = ROUTE.name; }
         var be = document.getElementById("route-eyebrow"); if (be) { be.textContent = ROUTE.eyebrow || "A reading route"; }
     }
@@ -656,7 +656,7 @@
         var set = el("div", "sr-set"); set.appendChild(el("b", null, "Set in: ")); set.appendChild(document.createTextNode(b.setting)); col.appendChild(set);
         if (b.partner) col.appendChild(el("div", "partner-tag", "Partner pin · " + b.partner));
         var act = el("div", "sr-actions");
-        var buy = newTab(el("a", "buy", "Buy the book")); buy.href = buyUrl(b); buy.setAttribute("aria-label", "Buy " + b.title + " (opens in a new tab)"); act.appendChild(buy);
+        var buy = newTab(el("a", "buy", b.buyLabel || "Buy the book")); buy.href = buyUrl(b); buy.setAttribute("aria-label", (b.buyLabel || "Buy") + ": " + b.title + " (opens in a new tab)"); act.appendChild(buy);
         if (map) {
             var on = el("button", null, "On the map"); on.type = "button"; on.setAttribute("aria-label", "Show " + h.p.name + " on the map");
             on.addEventListener("click", function () { showPlace(h.p.id, true); });

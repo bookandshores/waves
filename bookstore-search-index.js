@@ -46,6 +46,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Algorithms of War: The Human Cost of AI in Conflict",
+"author": "Luke Moffett",
+"isbn": "9781529251937",
+"cover": "atlas/cover-algorithms-of-war.jpg",
+"buy": "https://bookshop.org/a/125864/9781529251937",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "All Them Dogs",
 "author": "Djamel White",
 "isbn": "9798217046676",
@@ -460,6 +469,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Deep Unlearning: The Rise of AI and the Radicalization of a Tech Idealist (pre-order, February 16, 2027)",
+"author": "Timnit Gebru",
+"isbn": "9781668093078",
+"cover": "atlas/cover-deep-unlearning.jpg",
+"buy": "https://bookshop.org/a/125864/9781668093078",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Demon Copperhead",
 "author": "Barbara Kingsolver",
 "isbn": "9780063251984",
@@ -730,6 +748,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Global Order in the Age of Artificial Intelligence (pre-order, February 2, 2027)",
+"author": "Edited by Emilia Justyna Powell and Jarek Nabrzyski",
+"isbn": "9780197856178",
+"cover": "atlas/cover-global-order-in-the-age-of-artificial-intelligence.jpg",
+"buy": "https://global.oup.com/academic/product/global-order-in-the-age-of-artificial-intelligence-9780197856178",
+"page": "bookstore.html",
+"aff": false
+},
+{
 "title": "Going Down in Gotham",
 "author": "Zoe Hansen",
 "isbn": "9798994335628",
@@ -973,6 +1000,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "The Land of Tears and Hope: The Ukrainian Story",
+"author": "Illia Ponomarenko",
+"isbn": "9781639738786",
+"cover": "atlas/cover-the-land-of-tears-and-hope.jpg",
+"buy": "https://bookshop.org/a/125864/9781639738786",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "The Last Leaf",
 "author": "Willie Nelson",
 "isbn": "9798217059430",
@@ -1086,6 +1122,15 @@ window.bsSearchIndex = [
 "isbn": "9781668021675",
 "cover": "atlas/cover-luminous.jpg",
 "buy": "https://bookshop.org/a/125864/9781668021675",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "The Machine and the Microchip: Inside the Secret War for Global High-Tech Supremacy (pre-order, January 5, 2027)",
+"author": "Cagan Koc and Diederik Baazil",
+"isbn": "9780262064149",
+"cover": "atlas/cover-the-machine-and-the-microchip.jpg",
+"buy": "https://bookshop.org/a/125864/9780262064149",
 "page": "bookstore.html",
 "aff": true
 },
@@ -1286,6 +1331,15 @@ window.bsSearchIndex = [
 "buy": "https://bookshop.org/a/125864/9781668221402",
 "page": "bookstore.html",
 "aff": true
+},
+{
+"title": "Never Say War: Life in Russia Today (pre-order, January 12, 2027)",
+"author": "Åsne Seierstad",
+"isbn": "9780316613736",
+"cover": "atlas/cover-never-say-war.jpg",
+"buy": "https://www.littlebrown.com/titles/asne-seierstad/never-say-war/9780316613736/",
+"page": "bookstore.html",
+"aff": false
 },
 {
 "title": "The Night Before: Essays on Music, Comics, and Culture",
@@ -1549,6 +1603,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "Requiem for Gaza",
+"author": "Chris Hedges and Joe Sacco",
+"isbn": "9798875002724",
+"cover": "atlas/cover-requiem-for-gaza.jpg",
+"buy": "https://bookshop.org/a/125864/9798875002724",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "Reservoir Bitches",
 "author": "Dahlia de la Cerda",
 "isbn": "9781558613119",
@@ -1565,6 +1628,15 @@ window.bsSearchIndex = [
 "buy": "https://bookshop.org/a/125864/9781477334171",
 "page": "book-rewriting-american-architecture.html",
 "aff": true
+},
+{
+"title": "Robots in Command: AI Weapons and the Perilous Future of Warfare (pre-order, May 11, 2027)",
+"author": "Michael T. Klare",
+"isbn": "9780674296428",
+"cover": "atlas/cover-robots-in-command.jpg",
+"buy": "https://www.hup.harvard.edu/books/9780674296428",
+"page": "bookstore.html",
+"aff": false
 },
 {
 "title": "The Safekeep",
@@ -2098,6 +2170,15 @@ window.bsSearchIndex = [
 "aff": true
 },
 {
+"title": "War Is Interested in You: The Breakdown of International Order and the Threat of World War Three (pre-order, February 23, 2027)",
+"author": "Gideon Rachman",
+"isbn": "9780300289831",
+"cover": "atlas/cover-war-is-interested-in-you.jpg",
+"buy": "https://bookshop.org/a/125864/9780300289831",
+"page": "bookstore.html",
+"aff": true
+},
+{
 "title": "A Washington Irving Sketch Book: Reflections on an American Writer",
 "author": "Phillip Lopate",
 "isbn": "9780691284439",
@@ -2130,6 +2211,15 @@ window.bsSearchIndex = [
 "isbn": "9781478607595",
 "cover": "atlas/cover-when-rain-clouds-gather.jpg",
 "buy": "https://bookshop.org/a/125864/9781478607595",
+"page": "bookstore.html",
+"aff": true
+},
+{
+"title": "When We See You Again",
+"author": "Rachel Goldberg-Polin",
+"isbn": "9798217198009",
+"cover": "atlas/cover-when-we-see-you-again.jpg",
+"buy": "https://bookshop.org/a/125864/9798217198009",
 "page": "bookstore.html",
 "aff": true
 },

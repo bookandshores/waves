@@ -1662,6 +1662,102 @@ window.bsAtlas = [
       page: "bookstore.html",
       src: "Publisher description (Istros Books)" }
   ]}
+  /* ---- Literary Atlas route No. 12: War in the Age of AI: 2026 to Present (ten books and five article stops). AE, Dec 23, 2026. ---- */
+  ,{ id: "r12-01-machine-and-the-microchip", name: "Veldhoven, Netherlands", lng: 5.4028, lat: 51.4186, area: false, cc: "NL", cont: "Europe", reg: ["veldhoven", "netherlands", "asml"], books: [
+    { title: "The Machine and the Microchip: Inside the Secret War for Global High-Tech Supremacy", author: "Cagan Koc and Diederik Baazil", isbn: "9780262064149", cover: "atlas/cover-the-machine-and-the-microchip.jpg",
+      setting: "Veldhoven, Netherlands, home of ASML, the Dutch maker of the chipmaking machines at the center of the book", note: "How ASML, the Dutch company that makes the machines for the world's most advanced microchips, and TSMC in Taiwan became central to the global balance of power. The MIT Press; publishes January 5, 2027.",
+      page: "bookstore.html",
+      src: "Penguin Random House description (ASML, a Dutch company); ASML locations page (global headquarters, Veldhoven); Scribe interview with the authors" }
+  ]}
+  ,{ id: "r12-02-deep-unlearning", name: "Ethiopia", lng: 39.6, lat: 9.0, area: true, cc: "ET", cont: "Africa", reg: ["ethiopia"], books: [
+    { title: "Deep Unlearning: The Rise of AI and the Radicalization of a Tech Idealist", author: "Timnit Gebru", isbn: "9781668093078", cover: "atlas/cover-deep-unlearning.jpg",
+      setting: "Ethiopia, which Gebru fled as a child during the 1998 Ethiopian-Eritrean war", note: "Part memoir and part manifesto, from Gebru's childhood flight from the war in Ethiopia to her work on bias in large language models at Google. One Signal; publishes February 16, 2027.",
+      page: "bookstore.html",
+      src: "Simon & Schuster description; Library Journal (before she fled the war in Ethiopia)" }
+  ]}
+  ,{ id: "r12-03-global-order", name: "Hiroshima, Japan", lng: 132.4553, lat: 34.3853, area: false, cc: "JP", cont: "Asia", reg: ["hiroshima", "japan"], books: [
+    { title: "Global Order in the Age of Artificial Intelligence", author: "Edited by Emilia Justyna Powell and Jarek Nabrzyski", isbn: "9780197856178", cover: "atlas/cover-global-order-in-the-age-of-artificial-intelligence.jpg",
+      setting: "Hiroshima, Japan, namesake of the Hiroshima AI Process", note: "An edited volume on how AI is reshaping international relations, security, international law, governance and ethics. Oxford University Press; US hardcover ships February 2, 2027.",
+      page: "bookstore.html#war-in-the-age-of-ai", buy: "https://global.oup.com/academic/product/global-order-in-the-age-of-artificial-intelligence-9780197856178", buyLabel: "Publisher page",
+      src: "Oxford University Press contents (chapter 2, What Brought Us the Hiroshima AI Framework?, Merve Hickok)" }
+  ]}
+  ,{ id: "r12-04-robots-in-command", name: "The Pentagon, Arlington, Virginia", lng: -77.0559, lat: 38.8719, area: false, cc: "US", cont: "North America", reg: ["pentagon", "arlington", "virginia"], books: [
+    { title: "Robots in Command: AI Weapons and the Perilous Future of Warfare", author: "Michael T. Klare", isbn: "9780674296428", cover: "atlas/cover-robots-in-command.jpg",
+      setting: "The Pentagon, whose assurances that a human will always stay in the loop the book examines", note: "Klare warns that growing reliance on autonomous weapons will push battlefield decisions toward AI, raising the risks of civilian casualties and nuclear escalation. Harvard University Press; publishes May 11, 2027.",
+      page: "bookstore.html#war-in-the-age-of-ai", buy: "https://www.hup.harvard.edu/books/9780674296428", buyLabel: "Publisher page",
+      src: "Harvard University Press description (The Pentagon insists there will always be a human in the loop)" }
+  ]}
+  ,{ id: "r12-05-algorithms-of-war", name: "Gaza", lng: 34.4, lat: 31.42, area: true, cc: "PS", cont: "Asia", reg: ["gaza", "palestine"], books: [
+    { title: "Algorithms of War: The Human Cost of AI in Conflict", author: "Luke Moffett", isbn: "9781529251937", cover: "atlas/cover-algorithms-of-war.jpg",
+      setting: "Gaza, one of the conflicts whose testimony the book draws on, alongside Ukraine", note: "Drawing on testimony from conflicts including Ukraine and Gaza, Moffett examines the human cost of AI in war and argues for accountability centered on the people affected. Bristol University Press, 2026.",
+      page: "bookstore.html",
+      src: "Bristol University Press description (testimony from conflicts around the world, such as Ukraine and Gaza)" }
+  ]}
+  ,{ id: "r12-06-requiem-for-gaza", name: "Gaza", lng: 34.47, lat: 31.5, area: true, cc: "PS", cont: "Asia", reg: ["gaza", "palestine"], books: [
+    { title: "Requiem for Gaza", author: "Chris Hedges and Joe Sacco", isbn: "9798875002724", cover: "atlas/cover-requiem-for-gaza.jpg",
+      setting: "Gaza, told through the testimony of Palestinian families who had recently left it", note: "Hedges and Sacco interviewed 29 Palestinian families in Cairo in the spring of 2025 and set down their testimony in words and drawings. Fantagraphics, 2026.",
+      page: "bookstore.html",
+      src: "Fantagraphics description (29 Palestinian families who had recently left Gaza)" }
+  ]}
+  ,{ id: "r12-07-when-we-see-you-again", name: "Jerusalem", lng: 35.2137, lat: 31.7683, area: false, cc: "IL", cont: "Asia", reg: ["jerusalem"], books: [
+    { title: "When We See You Again", author: "Rachel Goldberg-Polin", isbn: "9798217198009", cover: "atlas/cover-when-we-see-you-again.jpg",
+      setting: "Jerusalem, where the author lives", note: "Rachel Goldberg-Polin's memoir of grief and love after her son Hersh was taken hostage on October 7, 2023. Random House, 2026.",
+      page: "bookstore.html",
+      src: "Penguin Random House author note (lives in Jerusalem); Hadassah Magazine review, August 2026" }
+  ]}
+  ,{ id: "r12-08-land-of-tears-and-hope", name: "Kyiv, Ukraine", lng: 30.5234, lat: 50.4501, area: false, cc: "UA", cont: "Europe", reg: ["kyiv", "kiev", "ukraine"], books: [
+    { title: "The Land of Tears and Hope: The Ukrainian Story", author: "Illia Ponomarenko", isbn: "9781639738786", cover: "atlas/cover-the-land-of-tears-and-hope.jpg",
+      setting: "Ukraine, ending in postwar Kyiv by Saint Sophia Cathedral", note: "A popular history of Ukraine by the front-line reporter Illia Ponomarenko, reaching back more than a thousand years to the present of Russia's invasion. Bloomsbury, 2026.",
+      page: "bookstore.html",
+      src: "Bloomsbury description; the author's post on the book's ending (postwar Kyiv, by Saint Sophia Cathedral)" }
+  ]}
+  ,{ id: "r12-09-never-say-war", name: "Moscow, Russia", lng: 37.66, lat: 55.74, area: false, cc: "RU", cont: "Europe", reg: ["moscow", "russia"], books: [
+    { title: "Never Say War: Life in Russia Today", author: "Åsne Seierstad", isbn: "9780316613736", cover: "atlas/cover-never-say-war.jpg",
+      setting: "Russia, from the Arctic north to Moscow and the big cities", note: "Seierstad's portrait of ordinary Russians living under an increasingly authoritarian regime, from the impoverished Arctic north to the cultural elites of the big cities. Little, Brown and Company; publishes January 12, 2027.",
+      page: "bookstore.html#war-in-the-age-of-ai", buy: "https://www.littlebrown.com/titles/asne-seierstad/never-say-war/9780316613736/", buyLabel: "Publisher page",
+      src: "Little, Brown description; review quoted by the publisher (St. Petersburg, Moscow, and Siberia)" }
+  ]}
+  ,{ id: "r12-10-war-is-interested-in-you", name: "New Haven, Connecticut", heading: "Published in New Haven", sub: "Yale University Press", cardBy: "Yale University Press", published: true, lng: -72.9279, lat: 41.3083, area: false, cc: "US", cont: "North America", reg: ["new haven", "connecticut", "yale"], books: [
+    { title: "War Is Interested in You: The Breakdown of International Order and the Threat of World War Three", author: "Gideon Rachman", isbn: "9780300289831", cover: "atlas/cover-war-is-interested-in-you.jpg",
+      setting: "Published in New Haven by Yale University Press", note: "Rachman, the Financial Times chief foreign affairs columnist, examines the growing number of conflicts around the world, how they developed, and where they might lead. Yale University Press; publishes February 23, 2027.",
+      page: "bookstore.html",
+      src: "Yale University Press (302 Temple Street, New Haven, CT); the description names regions only" }
+  ]}
+  ,{ id: "r12-a1-costa-mesa", name: "Costa Mesa, California", lng: -117.9187, lat: 33.6411, area: false, cc: "US", cont: "North America", reg: ["costa mesa", "california", "anduril"], books: [
+    { title: "Exclusive: Major Republican fundraiser winning contracts from Trump administration, emails reveal", author: "Aram Roston, The Guardian, August 6, 2026", article: true, cover: "atlas/article-guardian-luckey.jpg",
+      setting: "Costa Mesa, California, where Anduril, Palmer Luckey's defense company, has its headquarters", note: "Drawing on dozens of emails, the Guardian reports that Palmer Luckey has become a major Republican fundraiser while Anduril won major Pentagon contracts. The Guardian notes that Luckey declined an interview. Background: Dexter Filkins, Is the U.S. Ready for the Next War?, The New Yorker, July 2025.",
+      buy: "https://www.theguardian.com/us-news/2026/aug/06/exclusive-palmer-luckey-political-fundraising", buyLabel: "Read the article",
+      src: "The Guardian, August 6, 2026 (Anduril's headquarters in Costa Mesa, California)",
+      srcUrl: "https://www.theguardian.com/us-news/2026/aug/06/exclusive-palmer-luckey-political-fundraising" }
+  ]}
+  ,{ id: "r12-a2-beijing", name: "Beijing, China", lng: 116.4074, lat: 39.9042, area: false, cc: "CN", cont: "Asia", reg: ["beijing", "china"], books: [
+    { title: "The A.I. Emergency Is Here: Break Glass Now", author: "Thomas L. Friedman, The New York Times, December 8, 2026", article: true, cover: "atlas/article-friedman-ai-emergency.jpg",
+      setting: "Beijing, which stands for China in Friedman's argument about the two AI superpowers", note: "Friedman argues that the United States and China, the two AI superpowers, must reckon with an AI emergency that is already here. The New York Times opinion column.",
+      buy: "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html", buyLabel: "Read the article",
+      src: "The New York Times, December 8, 2026; free syndicated copy, The Seattle Times, December 13, 2026, https://www.seattletimes.com/opinion/the-ai-emergency-is-here-break-glass-now/",
+      srcUrl: "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html" }
+  ]}
+  ,{ id: "r12-a3-iran", name: "Iran", lng: 53.688, lat: 32.4279, area: true, cc: "IR", cont: "Asia", reg: ["iran"], books: [
+    { title: "AI Plays Major Role in the War on Iran", author: "Michael T. Klare, Arms Control Today, May 2026", article: true, cover: "atlas/article-klare-ai-war-on-iran.jpg",
+      setting: "Iran, the country at the center of the article", note: "Klare reports on the major role artificial intelligence played in the war on Iran. Arms Control Today, May 2026.",
+      buy: "https://www.armscontrol.org/act/2026-05/news/ai-plays-major-role-war-iran", buyLabel: "Read the article",
+      src: "Arms Control Today, May 2026 (the article names Iran)",
+      srcUrl: "https://www.armscontrol.org/act/2026-05/news/ai-plays-major-role-war-iran" }
+  ]}
+  ,{ id: "r12-a4-zaporizhzhia", name: "Zaporizhzhia, Ukraine", lng: 35.1396, lat: 47.8388, area: false, cc: "UA", cont: "Europe", reg: ["zaporizhzhia", "ukraine"], books: [
+    { title: "'Attacks will be fully autonomous': Russia, Ukraine race towards AI warfare", author: "Federica Marsi and Mansur Mirovalev, Al Jazeera, September 14, 2026", article: true, cover: "atlas/article-al-jazeera-autonomous-attacks.jpg",
+      setting: "Zaporizhzhia, Ukraine, where a Russian drone strike in July is cited as the first recorded fully autonomous attack", note: "Al Jazeera reports on the race between Russia and Ukraine toward AI-driven, fully autonomous attacks. September 14, 2026.",
+      buy: "https://www.aljazeera.com/news/2026/9/14/attacks-will-be-fully-autonomous-russia-ukraine-race-towards-ai-warfare", buyLabel: "Read the article",
+      src: "Al Jazeera, September 14, 2026 (a gas station in the southern Ukrainian city of Zaporizhzhia)",
+      srcUrl: "https://www.aljazeera.com/news/2026/9/14/attacks-will-be-fully-autonomous-russia-ukraine-race-towards-ai-warfare" }
+  ]}
+  ,{ id: "r12-a5-geneva", name: "Geneva, Switzerland", lng: 6.18, lat: 46.22, area: false, cc: "CH", cont: "Europe", reg: ["geneva", "switzerland"], books: [
+    { title: "Autonomous Weapons Deliberations Reach a Turning Point", author: "Michael T. Klare, Arms Control Today, December 2026", article: true, cover: "atlas/article-klare-autonomous-weapons-geneva.jpg",
+      setting: "Geneva, Switzerland, where a UN conference on autonomous weapons met in November 2026", note: "Klare reports that a UN conference on autonomous weapons in Geneva failed to adopt plans to negotiate binding restraints on such weapons. Arms Control Today, December 2026.",
+      buy: "https://www.armscontrol.org/act/2026-12/news/autonomous-weapons-deliberations-reach-turning-point", buyLabel: "Read the article",
+      src: "Arms Control Today, December 2026 (a meeting in Geneva Nov. 16-20)",
+      srcUrl: "https://www.armscontrol.org/act/2026-12/news/autonomous-weapons-deliberations-reach-turning-point" }
+  ]}
 ];
 
 /* Reading routes. A route is an ordered list of place ids, drawn as a numbered path, with its own chip above the map.
@@ -1733,4 +1829,7 @@ window.bsRoutes = [
     stops: ["r09-01-palaver", "r09-02-playworld", "r09-03-ibis", "r09-04-strangers", "r09-05-life-drawing", "r09-06-there-is-no-place-for-us", "r09-07-born-in-flames", "r09-08-the-correspondent", "r09-09-el-dorado-drive", "r09-10-luminous"] }
   ,{ id: "independent-european-small-presses", name: "No. 10 · Independent European Small Presses", eyebrow: "Literary Atlas route · No. 10", isNew: true, order: "in route order", color: "#3b6b4a", note: "Ten books from independent European small presses, pinned to their settings or, where a book names no real place, to its press. Each popup cites its source.", blurb: "Ten stops. Ten books from independent European small presses, from Buenos Aires to Ljubljana.",
     stops: ["r10-01-chess-story", "r10-02-the-years", "r10-03-elena-knows", "r10-04-mussel-feast", "r10-05-tokyo-ueno-station", "r10-06-heart-lamp", "r10-07-the-employees", "r10-08-death-in-persia", "r10-09-standing-heavy", "r10-10-yugoslavia-my-fatherland"] }
+  /* ---- Literary Atlas route No. 12 (AE chose the title Dec 23, 2026) ---- */
+  ,{ id: "war-in-the-age-of-ai", name: "No. 12 · War in the Age of AI: 2026 to Present", eyebrow: "Literary Atlas route · No. 12", isNew: true, order: "in route order", color: "#1f3a5f", note: "Ten books and five article stops on artificial intelligence and the wars of 2026 and after. Article stops link to the article. Each popup cites its source.", blurb: "Fifteen stops. Ten books and five articles on AI and war, from Veldhoven to Zaporizhzhia.",
+    stops: ["r12-01-machine-and-the-microchip", "r12-02-deep-unlearning", "r12-03-global-order", "r12-04-robots-in-command", "r12-05-algorithms-of-war", "r12-06-requiem-for-gaza", "r12-07-when-we-see-you-again", "r12-08-land-of-tears-and-hope", "r12-09-never-say-war", "r12-10-war-is-interested-in-you", "r12-a1-costa-mesa", "r12-a2-beijing", "r12-a3-iran", "r12-a4-zaporizhzhia", "r12-a5-geneva"] }
 ];
